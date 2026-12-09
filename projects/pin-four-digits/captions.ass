@@ -1,0 +1,97 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,80,&H00FFFFFF,&H00FFFFFF,&H00141020,&H64000000,-1,0,0,0,100,100,0,0,1,7,4,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.76,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Did you know
+Dialogue: 0,0:00:00.76,0:00:01.38,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}your bank PIN
+Dialogue: 0,0:00:01.38,0:00:02.19,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}is only four
+Dialogue: 0,0:00:02.19,0:00:03.01,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}digits because
+Dialogue: 0,0:00:03.01,0:00:03.62,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}one man's wife
+Dialogue: 0,0:00:03.62,0:00:04.44,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}couldn't remember
+Dialogue: 0,0:00:04.44,0:00:05.16,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}six?
+Dialogue: 0,0:00:05.16,0:00:05.93,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}It's London,
+Dialogue: 0,0:00:05.93,0:00:07.20,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}nineteen sixty-seven.
+Dialogue: 0,0:00:07.20,0:00:08.20,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}An inventor has
+Dialogue: 0,0:00:08.20,0:00:08.79,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}just built the
+Dialogue: 0,0:00:08.79,0:00:09.39,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}world's first cash
+Dialogue: 0,0:00:09.39,0:00:10.11,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}machine.
+Dialogue: 0,0:00:10.11,0:00:10.67,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}But how does
+Dialogue: 0,0:00:10.67,0:00:11.41,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}a machine know
+Dialogue: 0,0:00:11.41,0:00:12.48,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}it's really you?
+Dialogue: 0,0:00:12.48,0:00:13.20,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}His answer:
+Dialogue: 0,0:00:13.20,0:00:14.32,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}a secret number.
+Dialogue: 0,0:00:14.32,0:00:15.56,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Six digits long.
+Dialogue: 0,0:00:15.56,0:00:16.04,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}So he tests
+Dialogue: 0,0:00:16.04,0:00:16.52,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}it on his
+Dialogue: 0,0:00:16.52,0:00:17.00,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}wife at the
+Dialogue: 0,0:00:17.00,0:00:18.00,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}kitchen table.
+Dialogue: 0,0:00:18.00,0:00:18.63,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}One.
+Dialogue: 0,0:00:18.63,0:00:19.27,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Two.
+Dialogue: 0,0:00:19.27,0:00:19.91,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Three.
+Dialogue: 0,0:00:19.91,0:00:20.46,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Four.
+Dialogue: 0,0:00:20.46,0:00:21.04,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}And that's where
+Dialogue: 0,0:00:21.04,0:00:21.94,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}she taps out.
+Dialogue: 0,0:00:21.94,0:00:22.18,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Six,
+Dialogue: 0,0:00:22.18,0:00:22.90,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}she tells him,
+Dialogue: 0,0:00:22.90,0:00:23.61,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}is just too
+Dialogue: 0,0:00:23.61,0:00:24.43,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}many.
+Dialogue: 0,0:00:24.43,0:00:24.97,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}And here's the
+Dialogue: 0,0:00:24.97,0:00:25.78,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}crazy part.
+Dialogue: 0,0:00:25.78,0:00:26.66,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}He didn't argue.
+Dialogue: 0,0:00:26.66,0:00:27.32,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}He changed the
+Dialogue: 0,0:00:27.32,0:00:28.36,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}whole system.
+Dialogue: 0,0:00:28.36,0:00:29.02,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}That June,
+Dialogue: 0,0:00:29.02,0:00:29.56,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}the first cash
+Dialogue: 0,0:00:29.56,0:00:30.44,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}machine opens with
+Dialogue: 0,0:00:30.44,0:00:31.65,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}a four-digit code.
+Dialogue: 0,0:00:31.65,0:00:32.33,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Other banks copy
+Dialogue: 0,0:00:32.33,0:00:32.71,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}it.
+Dialogue: 0,0:00:32.71,0:00:33.65,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Then whole countries
+Dialogue: 0,0:00:33.65,0:00:34.51,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}copy them.
+Dialogue: 0,0:00:34.51,0:00:35.10,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Today,
+Dialogue: 0,0:00:35.10,0:00:35.81,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}billions of cards
+Dialogue: 0,0:00:35.81,0:00:36.33,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}run on her
+Dialogue: 0,0:00:36.33,0:00:37.05,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}number.
+Dialogue: 0,0:00:37.05,0:00:37.74,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}But wait.
+Dialogue: 0,0:00:37.74,0:00:38.41,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Four digits is
+Dialogue: 0,0:00:38.41,0:00:39.25,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}only ten thousand
+Dialogue: 0,0:00:39.25,0:00:40.12,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}combinations.
+Dialogue: 0,0:00:40.12,0:00:40.74,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}So why is
+Dialogue: 0,0:00:40.74,0:00:41.57,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}your money still
+Dialogue: 0,0:00:41.57,0:00:42.21,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}safe?
+Dialogue: 0,0:00:42.21,0:00:42.67,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}You see,
+Dialogue: 0,0:00:42.67,0:00:43.25,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}the code was
+Dialogue: 0,0:00:43.25,0:00:44.02,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}never the real
+Dialogue: 0,0:00:44.02,0:00:44.45,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}lock.
+Dialogue: 0,0:00:44.45,0:00:45.33,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}The machine gives
+Dialogue: 0,0:00:45.33,0:00:46.02,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}you three tries,
+Dialogue: 0,0:00:46.02,0:00:46.80,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}then swallows your
+Dialogue: 0,0:00:46.80,0:00:47.33,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}card.
+Dialogue: 0,0:00:47.33,0:00:47.89,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}The length doesn't
+Dialogue: 0,0:00:47.89,0:00:48.74,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}protect you.
+Dialogue: 0,0:00:48.74,0:00:49.81,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}The lockout does.
+Dialogue: 0,0:00:49.81,0:00:50.40,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}In fact,
+Dialogue: 0,0:00:50.40,0:00:51.18,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}banks are allowed
+Dialogue: 0,0:00:51.18,0:00:51.65,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}to give you
+Dialogue: 0,0:00:51.65,0:00:52.12,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}a PIN up
+Dialogue: 0,0:00:52.12,0:00:52.75,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}to twelve digits
+Dialogue: 0,0:00:52.75,0:00:53.18,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}long.
+Dialogue: 0,0:00:53.18,0:00:53.97,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}They just don't.
+Dialogue: 0,0:00:53.97,0:00:54.77,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Because one woman
+Dialogue: 0,0:00:54.77,0:00:55.40,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}at a kitchen
+Dialogue: 0,0:00:55.40,0:00:56.35,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}table decided four
+Dialogue: 0,0:00:56.35,0:00:57.32,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}was enough.
+Dialogue: 0,0:00:57.32,0:00:58.03,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Follow for more
+Dialogue: 0,0:00:58.03,0:00:58.92,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}money secrets your
+Dialogue: 0,0:00:58.92,0:01:00.00,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}bank never explains.
+Dialogue: 0,0:01:00.00,0:01:00.77,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}Comment PIN and
+Dialogue: 0,0:01:00.77,0:01:01.35,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}I'll send you
+Dialogue: 0,0:01:01.35,0:01:01.99,Cap,,0,0,0,,{\fscx92\fscy92\t(0,80,\fscx100\fscy100)}ten more.
