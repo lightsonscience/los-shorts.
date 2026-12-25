@@ -208,5 +208,26 @@
     "length": "1:14",
     "seconds": 74.5,
     "first_line": "In this town, you never open your eyes during grace."
+  },
+  {
+    "file": "confession.mp4",
+    "title": "Confession",
+    "length": "1:22",
+    "seconds": 82.5,
+    "first_line": "In this town, there are two voices in the confession booth."
+  },
+  {
+    "file": "the-crib.mp4",
+    "title": "The Crib",
+    "length": "1:27",
+    "seconds": 87.2,
+    "first_line": "In this town, every baby cries at three in the morning."
+  },
+  {
+    "file": "the-choir.mp4",
+    "title": "The Choir",
+    "length": "1:29",
+    "seconds": 89.1,
+    "first_line": "In this town, the choir hasn't stopped singing in ninety years."
   }
 ]
