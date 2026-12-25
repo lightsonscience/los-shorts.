@@ -138,5 +138,33 @@
     "length": "2:13",
     "seconds": 133.5,
     "first_line": "In this town, if your GPS tells you to lock your doors, get out of the car."
+  },
+  {
+    "file": "when-your-pet-comes-back.mp4",
+    "title": "When Your Pet Comes Back",
+    "length": "4:06",
+    "seconds": 246.8,
+    "first_line": "In this town, if your pet goes missing and comes back home, do not let it know that you know."
+  },
+  {
+    "file": "dont-look-through-the-peephole.mp4",
+    "title": "Don't Look Through The Peephole",
+    "length": "3:39",
+    "seconds": 219.6,
+    "first_line": "In this town, don't look through the peephole at night."
+  },
+  {
+    "file": "the-new-cop-and-the-seven-rules.mp4",
+    "title": "The New Cop And The Seven Rules",
+    "length": "4:22",
+    "seconds": 262.3,
+    "first_line": "In this town, the new cop learns the rules."
+  },
+  {
+    "file": "3-am-ice-cream-truck.mp4",
+    "title": "3 A.M. Ice Cream Truck",
+    "length": "1:17",
+    "seconds": 77.1,
+    "first_line": "In this town, the ice cream truck comes at three in the morning."
   }
 ]
