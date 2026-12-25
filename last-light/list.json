@@ -1,0 +1,30 @@
+[
+  {
+    "file": "the-truth-about-ronald.mp4",
+    "title": "The Truth About Ronald",
+    "length": "1:37",
+    "seconds": 97.0,
+    "first_line": "In this town, everyone knows how Ronald Mikant died. Everyone is lying."
+  },
+  {
+    "file": "take-what-you-were-owed.mp4",
+    "title": "Take What You Were Owed",
+    "length": "1:44",
+    "seconds": 104.0,
+    "first_line": "In this town, once the lake picks you, nobody gets away."
+  },
+  {
+    "file": "not-again.mp4",
+    "title": "Not Again",
+    "length": "2:05",
+    "seconds": 125.7,
+    "first_line": "In this town, the monster never took a single child. We gave it everyone."
+  },
+  {
+    "file": "lock-your-doors.mp4",
+    "title": "Lock Your Doors",
+    "length": "2:13",
+    "seconds": 133.5,
+    "first_line": "In this town, if your GPS tells you to lock your doors, get out of the car."
+  }
+]
