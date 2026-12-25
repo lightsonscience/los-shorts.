@@ -180,5 +180,33 @@
     "length": "1:33",
     "seconds": 93.3,
     "first_line": "In this town, when you turn twelve, your dad locks you in a cage in the woods."
+  },
+  {
+    "file": "last-meal.mp4",
+    "title": "Last Meal",
+    "length": "1:56",
+    "seconds": 116.0,
+    "first_line": "In this town, before the monster eats you, it cooks for you."
+  },
+  {
+    "file": "the-goat.mp4",
+    "title": "The Goat",
+    "length": "1:28",
+    "seconds": 88.0,
+    "first_line": "In this town, a goat walks down the street on two legs."
+  },
+  {
+    "file": "the-angel.mp4",
+    "title": "The Angel",
+    "length": "1:18",
+    "seconds": 78.5,
+    "first_line": "In this town, an angel fell out of the sky."
+  },
+  {
+    "file": "grace.mp4",
+    "title": "Grace",
+    "length": "1:14",
+    "seconds": 74.5,
+    "first_line": "In this town, you never open your eyes during grace."
   }
 ]
