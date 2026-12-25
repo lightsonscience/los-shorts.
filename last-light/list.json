@@ -1,5 +1,12 @@
 [
   {
+    "file": "the-diner.mp4",
+    "title": "The Diner",
+    "length": "3:41",
+    "seconds": 221.1,
+    "first_line": "In this town, I investigate missing persons cases."
+  },
+  {
     "file": "the-truth-about-ronald.mp4",
     "title": "The Truth About Ronald",
     "length": "1:37",
@@ -166,5 +173,12 @@
     "length": "1:17",
     "seconds": 77.1,
     "first_line": "In this town, the ice cream truck comes at three in the morning."
+  },
+  {
+    "file": "catch-your-monster.mp4",
+    "title": "Catch Your Monster",
+    "length": "1:33",
+    "seconds": 93.3,
+    "first_line": "In this town, when you turn twelve, your dad locks you in a cage in the woods."
   }
 ]
