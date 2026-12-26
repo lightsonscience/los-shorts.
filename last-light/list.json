@@ -273,13 +273,6 @@
     "first_line": "In this town, your parents can never tell you they love you. If they do, it hears."
   },
   {
-    "file": "the-garden.mp4",
-    "title": "The Garden",
-    "length": "1:35",
-    "seconds": 95.7,
-    "first_line": "In this town, we don't bury our dead. We plant them."
-  },
-  {
     "file": "krampus.mp4",
     "title": "Krampus",
     "length": "1:51",
@@ -320,5 +313,12 @@
     "length": "1:22",
     "seconds": 82.3,
     "first_line": "In this town, if a stranger smiles at you, you smile back. The ones who don't get given one."
+  },
+  {
+    "file": "the-garden.mp4",
+    "title": "The Garden",
+    "length": "1:28",
+    "seconds": 88.4,
+    "first_line": "In this town, we don't bury our dead. We plant them."
   }
 ]
