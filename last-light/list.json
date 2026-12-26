@@ -418,5 +418,12 @@
     "length": "0:42",
     "seconds": 42.9,
     "first_line": "In this town, every house is four inches smaller on the inside. Dad measured ours three times."
+  },
+  {
+    "file": "lost-and-found.mp4",
+    "title": "Lost and Found",
+    "length": "0:43",
+    "seconds": 43.4,
+    "first_line": "In this town, whatever you lose comes back. You'll find it on the school steps in the morning."
   }
 ]
