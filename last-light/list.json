@@ -273,13 +273,6 @@
     "first_line": "In this town, your parents can never tell you they love you. If they do, it hears."
   },
   {
-    "file": "the-shallow-man.mp4",
-    "title": "The Shallow Man",
-    "length": "1:47",
-    "seconds": 107.8,
-    "first_line": "In this town, there's a man who's only as thick as paper. And he never stops laughing."
-  },
-  {
     "file": "the-garden.mp4",
     "title": "The Garden",
     "length": "1:35",
@@ -306,5 +299,12 @@
     "length": "1:35",
     "seconds": 95.9,
     "first_line": "In this town, if you look away from a scarecrow, it moves. So kids made it a game."
+  },
+  {
+    "file": "the-shallow-man.mp4",
+    "title": "The Shallow Man",
+    "length": "1:35",
+    "seconds": 95.2,
+    "first_line": "In this town, there's a man who's only as thick as paper. And he never stops laughing."
   }
 ]
