@@ -294,17 +294,17 @@
     "first_line": "In this town, Santa doesn't come alone. If you're asleep, you get Santa."
   },
   {
-    "file": "scarecrow.mp4",
-    "title": "Scarecrow",
-    "length": "1:35",
-    "seconds": 95.9,
-    "first_line": "In this town, if you look away from a scarecrow, it moves. So kids made it a game."
-  },
-  {
     "file": "rented.mp4",
     "title": "Rented",
     "length": "1:14",
     "seconds": 74.9,
     "first_line": "In this town, parents rent out their kids at night. You fall asleep."
+  },
+  {
+    "file": "scarecrow.mp4",
+    "title": "Scarecrow",
+    "length": "1:35",
+    "seconds": 95.9,
+    "first_line": "In this town, if you look away from a scarecrow, it moves. So kids made it a game."
   }
 ]
