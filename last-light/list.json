@@ -273,13 +273,6 @@
     "first_line": "In this town, your parents can never tell you they love you. If they do, it hears."
   },
   {
-    "file": "krampus.mp4",
-    "title": "Krampus",
-    "length": "1:51",
-    "seconds": 111.7,
-    "first_line": "In this town, Santa doesn't come alone. If you're asleep, you get Santa."
-  },
-  {
     "file": "rented.mp4",
     "title": "Rented",
     "length": "1:14",
@@ -341,5 +334,12 @@
     "length": "1:31",
     "seconds": 91.4,
     "first_line": "In this town, nobody has to die. You just have to say who goes instead."
+  },
+  {
+    "file": "krampus.mp4",
+    "title": "Krampus",
+    "length": "1:51",
+    "seconds": 111.7,
+    "first_line": "In this town, Santa doesn't come alone. If you're asleep, you get Santa."
   }
 ]
