@@ -448,13 +448,6 @@
     "first_line": "In this town, the tooth fairy doesn't care about baby teeth. She gives you a quarter, to be polite."
   },
   {
-    "file": "not-yet.mp4",
-    "title": "Not Yet",
-    "length": "0:50",
-    "seconds": 50.4,
-    "first_line": "In this town, there's a man under the bridge. He's holding it up."
-  },
-  {
     "file": "peter-wins.mp4",
     "title": "Peter Wins",
     "length": "0:47",
@@ -509,5 +502,12 @@
     "length": "0:41",
     "seconds": 41.1,
     "first_line": "In this town, there's a man in the back of every school picture. In kindergarten, he's way across the gym, by the door."
+  },
+  {
+    "file": "not-yet.mp4",
+    "title": "Not Yet",
+    "length": "0:50",
+    "seconds": 50.4,
+    "first_line": "In this town, there's a man under the bridge. He's holding it up."
   }
 ]
