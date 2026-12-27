@@ -504,13 +504,6 @@
     "first_line": "In this town, there's a foghorn. And the ocean is nine hundred miles away."
   },
   {
-    "file": "postcards.mp4",
-    "title": "Postcards",
-    "length": "1:23",
-    "seconds": 83.1,
-    "first_line": "In this town, missing kids send postcards. One a year, on the day they went missing."
-  },
-  {
     "file": "fresh.mp4",
     "title": "Fresh",
     "length": "2:33",
@@ -530,5 +523,12 @@
     "length": "0:46",
     "seconds": 46.0,
     "first_line": "In this town, we bury people with a string around one finger. It goes up to a bell."
+  },
+  {
+    "file": "postcards.mp4",
+    "title": "Postcards",
+    "length": "1:23",
+    "seconds": 83.1,
+    "first_line": "In this town, missing kids send postcards. One a year, on the day they went missing."
   }
 ]
