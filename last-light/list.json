@@ -509,5 +509,12 @@
     "length": "1:23",
     "seconds": 83.1,
     "first_line": "In this town, missing kids send postcards. One a year, on the day they went missing."
+  },
+  {
+    "file": "fresh.mp4",
+    "title": "Fresh",
+    "length": "2:33",
+    "seconds": 153.4,
+    "first_line": "In this town, when the fog comes in, the grocery store locks you inside. I've never told anyone what we did in there."
   }
 ]
