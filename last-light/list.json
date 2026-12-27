@@ -413,13 +413,6 @@
     "first_line": "In this town, your parents stop tucking you in when you turn six. After that, something else does it."
   },
   {
-    "file": "facing-north.mp4",
-    "title": "Facing North",
-    "length": "0:47",
-    "seconds": 47.3,
-    "first_line": "In this town, on Monday, all the cows were facing the woods. Every single one."
-  },
-  {
     "file": "peter-wins.mp4",
     "title": "Peter Wins",
     "length": "0:47",
@@ -509,5 +502,12 @@
     "length": "0:43",
     "seconds": 43.4,
     "first_line": "In this town, whatever you lose comes back. You'll find it on the school steps in the morning."
+  },
+  {
+    "file": "facing-north.mp4",
+    "title": "Facing North",
+    "length": "0:47",
+    "seconds": 47.3,
+    "first_line": "In this town, on Monday, all the cows were facing the woods. Every single one."
   }
 ]
