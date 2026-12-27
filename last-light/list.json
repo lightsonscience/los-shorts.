@@ -406,13 +406,6 @@
     "first_line": "In this town, there's a foghorn. And the ocean is nine hundred miles away."
   },
   {
-    "file": "get-well.mp4",
-    "title": "Get Well",
-    "length": "0:46",
-    "seconds": 46.1,
-    "first_line": "In this town, when your kid gets sick, you don't call a doctor. You call the man with the van."
-  },
-  {
     "file": "four-inches.mp4",
     "title": "Four Inches",
     "length": "0:42",
@@ -509,5 +502,12 @@
     "length": "0:44",
     "seconds": 44.7,
     "first_line": "In this town, the tooth fairy doesn't care about baby teeth. She gives you a quarter, to be polite."
+  },
+  {
+    "file": "get-well.mp4",
+    "title": "Get Well",
+    "length": "0:46",
+    "seconds": 46.1,
+    "first_line": "In this town, when your kid gets sick, you don't call a doctor. You call the man with the van."
   }
 ]
