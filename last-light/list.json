@@ -399,13 +399,6 @@
     "first_line": "In this town, there's a foghorn. And the ocean is nine hundred miles away."
   },
   {
-    "file": "tucked-in.mp4",
-    "title": "Tucked In",
-    "length": "0:45",
-    "seconds": 45.5,
-    "first_line": "In this town, your parents stop tucking you in when you turn six. After that, something else does it."
-  },
-  {
     "file": "peter-wins.mp4",
     "title": "Peter Wins",
     "length": "0:47",
@@ -509,5 +502,12 @@
     "length": "1:19",
     "seconds": 79.9,
     "first_line": "In this town, there's a woman on Route Nine who waves for help. And you drive right past her."
+  },
+  {
+    "file": "tucked-in.mp4",
+    "title": "Tucked In",
+    "length": "0:45",
+    "seconds": 45.5,
+    "first_line": "In this town, your parents stop tucking you in when you turn six. After that, something else does it."
   }
 ]
