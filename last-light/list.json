@@ -385,13 +385,6 @@
     "first_line": "In this town, missing kids send postcards. One a year, on the day they went missing."
   },
   {
-    "file": "the-foghorn.mp4",
-    "title": "The Foghorn",
-    "length": "1:21",
-    "seconds": 81.8,
-    "first_line": "In this town, there's a foghorn. And the ocean is nine hundred miles away."
-  },
-  {
     "file": "peter-wins.mp4",
     "title": "Peter Wins",
     "length": "0:47",
@@ -509,5 +502,12 @@
     "length": "1:19",
     "seconds": 79.0,
     "first_line": "In this town, if you find candy on your porch, you don't eat it. It started in September."
+  },
+  {
+    "file": "the-foghorn.mp4",
+    "title": "The Foghorn",
+    "length": "1:21",
+    "seconds": 81.8,
+    "first_line": "In this town, there's a foghorn. And the ocean is nine hundred miles away."
   }
 ]
