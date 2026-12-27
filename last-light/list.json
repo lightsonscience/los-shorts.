@@ -455,13 +455,6 @@
     "first_line": ""
   },
   {
-    "file": "picture-day.mp4",
-    "title": "Picture Day",
-    "length": "0:41",
-    "seconds": 41.1,
-    "first_line": ""
-  },
-  {
     "file": "peter-wins.mp4",
     "title": "Peter Wins",
     "length": "0:47",
@@ -508,6 +501,13 @@
     "title": "Aunt Ruth",
     "length": "0:44",
     "seconds": 44.4,
+    "first_line": ""
+  },
+  {
+    "file": "picture-day.mp4",
+    "title": "Picture Day",
+    "length": "0:41",
+    "seconds": 41.1,
     "first_line": ""
   }
 ]
