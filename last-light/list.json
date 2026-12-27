@@ -441,13 +441,6 @@
     "first_line": "In this town, on Monday, all the cows were facing the woods. Every single one."
   },
   {
-    "file": "paid-in-advance.mp4",
-    "title": "Paid in Advance",
-    "length": "0:44",
-    "seconds": 44.7,
-    "first_line": "In this town, the tooth fairy doesn't care about baby teeth. She gives you a quarter, to be polite."
-  },
-  {
     "file": "peter-wins.mp4",
     "title": "Peter Wins",
     "length": "0:47",
@@ -509,5 +502,12 @@
     "length": "0:50",
     "seconds": 50.4,
     "first_line": "In this town, there's a man under the bridge. He's holding it up."
+  },
+  {
+    "file": "paid-in-advance.mp4",
+    "title": "Paid in Advance",
+    "length": "0:44",
+    "seconds": 44.7,
+    "first_line": "In this town, the tooth fairy doesn't care about baby teeth. She gives you a quarter, to be polite."
   }
 ]
