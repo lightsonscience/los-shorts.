@@ -5,5 +5,17 @@
     "youtube_id": "s4j9RuxMnQI",
     "tiktok_done": false,
     "date": "2026-12-26"
+  },
+  {
+    "title": "The Diner",
+    "file": "the-diner.mp4",
+    "tiktok_done": true,
+    "tiktok_date": "2026-12-18"
+  },
+  {
+    "title": "Go Back to Sleep",
+    "file": "go-back-to-sleep.mp4",
+    "tiktok_done": true,
+    "tiktok_date": "2026-12-24"
   }
 ]
