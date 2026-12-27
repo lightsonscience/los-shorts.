@@ -3,8 +3,9 @@
     "title": "Krampus",
     "file": "krampus.mp4",
     "youtube_id": "s4j9RuxMnQI",
-    "tiktok_done": false,
-    "date": "2026-12-26"
+    "tiktok_done": true,
+    "date": "2026-12-26",
+    "tiktok_date": "2026-12-27"
   },
   {
     "title": "The Diner",
@@ -17,5 +18,12 @@
     "file": "go-back-to-sleep.mp4",
     "tiktok_done": true,
     "tiktok_date": "2026-12-24"
+  },
+  {
+    "title": "Rented",
+    "file": "rented.mp4",
+    "youtube_id": "d_FNhF2moc0",
+    "tiktok_done": false,
+    "date": "2026-12-27"
   }
 ]
