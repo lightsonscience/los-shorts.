@@ -385,13 +385,6 @@
     "first_line": "In this town, missing kids send postcards. One a year, on the day they went missing."
   },
   {
-    "file": "route-nine.mp4",
-    "title": "Route Nine",
-    "length": "1:19",
-    "seconds": 79.9,
-    "first_line": "In this town, there's a woman on Route Nine who waves for help. And you drive right past her."
-  },
-  {
     "file": "open-season.mp4",
     "title": "Open Season",
     "length": "1:19",
@@ -509,5 +502,12 @@
     "length": "0:47",
     "seconds": 47.3,
     "first_line": "In this town, on Monday, all the cows were facing the woods. Every single one."
+  },
+  {
+    "file": "route-nine.mp4",
+    "title": "Route Nine",
+    "length": "1:19",
+    "seconds": 79.9,
+    "first_line": "In this town, there's a woman on Route Nine who waves for help. And you drive right past her."
   }
 ]
