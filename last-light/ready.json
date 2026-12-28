@@ -18,80 +18,129 @@
   "file": "the-candles.mp4",
   "youtube_title": "When your candle goes out, so do YOU 🕯️💀",
   "first_line": "In this town, there's a candle under the school with your name on it. When it goes out, so do you.",
-  "seconds": 83.1,
-  "demon": true
+  "seconds": 83.2
  },
  {
   "story": "Whose Turn",
   "file": "whose-turn.mp4",
   "youtube_title": "The doctor doesn't remove the demon. He MOVES it 😱",
   "first_line": "In this town, when a demon gets into a kid, the doctor doesn't take it out. He moves it.",
-  "seconds": 78.9,
-  "demon": true
+  "seconds": 78.8
  },
  {
   "story": "The Test",
   "file": "the-test.mp4",
   "youtube_title": "Everyone in this town gets tested TWICE 😳",
   "first_line": "In this town, you get tested twice. Once when you're born.",
-  "seconds": 90.7,
-  "demon": true
+  "seconds": 90.8
  },
  {
   "story": "Confession",
   "file": "confession.mp4",
   "youtube_title": "There are TWO voices in the confession booth 😨",
   "first_line": "In this town, there are two voices in the confession booth.",
-  "seconds": 82.8,
-  "demon": true
+  "seconds": 82.8
  },
  {
   "story": "I Love You",
   "file": "i-love-you.mp4",
   "youtube_title": "Your parents can NEVER say \"I love you\" in this town 💔😱",
   "first_line": "In this town, your parents can never tell you they love you. If they do, it hears.",
-  "seconds": 92.7,
-  "demon": true
+  "seconds": 92.6
  },
  {
   "story": "The Furnace",
   "file": "the-furnace.mp4",
   "youtube_title": "The thing in the school furnace knows who you miss 🔥😨",
   "first_line": "In this town, there's something in the school furnace. And it knows who you miss.",
-  "seconds": 83.4,
-  "demon": true
+  "seconds": 82.1
  },
  {
   "story": "Smile Back",
   "file": "smile-back.mp4",
   "youtube_title": "If a stranger smiles at you in this town, SMILE BACK 🙂",
   "first_line": "In this town, if a stranger smiles at you, you smile back. The ones who don't get given one.",
-  "seconds": 83.1,
-  "demon": true
+  "seconds": 83.0
  },
  {
   "story": "What Hurts",
   "file": "what-hurts.mp4",
   "youtube_title": "Never tell this school nurse what hurts 😰",
   "first_line": "In this town, the school nurse can make anything stop hurting. You just have to tell her what it is.",
-  "seconds": 90.8,
-  "demon": true
+  "seconds": 90.8
  },
  {
   "story": "Unnamed",
   "file": "unnamed.mp4",
   "youtube_title": "You get 3 days to name your baby in this town... 👶😱",
   "first_line": "In this town, you get three days to name your baby. After that, something else does.",
-  "seconds": 83.5,
-  "demon": true
+  "seconds": 83.6
  },
  {
   "story": "Picture Day",
   "file": "picture-day.mp4",
   "youtube_title": "The same man is in EVERY school picture 📸😨",
   "first_line": "In this town, there's a man in the back of every school picture. In kindergarten, he's way across the gym, by the door.",
-  "seconds": 41.9,
-  "demon": true
+  "seconds": 41.8
+ },
+ {
+  "story": "Scarecrow",
+  "file": "scarecrow.mp4",
+  "youtube_title": "Never look away from the scarecrow in this town 👀",
+  "first_line": "In this town, if you look away from a scarecrow, it moves. So kids made it a game.",
+  "seconds": 96.7
+ },
+ {
+  "story": "The Garden",
+  "file": "the-garden.mp4",
+  "youtube_title": "In this town, we don't bury our dead. We PLANT them 🌱💀",
+  "first_line": "In this town, we don't bury our dead. We plant them.",
+  "seconds": 89.3
+ },
+ {
+  "story": "The Shallow Man",
+  "file": "the-shallow-man.mp4",
+  "youtube_title": "The man as thin as paper never stops laughing 😨",
+  "first_line": "In this town, there's a man who's only as thick as paper. And he never stops laughing.",
+  "seconds": 95.9
+ },
+ {
+  "story": "Last Awake",
+  "file": "last-awake.mp4",
+  "youtube_title": "Don't be the last one awake in this town 😴💀",
+  "first_line": "In this town, the last person awake every night belongs to it. So everybody goes to bed at eight.",
+  "seconds": 88.4
+ },
+ {
+  "story": "Say a Name",
+  "file": "say-a-name.mp4",
+  "youtube_title": "In this town you can cheat death. Just say a name 😳",
+  "first_line": "In this town, nobody has to die. You just have to say who goes instead.",
+  "seconds": 92.3
+ },
+ {
+  "story": "The Truth About Ronald",
+  "file": "the-truth-about-ronald.mp4",
+  "youtube_title": "Everyone is LYING about how Ronald died 🤫 | Part 2",
+  "first_line": "In this town, everyone knows how Ronald Mikant died. Everyone is lying.",
+  "seconds": 98.6,
+  "previous_part": "The Diner"
+ },
+ {
+  "story": "Take What You Were Owed",
+  "file": "take-what-you-were-owed.mp4",
+  "youtube_title": "Once the lake picks you, nobody gets away 😱 | Part 3",
+  "first_line": "In this town, once the lake picks you, nobody gets away.",
+  "seconds": 105.5,
+  "previous_part": "The Truth About Ronald"
+ },
+ {
+  "story": "Not Again",
+  "file": "not-again.mp4",
+  "youtube_title": "The monster never took a single child. We gave it everyone 💀 | Part 4",
+  "first_line": "In this town, the monster never took a single child. We gave it everyone.",
+  "seconds": 96.3,
+  "previous_part": "Take What You Were Owed"
  },
  {
   "story": "Till Midnight",
@@ -113,6 +162,27 @@
   "youtube_title": "This lifeguard hasn't blinked in 50 YEARS 😳",
   "first_line": "In this town, the lifeguard hasn't blinked in fifty years.",
   "seconds": 92.4
+ },
+ {
+  "story": "Last Meal",
+  "file": "last-meal.mp4",
+  "youtube_title": "The monster cooks for you before it eats you 🍽️😨",
+  "first_line": "In this town, before the monster eats you, it cooks for you.",
+  "seconds": 119.6
+ },
+ {
+  "story": "Snowmen",
+  "file": "snowmen.mp4",
+  "youtube_title": "Nobody builds the snowmen in this town... ⛄😱",
+  "first_line": "In this town, nobody builds the snowmen.",
+  "seconds": 106.3
+ },
+ {
+  "story": "Don't Turn Around",
+  "file": "dont-turn-around.mp4",
+  "youtube_title": "Whatever you do, DON'T look behind you 😰",
+  "first_line": "In this town, you never look behind you.",
+  "seconds": 120.9
  },
  {
   "story": "The Other Babysitter",
@@ -185,109 +255,18 @@
   "seconds": 117.5
  },
  {
+  "story": "Go Back to Sleep",
+  "file": "go-back-to-sleep.mp4",
+  "youtube_title": "Someone is rocking your baby. It's not your husband 😨",
+  "first_line": "In this town, if you hear someone rocking your baby at night, make sure it's your husband.",
+  "seconds": 126.7
+ },
+ {
   "story": "The Closet",
   "file": "the-closet.mp4",
   "youtube_title": "911 operators in this town have ONE rule 📞😰",
   "first_line": "In this town, 911 operators have one rule.",
   "seconds": 104.7
- },
- {
-  "story": "Scarecrow",
-  "file": "scarecrow.mp4",
-  "youtube_title": "Never look away from the scarecrow in this town 👀",
-  "first_line": "In this town, if you look away from a scarecrow, it moves. So kids made it a game.",
-  "seconds": 96.7
- },
- {
-  "story": "The Goat",
-  "file": "the-goat.mp4",
-  "youtube_title": "Why is that goat walking on TWO legs? 🐐😱",
-  "first_line": "In this town, a goat walks down the street on two legs.",
-  "seconds": 92.0
- },
- {
-  "story": "Last Meal",
-  "file": "last-meal.mp4",
-  "youtube_title": "The monster cooks for you before it eats you 🍽️😨",
-  "first_line": "In this town, before the monster eats you, it cooks for you.",
-  "seconds": 119.6
- },
- {
-  "story": "The Cave",
-  "file": "the-cave.mp4",
-  "youtube_title": "At 13, you put your hand in the cave and wait... 😰",
-  "first_line": "In this town, when you turn thirteen, you put your hand in the cave, and wait for something to take it.",
-  "seconds": 124.8
- },
- {
-  "story": "Grace",
-  "file": "grace.mp4",
-  "youtube_title": "NEVER open your eyes during grace 🙏😱",
-  "first_line": "In this town, you never open your eyes during grace.",
-  "seconds": 78.7
- },
- {
-  "story": "Snowmen",
-  "file": "snowmen.mp4",
-  "youtube_title": "Nobody builds the snowmen in this town... ⛄😱",
-  "first_line": "In this town, nobody builds the snowmen.",
-  "seconds": 106.3
- },
- {
-  "story": "The Crib",
-  "file": "the-crib.mp4",
-  "youtube_title": "Every baby in this town cries at 3 AM 👶😨",
-  "first_line": "In this town, every baby cries at three in the morning.",
-  "seconds": 87.0
- },
- {
-  "story": "Forty-One Trees",
-  "file": "forty-one-trees.mp4",
-  "youtube_title": "We have 41 trees. Count them every night 🌲😱",
-  "first_line": "In this town, you count the trees behind your house every night before bed. We have forty-one.",
-  "seconds": 84.1
- },
- {
-  "story": "Route Nine",
-  "file": "route-nine.mp4",
-  "youtube_title": "She waves for help on Route Nine. DON'T stop 🚗😨",
-  "first_line": "In this town, there's a woman on Route Nine who waves for help. And you drive right past her.",
-  "seconds": 80.9
- },
- {
-  "story": "Don't Turn Around",
-  "file": "dont-turn-around.mp4",
-  "youtube_title": "Whatever you do, DON'T look behind you 😰",
-  "first_line": "In this town, you never look behind you.",
-  "seconds": 120.9
- },
- {
-  "story": "Shed",
-  "file": "shed.mp4",
-  "youtube_title": "Every dad in this town sheds his SKIN in the spring 😳",
-  "first_line": "In this town, every dad sheds his skin in the spring. Mom hangs it in the attic.",
-  "seconds": 51.3
- },
- {
-  "story": "The Shallow Man",
-  "file": "the-shallow-man.mp4",
-  "youtube_title": "The man as thin as paper never stops laughing 😨",
-  "first_line": "In this town, there's a man who's only as thick as paper. And he never stops laughing.",
-  "seconds": 95.9
- },
- {
-  "story": "The Foghorn",
-  "file": "the-foghorn.mp4",
-  "youtube_title": "We have a foghorn. The ocean is 900 MILES away 🌫️😱",
-  "first_line": "In this town, there's a foghorn. And the ocean is nine hundred miles away.",
-  "seconds": 82.6
- },
- {
-  "story": "The Angel",
-  "file": "the-angel.mp4",
-  "youtube_title": "An angel fell out of the sky in this town 👼😳",
-  "first_line": "In this town, an angel fell out of the sky.",
-  "seconds": 82.2
  },
  {
   "story": "Lock Your Doors",
@@ -311,32 +290,53 @@
   "seconds": 177.3
  },
  {
-  "story": "Last Words",
-  "file": "last-words.mp4",
-  "youtube_title": "The crows in this town repeat your LAST words 🐦‍⬛😱",
-  "first_line": "In this town, the crows repeat the last thing you ever said. Mr.",
-  "seconds": 43.9
+  "story": "The Night Bus",
+  "file": "the-night-bus.mp4",
+  "youtube_title": "The kids on the midnight school bus are waving at you 🚌👋",
+  "first_line": "In this town, a school bus comes at midnight. The kids on it wave at you.",
+  "seconds": 96.0
  },
  {
-  "story": "The Crossing Guard",
-  "file": "the-crossing-guard.mp4",
-  "youtube_title": "The crossing guard stops traffic for something you CAN'T see 🛑😨",
-  "first_line": "In this town, the crossing guard stops traffic for something you can't see. Every morning, at 8:05, he holds up his sign.",
-  "seconds": 46.2
+  "story": "The Crib",
+  "file": "the-crib.mp4",
+  "youtube_title": "Every baby in this town cries at 3 AM 👶😨",
+  "first_line": "In this town, every baby cries at three in the morning.",
+  "seconds": 87.0
  },
  {
-  "story": "Hold Your Breath",
-  "file": "hold-your-breath.mp4",
-  "youtube_title": "ALWAYS hold your breath in this tunnel 🚗😰",
-  "first_line": "In this town, you hold your breath in the tunnel. Tourists think it's a game.",
-  "seconds": 45.6
+  "story": "The Cave",
+  "file": "the-cave.mp4",
+  "youtube_title": "At 13, you put your hand in the cave and wait... 😰",
+  "first_line": "In this town, when you turn thirteen, you put your hand in the cave, and wait for something to take it.",
+  "seconds": 124.8
  },
  {
-  "story": "Facing North",
-  "file": "facing-north.mp4",
-  "youtube_title": "Every cow in this town is facing the woods 🐄😨",
-  "first_line": "In this town, on Monday, all the cows were facing the woods. Every single one.",
-  "seconds": 48.1
+  "story": "The Goat",
+  "file": "the-goat.mp4",
+  "youtube_title": "Why is that goat walking on TWO legs? 🐐😱",
+  "first_line": "In this town, a goat walks down the street on two legs.",
+  "seconds": 92.0
+ },
+ {
+  "story": "The Angel",
+  "file": "the-angel.mp4",
+  "youtube_title": "An angel fell out of the sky in this town 👼😳",
+  "first_line": "In this town, an angel fell out of the sky.",
+  "seconds": 82.2
+ },
+ {
+  "story": "Grace",
+  "file": "grace.mp4",
+  "youtube_title": "NEVER open your eyes during grace 🙏😱",
+  "first_line": "In this town, you never open your eyes during grace.",
+  "seconds": 78.7
+ },
+ {
+  "story": "The Choir",
+  "file": "the-choir.mp4",
+  "youtube_title": "This choir hasn't stopped singing in 90 YEARS 🎶😱",
+  "first_line": "In this town, the choir hasn't stopped singing in ninety years.",
+  "seconds": 88.8
  },
  {
   "story": "The Poster Girl",
@@ -346,11 +346,130 @@
   "seconds": 80.2
  },
  {
-  "story": "Bells",
-  "file": "bells.mp4",
-  "youtube_title": "In this town, the dead can ring for help 🔔😱",
-  "first_line": "In this town, we bury people with a string around one finger. It goes up to a bell.",
-  "seconds": 49.9
+  "story": "Forty-One Trees",
+  "file": "forty-one-trees.mp4",
+  "youtube_title": "We have 41 trees. Count them every night 🌲😱",
+  "first_line": "In this town, you count the trees behind your house every night before bed. We have forty-one.",
+  "seconds": 84.1
+ },
+ {
+  "story": "Route Nine",
+  "file": "route-nine.mp4",
+  "youtube_title": "She waves for help on Route Nine. DON'T stop 🚗😨",
+  "first_line": "In this town, there's a woman on Route Nine who waves for help. And you drive right past her.",
+  "seconds": 80.9
+ },
+ {
+  "story": "Open Season",
+  "file": "open-season.mp4",
+  "youtube_title": "Found candy on your porch? DON'T eat it 🍬😨",
+  "first_line": "In this town, if you find candy on your porch, you don't eat it. It started in September.",
+  "seconds": 79.7
+ },
+ {
+  "story": "Peter Wins",
+  "file": "peter-wins.mp4",
+  "youtube_title": "This game of hide-and-seek started in 1974 👀😱",
+  "first_line": "In this town, there's a game of hide-and-seek that started in 1974. Nobody ever found Peter.",
+  "seconds": 48.4
+ },
+ {
+  "story": "The Crossing Guard",
+  "file": "the-crossing-guard.mp4",
+  "youtube_title": "The crossing guard stops traffic for something you CAN'T see 🛑😨",
+  "first_line": "In this town, the crossing guard stops traffic for something you can't see. Every morning, at 8:05, he holds up his sign.",
+  "seconds": 46.2
+ },
+ {
+  "story": "Last Words",
+  "file": "last-words.mp4",
+  "youtube_title": "The crows in this town repeat your LAST words 🐦‍⬛😱",
+  "first_line": "In this town, the crows repeat the last thing you ever said. Mr.",
+  "seconds": 43.9
+ },
+ {
+  "story": "The Extra Hour",
+  "file": "the-extra-hour.mp4",
+  "youtube_title": "When the clocks go back, STAY IN BED 🕑😱",
+  "first_line": "In this town, when the clocks go back, you stay in bed. Two o'clock happens twice.",
+  "seconds": 44.9
+ },
+ {
+  "story": "Hold Your Breath",
+  "file": "hold-your-breath.mp4",
+  "youtube_title": "ALWAYS hold your breath in this tunnel 🚗😰",
+  "first_line": "In this town, you hold your breath in the tunnel. Tourists think it's a game.",
+  "seconds": 45.6
+ },
+ {
+  "story": "Higher",
+  "file": "higher.mp4",
+  "youtube_title": "Somebody has to push the empty swing. FOREVER 😨",
+  "first_line": "In this town, somebody's dad is always pushing the empty swing. There's a sign-up sheet.",
+  "seconds": 51.7
+ },
+ {
+  "story": "Aunt Ruth",
+  "file": "aunt-ruth.mp4",
+  "youtube_title": "Bad kids get sent to Aunt Ruth. They come back QUIET 🤫😱",
+  "first_line": "In this town, bad kids go stay with Aunt Ruth. They come home so polite.",
+  "seconds": 45.2
+ },
+ {
+  "story": "Not Yet",
+  "file": "not-yet.mp4",
+  "youtube_title": "He's held this bridge up since 1931. Don't make him let go 🌉😨",
+  "first_line": "In this town, there's a man under the bridge. He's holding it up.",
+  "seconds": 51.3
+ },
+ {
+  "story": "Paid in Advance",
+  "file": "paid-in-advance.mp4",
+  "youtube_title": "The tooth fairy doesn't want BABY teeth 🦷😱",
+  "first_line": "In this town, the tooth fairy doesn't care about baby teeth. She gives you a quarter, to be polite.",
+  "seconds": 45.5
+ },
+ {
+  "story": "Get Well",
+  "file": "get-well.mp4",
+  "youtube_title": "Never call the man with the van when you're sick 🚐😰",
+  "first_line": "In this town, when your kid gets sick, you don't call a doctor. You call the man with the van.",
+  "seconds": 47.1
+ },
+ {
+  "story": "Four Inches",
+  "file": "four-inches.mp4",
+  "youtube_title": "Every house in this town is 4 inches smaller INSIDE 📏😨",
+  "first_line": "In this town, every house is four inches smaller on the inside. Dad measured ours three times.",
+  "seconds": 43.8
+ },
+ {
+  "story": "Lost and Found",
+  "file": "lost-and-found.mp4",
+  "youtube_title": "In this town, whatever you lose COMES BACK 🧤😨",
+  "first_line": "In this town, whatever you lose comes back. You'll find it on the school steps in the morning.",
+  "seconds": 44.1
+ },
+ {
+  "story": "Facing North",
+  "file": "facing-north.mp4",
+  "youtube_title": "Every cow in this town is facing the woods 🐄😨",
+  "first_line": "In this town, on Monday, all the cows were facing the woods. Every single one.",
+  "seconds": 48.1
+ },
+ {
+  "story": "Tucked In",
+  "file": "tucked-in.mp4",
+  "youtube_title": "After you turn 6, something else tucks you in 🛏️😱",
+  "first_line": "In this town, your parents stop tucking you in when you turn six. After that, something else does it.",
+  "seconds": 46.2
+ },
+ {
+  "story": "The Foghorn",
+  "file": "the-foghorn.mp4",
+  "youtube_title": "We have a foghorn. The ocean is 900 MILES away 🌫️😱",
+  "first_line": "In this town, there's a foghorn. And the ocean is nine hundred miles away.",
+  "seconds": 82.6
  },
  {
   "story": "Fresh",
@@ -358,5 +477,19 @@
   "youtube_title": "When the fog comes, the grocery store LOCKS you in 🌫️😨",
   "first_line": "In this town, when the fog comes in, the grocery store locks you inside. I've never told anyone what we did in there.",
   "seconds": 157.5
+ },
+ {
+  "story": "Shed",
+  "file": "shed.mp4",
+  "youtube_title": "Every dad in this town sheds his SKIN in the spring 😳",
+  "first_line": "In this town, every dad sheds his skin in the spring. Mom hangs it in the attic.",
+  "seconds": 51.3
+ },
+ {
+  "story": "Bells",
+  "file": "bells.mp4",
+  "youtube_title": "In this town, the dead can ring for help 🔔😱",
+  "first_line": "In this town, we bury people with a string around one finger. It goes up to a bell.",
+  "seconds": 49.9
  }
 ]

@@ -1,534 +1,534 @@
 [
-  {
-    "file": "the-diner.mp4",
-    "title": "The Diner",
-    "length": "3:41",
-    "seconds": 221.1,
-    "first_line": "In this town, I investigate missing persons cases."
-  },
-  {
-    "file": "the-truth-about-ronald.mp4",
-    "title": "The Truth About Ronald",
-    "length": "1:38",
-    "seconds": 98.6,
-    "first_line": "In this town, everyone knows how Ronald Mikant died. Everyone is lying."
-  },
-  {
-    "file": "take-what-you-were-owed.mp4",
-    "title": "Take What You Were Owed",
-    "length": "1:45",
-    "seconds": 105.5,
-    "first_line": "In this town, once the lake picks you, nobody gets away."
-  },
-  {
-    "file": "not-again.mp4",
-    "title": "Not Again",
-    "length": "1:36",
-    "seconds": 96.3,
-    "first_line": "In this town, the monster never took a single child. We gave it everyone."
-  },
-  {
-    "file": "till-midnight.mp4",
-    "title": "Till Midnight",
-    "length": "2:32",
-    "seconds": 152.0,
-    "first_line": "In this town, one night a year, your parents hunt you down."
-  },
-  {
-    "file": "the-mask.mp4",
-    "title": "The Mask",
-    "length": "1:32",
-    "seconds": 92.8,
-    "first_line": "In this town, every night, there's one extra person in your house."
-  },
-  {
-    "file": "the-night-lifeguard.mp4",
-    "title": "The Night Lifeguard",
-    "length": "1:32",
-    "seconds": 92.4,
-    "first_line": "In this town, the lifeguard hasn't blinked in fifty years."
-  },
-  {
-    "file": "snowmen.mp4",
-    "title": "Snowmen",
-    "length": "1:46",
-    "seconds": 106.3,
-    "first_line": "In this town, nobody builds the snowmen."
-  },
-  {
-    "file": "dont-turn-around.mp4",
-    "title": "Don't Turn Around",
-    "length": "2:00",
-    "seconds": 120.9,
-    "first_line": "In this town, you never look behind you."
-  },
-  {
-    "file": "the-other-babysitter.mp4",
-    "title": "The Other Babysitter",
-    "length": "2:07",
-    "seconds": 127.0,
-    "first_line": "In this town, if the kids say there's another babysitter, ask them what she told them to do."
-  },
-  {
-    "file": "count-back-from-ten.mp4",
-    "title": "Count Back From Ten",
-    "length": "2:26",
-    "seconds": 146.2,
-    "first_line": "In this town, if the nurse tells you to count back from ten, do not stop when they say it's over."
-  },
-  {
-    "file": "twenty-three.mp4",
-    "title": "Twenty-Three",
-    "length": "2:07",
-    "seconds": 127.1,
-    "first_line": "In this town, bus drivers count the children twice."
-  },
-  {
-    "file": "the-chair.mp4",
-    "title": "The Chair",
-    "length": "2:13",
-    "seconds": 133.8,
-    "first_line": "In this town, if a house comes with a chair facing the wall, do not turn it around."
-  },
-  {
-    "file": "the-second-voice.mp4",
-    "title": "The Second Voice",
-    "length": "2:16",
-    "seconds": 136.0,
-    "first_line": "In this town, if your hearing aids pick up someone who isn't in the room, take them out."
-  },
-  {
-    "file": "familiar-face.mp4",
-    "title": "Familiar Face",
-    "length": "1:59",
-    "seconds": 119.1,
-    "first_line": "In this town, if your doorbell camera asks, \"Is this you?\", never press yes."
-  },
-  {
-    "file": "the-match.mp4",
-    "title": "The Match",
-    "length": "2:01",
-    "seconds": 121.0,
-    "first_line": "In this town, if a DNA test says you have a sister, do not write back."
-  },
-  {
-    "file": "two-keys.mp4",
-    "title": "Two Keys",
-    "length": "2:05",
-    "seconds": 125.3,
-    "first_line": "In this town, the motel gives everyone two keys."
-  },
-  {
-    "file": "one-new-message.mp4",
-    "title": "One New Message",
-    "length": "1:57",
-    "seconds": 117.5,
-    "first_line": "In this town, if you get a voicemail from your own number, do not listen to it."
-  },
-  {
-    "file": "go-back-to-sleep.mp4",
-    "title": "Go Back to Sleep",
-    "length": "2:02",
-    "seconds": 122.6,
-    "first_line": "In this town, if you hear someone rocking your baby at night, make sure it's your husband."
-  },
-  {
-    "file": "the-closet.mp4",
-    "title": "The Closet",
-    "length": "1:44",
-    "seconds": 104.7,
-    "first_line": "In this town, 911 operators have one rule."
-  },
-  {
-    "file": "lock-your-doors.mp4",
-    "title": "Lock Your Doors",
-    "length": "2:17",
-    "seconds": 137.5,
-    "first_line": "In this town, if your GPS tells you to lock your doors, get out of the car."
-  },
-  {
-    "file": "when-your-pet-comes-back.mp4",
-    "title": "When Your Pet Comes Back",
-    "length": "2:58",
-    "seconds": 178.7,
-    "first_line": "In this town, if your pet goes missing and comes back home, do not let it know that you know."
-  },
-  {
-    "file": "dont-look-through-the-peephole.mp4",
-    "title": "Don't Look Through The Peephole",
-    "length": "2:57",
-    "seconds": 177.3,
-    "first_line": "In this town, don't look through the peephole at night."
-  },
-  {
-    "file": "the-new-cop-and-the-seven-rules.mp4",
-    "title": "The New Cop And The Seven Rules",
-    "length": "4:22",
-    "seconds": 262.3,
-    "first_line": "In this town, the new cop learns the rules."
-  },
-  {
-    "file": "3-am-ice-cream-truck.mp4",
-    "title": "3 A.M. Ice Cream Truck",
-    "length": "1:17",
-    "seconds": 77.1,
-    "first_line": "In this town, the ice cream truck comes at three in the morning."
-  },
-  {
-    "file": "catch-your-monster.mp4",
-    "title": "Catch Your Monster",
-    "length": "1:33",
-    "seconds": 93.3,
-    "first_line": "In this town, when you turn twelve, your dad locks you in a cage in the woods."
-  },
-  {
-    "file": "the-goat.mp4",
-    "title": "The Goat",
-    "length": "1:32",
-    "seconds": 92.0,
-    "first_line": "In this town, a goat walks down the street on two legs."
-  },
-  {
-    "file": "grace.mp4",
-    "title": "Grace",
-    "length": "1:18",
-    "seconds": 78.7,
-    "first_line": "In this town, you never open your eyes during grace."
-  },
-  {
-    "file": "confession.mp4",
-    "title": "Confession",
-    "length": "1:22",
-    "seconds": 82.8,
-    "first_line": "In this town, there are two voices in the confession booth."
-  },
-  {
-    "file": "the-crib.mp4",
-    "title": "The Crib",
-    "length": "1:27",
-    "seconds": 87.0,
-    "first_line": "In this town, every baby cries at three in the morning."
-  },
-  {
-    "file": "the-choir.mp4",
-    "title": "The Choir",
-    "length": "1:28",
-    "seconds": 88.8,
-    "first_line": "In this town, the choir hasn't stopped singing in ninety years."
-  },
-  {
-    "file": "the-furnace.mp4",
-    "title": "The Furnace",
-    "length": "1:22",
-    "seconds": 82.1,
-    "first_line": "In this town, there's something in the school furnace. And it knows who you miss."
-  },
-  {
-    "file": "the-cave.mp4",
-    "title": "The Cave",
-    "length": "2:04",
-    "seconds": 124.8,
-    "first_line": "In this town, when you turn thirteen, you put your hand in the cave, and wait for something to take it."
-  },
-  {
-    "file": "whose-turn.mp4",
-    "title": "Whose Turn",
-    "length": "1:18",
-    "seconds": 78.8,
-    "first_line": "In this town, when a demon gets into a kid, the doctor doesn't take it out. He moves it."
-  },
-  {
-    "file": "the-candles.mp4",
-    "title": "The Candles",
-    "length": "1:23",
-    "seconds": 83.2,
-    "first_line": "In this town, there's a candle under the school with your name on it. When it goes out, so do you."
-  },
-  {
-    "file": "the-test.mp4",
-    "title": "The Test",
-    "length": "1:30",
-    "seconds": 90.8,
-    "first_line": "In this town, you get tested twice. Once when you're born."
-  },
-  {
-    "file": "i-love-you.mp4",
-    "title": "I Love You",
-    "length": "1:32",
-    "seconds": 92.6,
-    "first_line": "In this town, your parents can never tell you they love you. If they do, it hears."
-  },
-  {
-    "file": "scarecrow.mp4",
-    "title": "Scarecrow",
-    "length": "1:36",
-    "seconds": 96.7,
-    "first_line": "In this town, if you look away from a scarecrow, it moves. So kids made it a game."
-  },
-  {
-    "file": "the-shallow-man.mp4",
-    "title": "The Shallow Man",
-    "length": "1:35",
-    "seconds": 95.9,
-    "first_line": "In this town, there's a man who's only as thick as paper. And he never stops laughing."
-  },
-  {
-    "file": "unnamed.mp4",
-    "title": "Unnamed",
-    "length": "1:23",
-    "seconds": 83.6,
-    "first_line": "In this town, you get three days to name your baby. After that, something else does."
-  },
-  {
-    "file": "smile-back.mp4",
-    "title": "Smile Back",
-    "length": "1:23",
-    "seconds": 83.0,
-    "first_line": "In this town, if a stranger smiles at you, you smile back. The ones who don't get given one."
-  },
-  {
-    "file": "the-garden.mp4",
-    "title": "The Garden",
-    "length": "1:29",
-    "seconds": 89.3,
-    "first_line": "In this town, we don't bury our dead. We plant them."
-  },
-  {
-    "file": "what-hurts.mp4",
-    "title": "What Hurts",
-    "length": "1:30",
-    "seconds": 90.8,
-    "first_line": "In this town, the school nurse can make anything stop hurting. You just have to tell her what it is."
-  },
-  {
-    "file": "last-awake.mp4",
-    "title": "Last Awake",
-    "length": "1:28",
-    "seconds": 88.4,
-    "first_line": "In this town, the last person awake every night belongs to it. So everybody goes to bed at eight."
-  },
-  {
-    "file": "say-a-name.mp4",
-    "title": "Say a Name",
-    "length": "1:32",
-    "seconds": 92.3,
-    "first_line": "In this town, nobody has to die. You just have to say who goes instead."
-  },
-  {
-    "file": "krampus.mp4",
-    "title": "Krampus",
-    "length": "1:52",
-    "seconds": 112.4,
-    "first_line": "In this town, Santa doesn't come alone. If you're asleep, you get Santa."
-  },
-  {
-    "file": "rented.mp4",
-    "title": "Rented",
-    "length": "1:16",
-    "seconds": 76.7,
-    "first_line": "In this town, parents rent out their kids at night. You fall asleep."
-  },
-  {
-    "file": "the-angel.mp4",
-    "title": "The Angel",
-    "length": "1:22",
-    "seconds": 82.2,
-    "first_line": "In this town, an angel fell out of the sky."
-  },
-  {
-    "file": "last-meal.mp4",
-    "title": "Last Meal",
-    "length": "1:59",
-    "seconds": 119.6,
-    "first_line": "In this town, before the monster eats you, it cooks for you."
-  },
-  {
-    "file": "the-night-bus.mp4",
-    "title": "The Night Bus",
-    "length": "1:36",
-    "seconds": 96.0,
-    "first_line": "In this town, a school bus comes at midnight. The kids on it wave at you."
-  },
-  {
-    "file": "hide-from-your-parents.mp4",
-    "title": "Hide From Your Parents",
-    "length": "1:35",
-    "seconds": 95.7,
-    "first_line": "In this town, one night a year, your parents come looking for you. And you do not want to be found."
-  },
-  {
-    "file": "the-deer.mp4",
-    "title": "The Deer",
-    "length": "1:29",
-    "seconds": 89.5,
-    "first_line": "In this town, if a deer stands up, you keep talking. You don't stop."
-  },
-  {
-    "file": "the-poster-girl.mp4",
-    "title": "The Poster Girl",
-    "length": "1:20",
-    "seconds": 80.2,
-    "first_line": "In this town, a little girl named Emma has been missing for sixty years. And every year, we go look for her."
-  },
-  {
-    "file": "forty-one-trees.mp4",
-    "title": "Forty-One Trees",
-    "length": "1:24",
-    "seconds": 84.1,
-    "first_line": "In this town, you count the trees behind your house every night before bed. We have forty-one."
-  },
-  {
-    "file": "peter-wins.mp4",
-    "title": "Peter Wins",
-    "length": "0:48",
-    "seconds": 48.4,
-    "first_line": "In this town, there's a game of hide-and-seek that started in 1974. Nobody ever found Peter."
-  },
-  {
-    "file": "the-crossing-guard.mp4",
-    "title": "The Crossing Guard",
-    "length": "0:46",
-    "seconds": 46.2,
-    "first_line": "In this town, the crossing guard stops traffic for something you can't see. Every morning, at 8:05, he holds up his sign."
-  },
-  {
-    "file": "last-words.mp4",
-    "title": "Last Words",
-    "length": "0:43",
-    "seconds": 43.9,
-    "first_line": "In this town, the crows repeat the last thing you ever said. Mr."
-  },
-  {
-    "file": "the-extra-hour.mp4",
-    "title": "The Extra Hour",
-    "length": "0:44",
-    "seconds": 44.9,
-    "first_line": "In this town, when the clocks go back, you stay in bed. Two o'clock happens twice."
-  },
-  {
-    "file": "hold-your-breath.mp4",
-    "title": "Hold Your Breath",
-    "length": "0:45",
-    "seconds": 45.6,
-    "first_line": "In this town, you hold your breath in the tunnel. Tourists think it's a game."
-  },
-  {
-    "file": "higher.mp4",
-    "title": "Higher",
-    "length": "0:51",
-    "seconds": 51.7,
-    "first_line": "In this town, somebody's dad is always pushing the empty swing. There's a sign-up sheet."
-  },
-  {
-    "file": "aunt-ruth.mp4",
-    "title": "Aunt Ruth",
-    "length": "0:45",
-    "seconds": 45.2,
-    "first_line": "In this town, bad kids go stay with Aunt Ruth. They come home so polite."
-  },
-  {
-    "file": "picture-day.mp4",
-    "title": "Picture Day",
-    "length": "0:41",
-    "seconds": 41.8,
-    "first_line": "In this town, there's a man in the back of every school picture. In kindergarten, he's way across the gym, by the door."
-  },
-  {
-    "file": "not-yet.mp4",
-    "title": "Not Yet",
-    "length": "0:51",
-    "seconds": 51.3,
-    "first_line": "In this town, there's a man under the bridge. He's holding it up."
-  },
-  {
-    "file": "paid-in-advance.mp4",
-    "title": "Paid in Advance",
-    "length": "0:45",
-    "seconds": 45.5,
-    "first_line": "In this town, the tooth fairy doesn't care about baby teeth. She gives you a quarter, to be polite."
-  },
-  {
-    "file": "get-well.mp4",
-    "title": "Get Well",
-    "length": "0:47",
-    "seconds": 47.1,
-    "first_line": "In this town, when your kid gets sick, you don't call a doctor. You call the man with the van."
-  },
-  {
-    "file": "four-inches.mp4",
-    "title": "Four Inches",
-    "length": "0:43",
-    "seconds": 43.8,
-    "first_line": "In this town, every house is four inches smaller on the inside. Dad measured ours three times."
-  },
-  {
-    "file": "lost-and-found.mp4",
-    "title": "Lost and Found",
-    "length": "0:44",
-    "seconds": 44.1,
-    "first_line": "In this town, whatever you lose comes back. You'll find it on the school steps in the morning."
-  },
-  {
-    "file": "facing-north.mp4",
-    "title": "Facing North",
-    "length": "0:48",
-    "seconds": 48.1,
-    "first_line": "In this town, on Monday, all the cows were facing the woods. Every single one."
-  },
-  {
-    "file": "route-nine.mp4",
-    "title": "Route Nine",
-    "length": "1:20",
-    "seconds": 80.9,
-    "first_line": "In this town, there's a woman on Route Nine who waves for help. And you drive right past her."
-  },
-  {
-    "file": "tucked-in.mp4",
-    "title": "Tucked In",
-    "length": "0:46",
-    "seconds": 46.2,
-    "first_line": "In this town, your parents stop tucking you in when you turn six. After that, something else does it."
-  },
-  {
-    "file": "open-season.mp4",
-    "title": "Open Season",
-    "length": "1:19",
-    "seconds": 79.7,
-    "first_line": "In this town, if you find candy on your porch, you don't eat it. It started in September."
-  },
-  {
-    "file": "the-foghorn.mp4",
-    "title": "The Foghorn",
-    "length": "1:22",
-    "seconds": 82.6,
-    "first_line": "In this town, there's a foghorn. And the ocean is nine hundred miles away."
-  },
-  {
-    "file": "fresh.mp4",
-    "title": "Fresh",
-    "length": "2:37",
-    "seconds": 157.5,
-    "first_line": "In this town, when the fog comes in, the grocery store locks you inside. I've never told anyone what we did in there."
-  },
-  {
-    "file": "shed.mp4",
-    "title": "Shed",
-    "length": "0:51",
-    "seconds": 51.3,
-    "first_line": "In this town, every dad sheds his skin in the spring. Mom hangs it in the attic."
-  },
-  {
-    "file": "bells.mp4",
-    "title": "Bells",
-    "length": "0:49",
-    "seconds": 49.9,
-    "first_line": "In this town, we bury people with a string around one finger. It goes up to a bell."
-  },
-  {
-    "file": "postcards.mp4",
-    "title": "Postcards",
-    "length": "1:27",
-    "seconds": 87.1,
-    "first_line": "In this town, missing kids send postcards. One a year, on the day they went missing."
-  }
+ {
+  "file": "the-diner.mp4",
+  "title": "The Diner",
+  "length": "3:41",
+  "seconds": 221.1,
+  "first_line": "In this town, I investigate missing persons cases."
+ },
+ {
+  "file": "the-truth-about-ronald.mp4",
+  "title": "The Truth About Ronald",
+  "length": "1:38",
+  "seconds": 98.6,
+  "first_line": "In this town, everyone knows how Ronald Mikant died. Everyone is lying."
+ },
+ {
+  "file": "take-what-you-were-owed.mp4",
+  "title": "Take What You Were Owed",
+  "length": "1:45",
+  "seconds": 105.5,
+  "first_line": "In this town, once the lake picks you, nobody gets away."
+ },
+ {
+  "file": "not-again.mp4",
+  "title": "Not Again",
+  "length": "1:36",
+  "seconds": 96.3,
+  "first_line": "In this town, the monster never took a single child. We gave it everyone."
+ },
+ {
+  "file": "till-midnight.mp4",
+  "title": "Till Midnight",
+  "length": "2:32",
+  "seconds": 152.0,
+  "first_line": "In this town, one night a year, your parents hunt you down."
+ },
+ {
+  "file": "the-mask.mp4",
+  "title": "The Mask",
+  "length": "1:32",
+  "seconds": 92.8,
+  "first_line": "In this town, every night, there's one extra person in your house."
+ },
+ {
+  "file": "the-night-lifeguard.mp4",
+  "title": "The Night Lifeguard",
+  "length": "1:32",
+  "seconds": 92.4,
+  "first_line": "In this town, the lifeguard hasn't blinked in fifty years."
+ },
+ {
+  "file": "snowmen.mp4",
+  "title": "Snowmen",
+  "length": "1:46",
+  "seconds": 106.3,
+  "first_line": "In this town, nobody builds the snowmen."
+ },
+ {
+  "file": "dont-turn-around.mp4",
+  "title": "Don't Turn Around",
+  "length": "2:00",
+  "seconds": 120.9,
+  "first_line": "In this town, you never look behind you."
+ },
+ {
+  "file": "the-other-babysitter.mp4",
+  "title": "The Other Babysitter",
+  "length": "2:07",
+  "seconds": 127.0,
+  "first_line": "In this town, if the kids say there's another babysitter, ask them what she told them to do."
+ },
+ {
+  "file": "count-back-from-ten.mp4",
+  "title": "Count Back From Ten",
+  "length": "2:26",
+  "seconds": 146.2,
+  "first_line": "In this town, if the nurse tells you to count back from ten, do not stop when they say it's over."
+ },
+ {
+  "file": "twenty-three.mp4",
+  "title": "Twenty-Three",
+  "length": "2:07",
+  "seconds": 127.1,
+  "first_line": "In this town, bus drivers count the children twice."
+ },
+ {
+  "file": "the-chair.mp4",
+  "title": "The Chair",
+  "length": "2:13",
+  "seconds": 133.8,
+  "first_line": "In this town, if a house comes with a chair facing the wall, do not turn it around."
+ },
+ {
+  "file": "the-second-voice.mp4",
+  "title": "The Second Voice",
+  "length": "2:16",
+  "seconds": 136.0,
+  "first_line": "In this town, if your hearing aids pick up someone who isn't in the room, take them out."
+ },
+ {
+  "file": "familiar-face.mp4",
+  "title": "Familiar Face",
+  "length": "1:59",
+  "seconds": 119.1,
+  "first_line": "In this town, if your doorbell camera asks, \"Is this you?\", never press yes."
+ },
+ {
+  "file": "the-match.mp4",
+  "title": "The Match",
+  "length": "2:01",
+  "seconds": 121.0,
+  "first_line": "In this town, if a DNA test says you have a sister, do not write back."
+ },
+ {
+  "file": "two-keys.mp4",
+  "title": "Two Keys",
+  "length": "2:05",
+  "seconds": 125.3,
+  "first_line": "In this town, the motel gives everyone two keys."
+ },
+ {
+  "file": "one-new-message.mp4",
+  "title": "One New Message",
+  "length": "1:57",
+  "seconds": 117.5,
+  "first_line": "In this town, if you get a voicemail from your own number, do not listen to it."
+ },
+ {
+  "file": "go-back-to-sleep.mp4",
+  "title": "Go Back to Sleep",
+  "length": "2:07",
+  "seconds": 126.7,
+  "first_line": "In this town, if you hear someone rocking your baby at night, make sure it's your husband."
+ },
+ {
+  "file": "the-closet.mp4",
+  "title": "The Closet",
+  "length": "1:44",
+  "seconds": 104.7,
+  "first_line": "In this town, 911 operators have one rule."
+ },
+ {
+  "file": "lock-your-doors.mp4",
+  "title": "Lock Your Doors",
+  "length": "2:17",
+  "seconds": 137.5,
+  "first_line": "In this town, if your GPS tells you to lock your doors, get out of the car."
+ },
+ {
+  "file": "when-your-pet-comes-back.mp4",
+  "title": "When Your Pet Comes Back",
+  "length": "2:58",
+  "seconds": 178.7,
+  "first_line": "In this town, if your pet goes missing and comes back home, do not let it know that you know."
+ },
+ {
+  "file": "dont-look-through-the-peephole.mp4",
+  "title": "Don't Look Through The Peephole",
+  "length": "2:57",
+  "seconds": 177.3,
+  "first_line": "In this town, don't look through the peephole at night."
+ },
+ {
+  "file": "the-new-cop-and-the-seven-rules.mp4",
+  "title": "The New Cop And The Seven Rules",
+  "length": "4:22",
+  "seconds": 262.3,
+  "first_line": "In this town, the new cop learns the rules."
+ },
+ {
+  "file": "3-am-ice-cream-truck.mp4",
+  "title": "3 A.M. Ice Cream Truck",
+  "length": "1:17",
+  "seconds": 77.1,
+  "first_line": "In this town, the ice cream truck comes at three in the morning."
+ },
+ {
+  "file": "catch-your-monster.mp4",
+  "title": "Catch Your Monster",
+  "length": "1:33",
+  "seconds": 93.3,
+  "first_line": "In this town, when you turn twelve, your dad locks you in a cage in the woods."
+ },
+ {
+  "file": "the-goat.mp4",
+  "title": "The Goat",
+  "length": "1:32",
+  "seconds": 92.0,
+  "first_line": "In this town, a goat walks down the street on two legs."
+ },
+ {
+  "file": "grace.mp4",
+  "title": "Grace",
+  "length": "1:18",
+  "seconds": 78.7,
+  "first_line": "In this town, you never open your eyes during grace."
+ },
+ {
+  "file": "confession.mp4",
+  "title": "Confession",
+  "length": "1:22",
+  "seconds": 82.8,
+  "first_line": "In this town, there are two voices in the confession booth."
+ },
+ {
+  "file": "the-crib.mp4",
+  "title": "The Crib",
+  "length": "1:27",
+  "seconds": 87.0,
+  "first_line": "In this town, every baby cries at three in the morning."
+ },
+ {
+  "file": "the-choir.mp4",
+  "title": "The Choir",
+  "length": "1:28",
+  "seconds": 88.8,
+  "first_line": "In this town, the choir hasn't stopped singing in ninety years."
+ },
+ {
+  "file": "the-furnace.mp4",
+  "title": "The Furnace",
+  "length": "1:22",
+  "seconds": 82.1,
+  "first_line": "In this town, there's something in the school furnace. And it knows who you miss."
+ },
+ {
+  "file": "the-cave.mp4",
+  "title": "The Cave",
+  "length": "2:04",
+  "seconds": 124.8,
+  "first_line": "In this town, when you turn thirteen, you put your hand in the cave, and wait for something to take it."
+ },
+ {
+  "file": "whose-turn.mp4",
+  "title": "Whose Turn",
+  "length": "1:18",
+  "seconds": 78.8,
+  "first_line": "In this town, when a demon gets into a kid, the doctor doesn't take it out. He moves it."
+ },
+ {
+  "file": "the-candles.mp4",
+  "title": "The Candles",
+  "length": "1:23",
+  "seconds": 83.2,
+  "first_line": "In this town, there's a candle under the school with your name on it. When it goes out, so do you."
+ },
+ {
+  "file": "the-test.mp4",
+  "title": "The Test",
+  "length": "1:30",
+  "seconds": 90.8,
+  "first_line": "In this town, you get tested twice. Once when you're born."
+ },
+ {
+  "file": "i-love-you.mp4",
+  "title": "I Love You",
+  "length": "1:32",
+  "seconds": 92.6,
+  "first_line": "In this town, your parents can never tell you they love you. If they do, it hears."
+ },
+ {
+  "file": "scarecrow.mp4",
+  "title": "Scarecrow",
+  "length": "1:36",
+  "seconds": 96.7,
+  "first_line": "In this town, if you look away from a scarecrow, it moves. So kids made it a game."
+ },
+ {
+  "file": "the-shallow-man.mp4",
+  "title": "The Shallow Man",
+  "length": "1:35",
+  "seconds": 95.9,
+  "first_line": "In this town, there's a man who's only as thick as paper. And he never stops laughing."
+ },
+ {
+  "file": "unnamed.mp4",
+  "title": "Unnamed",
+  "length": "1:23",
+  "seconds": 83.6,
+  "first_line": "In this town, you get three days to name your baby. After that, something else does."
+ },
+ {
+  "file": "smile-back.mp4",
+  "title": "Smile Back",
+  "length": "1:23",
+  "seconds": 83.0,
+  "first_line": "In this town, if a stranger smiles at you, you smile back. The ones who don't get given one."
+ },
+ {
+  "file": "the-garden.mp4",
+  "title": "The Garden",
+  "length": "1:29",
+  "seconds": 89.3,
+  "first_line": "In this town, we don't bury our dead. We plant them."
+ },
+ {
+  "file": "what-hurts.mp4",
+  "title": "What Hurts",
+  "length": "1:30",
+  "seconds": 90.8,
+  "first_line": "In this town, the school nurse can make anything stop hurting. You just have to tell her what it is."
+ },
+ {
+  "file": "last-awake.mp4",
+  "title": "Last Awake",
+  "length": "1:28",
+  "seconds": 88.4,
+  "first_line": "In this town, the last person awake every night belongs to it. So everybody goes to bed at eight."
+ },
+ {
+  "file": "say-a-name.mp4",
+  "title": "Say a Name",
+  "length": "1:32",
+  "seconds": 92.3,
+  "first_line": "In this town, nobody has to die. You just have to say who goes instead."
+ },
+ {
+  "file": "krampus.mp4",
+  "title": "Krampus",
+  "length": "1:52",
+  "seconds": 112.4,
+  "first_line": "In this town, Santa doesn't come alone. If you're asleep, you get Santa."
+ },
+ {
+  "file": "rented.mp4",
+  "title": "Rented",
+  "length": "1:16",
+  "seconds": 76.7,
+  "first_line": "In this town, parents rent out their kids at night. You fall asleep."
+ },
+ {
+  "file": "the-angel.mp4",
+  "title": "The Angel",
+  "length": "1:22",
+  "seconds": 82.2,
+  "first_line": "In this town, an angel fell out of the sky."
+ },
+ {
+  "file": "last-meal.mp4",
+  "title": "Last Meal",
+  "length": "1:59",
+  "seconds": 119.6,
+  "first_line": "In this town, before the monster eats you, it cooks for you."
+ },
+ {
+  "file": "the-night-bus.mp4",
+  "title": "The Night Bus",
+  "length": "1:36",
+  "seconds": 96.0,
+  "first_line": "In this town, a school bus comes at midnight. The kids on it wave at you."
+ },
+ {
+  "file": "hide-from-your-parents.mp4",
+  "title": "Hide From Your Parents",
+  "length": "1:35",
+  "seconds": 95.7,
+  "first_line": "In this town, one night a year, your parents come looking for you. And you do not want to be found."
+ },
+ {
+  "file": "the-deer.mp4",
+  "title": "The Deer",
+  "length": "1:29",
+  "seconds": 89.5,
+  "first_line": "In this town, if a deer stands up, you keep talking. You don't stop."
+ },
+ {
+  "file": "the-poster-girl.mp4",
+  "title": "The Poster Girl",
+  "length": "1:20",
+  "seconds": 80.2,
+  "first_line": "In this town, a little girl named Emma has been missing for sixty years. And every year, we go look for her."
+ },
+ {
+  "file": "forty-one-trees.mp4",
+  "title": "Forty-One Trees",
+  "length": "1:24",
+  "seconds": 84.1,
+  "first_line": "In this town, you count the trees behind your house every night before bed. We have forty-one."
+ },
+ {
+  "file": "peter-wins.mp4",
+  "title": "Peter Wins",
+  "length": "0:48",
+  "seconds": 48.4,
+  "first_line": "In this town, there's a game of hide-and-seek that started in 1974. Nobody ever found Peter."
+ },
+ {
+  "file": "the-crossing-guard.mp4",
+  "title": "The Crossing Guard",
+  "length": "0:46",
+  "seconds": 46.2,
+  "first_line": "In this town, the crossing guard stops traffic for something you can't see. Every morning, at 8:05, he holds up his sign."
+ },
+ {
+  "file": "last-words.mp4",
+  "title": "Last Words",
+  "length": "0:43",
+  "seconds": 43.9,
+  "first_line": "In this town, the crows repeat the last thing you ever said. Mr."
+ },
+ {
+  "file": "the-extra-hour.mp4",
+  "title": "The Extra Hour",
+  "length": "0:44",
+  "seconds": 44.9,
+  "first_line": "In this town, when the clocks go back, you stay in bed. Two o'clock happens twice."
+ },
+ {
+  "file": "hold-your-breath.mp4",
+  "title": "Hold Your Breath",
+  "length": "0:45",
+  "seconds": 45.6,
+  "first_line": "In this town, you hold your breath in the tunnel. Tourists think it's a game."
+ },
+ {
+  "file": "higher.mp4",
+  "title": "Higher",
+  "length": "0:51",
+  "seconds": 51.7,
+  "first_line": "In this town, somebody's dad is always pushing the empty swing. There's a sign-up sheet."
+ },
+ {
+  "file": "aunt-ruth.mp4",
+  "title": "Aunt Ruth",
+  "length": "0:45",
+  "seconds": 45.2,
+  "first_line": "In this town, bad kids go stay with Aunt Ruth. They come home so polite."
+ },
+ {
+  "file": "picture-day.mp4",
+  "title": "Picture Day",
+  "length": "0:41",
+  "seconds": 41.8,
+  "first_line": "In this town, there's a man in the back of every school picture. In kindergarten, he's way across the gym, by the door."
+ },
+ {
+  "file": "not-yet.mp4",
+  "title": "Not Yet",
+  "length": "0:51",
+  "seconds": 51.3,
+  "first_line": "In this town, there's a man under the bridge. He's holding it up."
+ },
+ {
+  "file": "paid-in-advance.mp4",
+  "title": "Paid in Advance",
+  "length": "0:45",
+  "seconds": 45.5,
+  "first_line": "In this town, the tooth fairy doesn't care about baby teeth. She gives you a quarter, to be polite."
+ },
+ {
+  "file": "get-well.mp4",
+  "title": "Get Well",
+  "length": "0:47",
+  "seconds": 47.1,
+  "first_line": "In this town, when your kid gets sick, you don't call a doctor. You call the man with the van."
+ },
+ {
+  "file": "four-inches.mp4",
+  "title": "Four Inches",
+  "length": "0:43",
+  "seconds": 43.8,
+  "first_line": "In this town, every house is four inches smaller on the inside. Dad measured ours three times."
+ },
+ {
+  "file": "lost-and-found.mp4",
+  "title": "Lost and Found",
+  "length": "0:44",
+  "seconds": 44.1,
+  "first_line": "In this town, whatever you lose comes back. You'll find it on the school steps in the morning."
+ },
+ {
+  "file": "facing-north.mp4",
+  "title": "Facing North",
+  "length": "0:48",
+  "seconds": 48.1,
+  "first_line": "In this town, on Monday, all the cows were facing the woods. Every single one."
+ },
+ {
+  "file": "route-nine.mp4",
+  "title": "Route Nine",
+  "length": "1:20",
+  "seconds": 80.9,
+  "first_line": "In this town, there's a woman on Route Nine who waves for help. And you drive right past her."
+ },
+ {
+  "file": "tucked-in.mp4",
+  "title": "Tucked In",
+  "length": "0:46",
+  "seconds": 46.2,
+  "first_line": "In this town, your parents stop tucking you in when you turn six. After that, something else does it."
+ },
+ {
+  "file": "open-season.mp4",
+  "title": "Open Season",
+  "length": "1:19",
+  "seconds": 79.7,
+  "first_line": "In this town, if you find candy on your porch, you don't eat it. It started in September."
+ },
+ {
+  "file": "the-foghorn.mp4",
+  "title": "The Foghorn",
+  "length": "1:22",
+  "seconds": 82.6,
+  "first_line": "In this town, there's a foghorn. And the ocean is nine hundred miles away."
+ },
+ {
+  "file": "fresh.mp4",
+  "title": "Fresh",
+  "length": "2:37",
+  "seconds": 157.5,
+  "first_line": "In this town, when the fog comes in, the grocery store locks you inside. I've never told anyone what we did in there."
+ },
+ {
+  "file": "shed.mp4",
+  "title": "Shed",
+  "length": "0:51",
+  "seconds": 51.3,
+  "first_line": "In this town, every dad sheds his skin in the spring. Mom hangs it in the attic."
+ },
+ {
+  "file": "bells.mp4",
+  "title": "Bells",
+  "length": "0:49",
+  "seconds": 49.9,
+  "first_line": "In this town, we bury people with a string around one finger. It goes up to a bell."
+ },
+ {
+  "file": "postcards.mp4",
+  "title": "Postcards",
+  "length": "1:27",
+  "seconds": 87.1,
+  "first_line": "In this town, missing kids send postcards. One a year, on the day they went missing."
+ }
 ]
