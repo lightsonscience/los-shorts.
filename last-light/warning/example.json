@@ -1,0 +1,18 @@
+{
+ "seed": 77,
+ "code": "home",
+ "pick": 0.3,
+ "counter": "0:13:41:07",
+ "lines": [
+  "The following footage is for",
+  "HOLLOW CREEK eyes ONLY.",
+  "Distribution of this tape",
+  "to the public is punishable",
+  "by imprisonment.",
+  "If you somehow discovered",
+  "this tape destroy it."
+ ],
+ "face": "face.jpg",
+ "out": "warning-new.mp4",
+ "hold": 3.0
+}
