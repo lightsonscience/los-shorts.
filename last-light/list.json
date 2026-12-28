@@ -317,8 +317,8 @@
   {
     "file": "krampus.mp4",
     "title": "Krampus",
-    "length": "1:48",
-    "seconds": 108.4,
+    "length": "1:52",
+    "seconds": 112.4,
     "first_line": "In this town, Santa doesn't come alone. If you're asleep, you get Santa."
   },
   {
@@ -359,8 +359,8 @@
   {
     "file": "the-deer.mp4",
     "title": "The Deer",
-    "length": "1:23",
-    "seconds": 83.3,
+    "length": "1:29",
+    "seconds": 89.5,
     "first_line": "In this town, if a deer stands up, you keep talking. You don't stop."
   },
   {
@@ -527,8 +527,8 @@
   {
     "file": "postcards.mp4",
     "title": "Postcards",
-    "length": "1:23",
-    "seconds": 83.1,
+    "length": "1:27",
+    "seconds": 87.1,
     "first_line": "In this town, missing kids send postcards. One a year, on the day they went missing."
   }
 ]
