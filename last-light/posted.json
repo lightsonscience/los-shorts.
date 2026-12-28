@@ -25,5 +25,13 @@
     "youtube_id": "d_FNhF2moc0",
     "tiktok_done": false,
     "date": "2026-12-27"
+  },
+  {
+    "title": "The Deer",
+    "file": "the-deer.mp4",
+    "youtube_id": "0BrMY6vt8rE",
+    "tiktok_done": true,
+    "date": "2026-12-28",
+    "tiktok_date": "2026-12-28"
   }
 ]
