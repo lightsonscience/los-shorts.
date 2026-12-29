@@ -29,7 +29,7 @@
   {
     "title": "The Deer",
     "file": "the-deer.mp4",
-    "youtube_id": "0BrMY6vt8rE",
+    "youtube_id": "UHfug29V8C4",
     "tiktok_done": true,
     "date": "2026-12-28",
     "tiktok_date": "2026-12-28"
@@ -38,12 +38,21 @@
     "title": "Scarecrow",
     "file": "scarecrow.mp4",
     "tiktok_done": true,
-    "tiktok_date": "2026-12-28"
+    "tiktok_date": "2026-12-28",
+    "youtube_id": "M7YG2-RhRMw",
+    "date": "2026-12-28"
   },
   {
     "title": "Postcards",
     "file": "postcards.mp4",
     "tiktok_done": true,
     "tiktok_date": "2026-12-28"
+  },
+  {
+    "title": "The Night Lifeguard",
+    "file": "the-night-lifeguard.mp4",
+    "youtube_id": "UoHmqKCfWy8",
+    "tiktok_done": false,
+    "date": "2026-12-27"
   }
 ]
