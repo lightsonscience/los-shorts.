@@ -1,0 +1,8 @@
+<!doctype html><html><body style="margin:0;background:#9cc9f0"><canvas id="c" width="2400" height="1000"></canvas>
+<script type="module">
+import * as T from './toon.js';
+const c=document.getElementById('c'), g=c.getContext('2d');
+const list=[['inventor',{expr:'grin',L:'point'}],['wife',{expr:'stern',L:'hip',R:'hip'}],['banker',{expr:'smile',L:'up'}],['thief',{expr:'nervous',L:'temple'}],['custA',{expr:'neutral'}],['custB',{expr:'smile',L:'wave'}],['custC',{expr:'shock'}],['custD',{expr:'laugh',L:'belly',R:'belly'}]];
+list.forEach(([k,o],i)=>{ g.save(); g.translate(i*300,0); g.scale(0.5,1); g.scale(1,1); const p=new T.Pen(g); g.setTransform(0.5,0,0,1,i*300,0); g.setTransform(1,0,0,1,i*300-150,0); T.romanFront(p,k,{seed:3+i,...o}); g.restore(); });
+window.ready=true;
+</script></body></html>
