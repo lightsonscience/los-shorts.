@@ -28,3 +28,12 @@ Set by the user on Dec 31, 2026 for all videos. Everything stays clearly Roblox:
 - Faces stay still and symmetrical. Hands and arms clean and blocky. Clothes never clip, flicker or change texture.
 - PBR materials on hair, clothes and surfaces, stable shadows, strong anti-aliasing.
 - Every render: procedural instancing, PBR textures, planar reflections, emissive bloom, volumetric light, color grading.
+
+## Worlds
+- Big and alive, never a small empty set. Foreground close to the lens, action in the middle, detailed background far behind, in every shot.
+- Real scale: whole streets with houses on both sides, forests of hundreds of trees fading into fog, hills and mountains on the horizon, moving clouds, a moon or sun that lights the scene.
+- The town goes on past the frame: lit windows far off, roads curving out of sight, power lines, fences, streetlights, parked cars, signs, mailboxes.
+- The world moves when the people do not: trees, grass, leaves, fog, rain, snow, dust in the beams, curtains, a far figure crossing, lights flickering in houses nobody should be in.
+- Weather in every scene: volumetric fog, god rays, wet ground with planar reflections, puddles under streetlights, bloom on lamps and signs. The grade gets colder and darker as the horror builds.
+- Hundreds of instanced trees, houses, fences and lamps, varied so nothing looks copied.
+- PBR on every surface: wood grain, cracked road, wet stone, rust, peeling paint. Clean Roblox shapes, rich surfaces.
