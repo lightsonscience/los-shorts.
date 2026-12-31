@@ -76,3 +76,69 @@ WORLDS — INSANELY LARGE FANTASY SCALE:
 - Bodies: arms too long with too many joints, black claws, spine and ribs under the skin, neck too tall.
 - Weight in every step, timing that is wrong. Deep shadows and rim light separate them from the bright world.
 - Closer means more detail and more wrong. Hold the extreme close-up too long.
+
+# No corridors (Dec 31, mandatory)
+
+- Never a single street, path, hallway or tunnel with walls or houses on both sides and nothing beyond. If the camera can only see down one narrow lane, rebuild it.
+- Every place is part of a large open world. Streets open into plazas; plazas open to cliffs, fields, harbours and valleys. Any direction shows a complete world.
+- A horizon in every shot: mountains, floating islands, a castle, a colossal tree, an ocean, towers. Fog fades the distance blue.
+- Ten Doors: the ten doors stand free in the open world, not in a hall.
+
+# Camera
+CAMERA ANGLES AND MOVEMENT — GREAT DETAIL:
+
+SHOT TYPES AND WHEN TO USE THEM:
+- Extreme wide establishing shot: opens every video, character a speck in the vast world, camera slowly drifting or craning to reveal scale before any story beat
+- Wide shot: full environment with character small inside it, used when the world itself is the threat or the wonder
+- Medium shot: character from waist up with environment still visible behind them, the default storytelling shot
+- Close-up: face filling frame for emotion, fear, realization — shallow depth of field, background melted into color and glow
+- Extreme close-up: one eye, trembling lips, fingers gripping a door handle, teeth in darkness. Held past comfort
+- Insert shot: objects that matter — a key, a photograph, a rune lighting up, a handprint appearing on glass
+- Over-the-shoulder: threat visible behind the character, audience sees it, character doesn't
+- Two-shot: characters framed together with negative space between them where something will appear
+- Point-of-view: camera becomes the character's eyes — looking down at their own hands, checking over their shoulder, peering through a crack in the door
+- Monster POV: camera becomes the monster — too high, too smooth, tilting wrong, watching the character from darkness or through a window
+
+ANGLES:
+- Low angle: camera below subject looking up, monsters tower, heroes look powerful, ceilings and sky dominate
+- High angle: camera above looking down, characters small, trapped, watched by something unseen
+- Bird's-eye / top-down: directly overhead, characters as pieces on a board, reveals patterns, symbols, or something surrounding them
+- Dutch angle: frame tilted, unease rising with the tilt, reality breaking
+- Ground level: camera on the floor — feet passing, something crawling into frame, dust and debris in foreground
+- Through-object framing: shooting through branches, fences, crystals, door cracks, keyholes, between books — foreground layers in every composition
+
+MOVEMENT:
+- Push-in: slow creep toward a face or object as dread or realization builds, faster push for shock
+- Pull-back: retreat revealing the bigger picture — the monster behind, the cliff edge, the army, the void
+- Tracking / dolly alongside: gliding beside a walking character, foreground objects sweeping past for parallax
+- Dolly zoom (vertigo effect): background stretches or compresses while subject stays same size — reality warping, panic, supernatural moments
+- Crane / jib: rising from ground to sky revealing the world, or descending from sky to a lone character
+- Aerial / drone: sweeping over landscapes, diving toward locations, orbiting islands and castles
+- Orbit / arc: circling a character or monster, background rotating behind them, tension building as the circle tightens
+- Pan and tilt: following action, or slow pans across horizons and rooms revealing what's there — and what changed
+- Whip pan: violent fast pan between subjects, energy and shock
+- Handheld: breathing, shaking, stumbling — panic, running, found-footage fear
+- Steadicam glide: smooth floating movement through environments, dreamlike or possessed
+- Static with internal movement: locked camera while the world moves — figure crossing far background, lights dying one by one. Stillness as dread, used sparingly and on purpose
+- Camera reacting: flinching back from scares, hesitating at corners, peeking around doorframes, backing away from approaching monsters, dropping when a character falls
+
+LENS AND FOCUS:
+- Wide lens for vast landscapes and distorted close monsters, long lens compressing streets and layers so distant threats feel close
+- Rack focus: shifting sharpness from character to background threat, or foreground object to face
+- Shallow depth of field for intimacy and isolation, deep focus when the whole world must be read at once
+- Focus breathing and slight blur during panic, sharp clarity during calm — focus itself tells emotion
+
+EDITING RHYTHM:
+- Shot length matches heartbeat: long slow takes for dread and wonder, shortening cuts as danger approaches, rapid cuts in chaos, sudden long hold after the scare
+- Cuts on movement and on voiceover beats, match cuts between similar shapes and locations, smash cuts to black or to the monster
+- Never the same angle, size, or movement twice in a row. Every cut changes what the viewer knows
+# World look (Dec 31)
+
+- Every region has a signature palette, rich and saturated like a JRPG painting, never washed out or muddy: emerald and gold valleys, violet crystal wastes, teal coast towns, crimson autumn forests, pale snowfields, ember-black volcanic land.
+- Painted skies, never flat. Clouds tinted by the hour. Warm lantern light against cool night.
+- Soft gradient shadows, warm rim light, cool bounce. Light shafts, glowing fog, bloom that pools on nearby surfaces, mirror lakes and puddles.
+- Ground never bare: hundreds of thousands of grass blades in wind waves, flowers, leaves, pebbles, worn paths, roots. Water with foam, ripples and mist.
+- Inhabited and storied: gardens, laundry, carts, stalls, shrines, signposts, benches. Nature taking old things back.
+- Horror hidden in the beauty: one dark house among lit ones, dead trees in a living forest, a path nobody walks, claw marks on a gate.
+- Always moving: wind waves, petals, pollen, lanterns, smoke, banners, water, clouds, bobbing islands.
+- Leading lines to landmarks. Landmarks: the crowned titan, the castle, the twin moons, the ringed planet.
