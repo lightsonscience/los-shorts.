@@ -158,3 +158,5 @@ export async function world(sc){ const U={doors:[],whales:[],ti:[0,0,0,0]}; cons
   DR.forEach((o,i)=>{const u=U.drake[i],a=u.a+t*u.v;o.g.position.set(u.c.x+Math.cos(a)*u.r,u.c.y+12*Math.sin(t*.8+i),u.c.z+Math.sin(a)*u.r);o.g.rotation.set(0,-a+(u.v>0?PI:0),(u.v>0?-1:1)*.25);o.g.scale.setScalar(u.s);o.W.forEach(([q,s])=>q.rotation.z=s*(.10+.62*Math.sin(t*2.3+i*2)))});
   const L_=t%6.7;U.flash.value=(L_<.09?1:L_>.16&&L_<.22?.7:0)*(U.storm??1)};
  return U}
+
+export {col,at,box,cyl,cone,prism,surf,inst,windy,mc,C as Col,fbm,rid,ss as sstep,mx,NO};
