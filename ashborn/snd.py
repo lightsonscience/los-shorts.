@@ -172,6 +172,7 @@ W_=smp('wind');w_=np.concatenate([W_[:-SR*2]]*8)[:N];wl=np.interp(np.arange(N)/S
 for a,b,g_ in((.1,7,.5),(89,95.9,.6),(96,97.1,.7),(126.0,126.3,.5)):put(fx,smp('run',b-a,1.05,1,.6),a,g_*.8)
 # wings, blades, lightning, fire
 for a,d,g_ in((75.6,3.0,1.1),(97.2,2.2,.6)):put(fx,smp('wings',d,.8,1,2.3),a,g_)
+for i in (0,2,4,6):put(fx,metal(1,rng.uniform(1900,2900),.6),83.98+(i+.3)*.2214,.34,.3)
 for i in range(7):put(fx,smp('slash',.55,rng.uniform(.95,1.35)),83.98+i*.2214-.14,.55,(-.5,.5)[i%2])
 for t,g_ in((96.66,.9),(126.10,.5)):put(fx,smp('slash',.9,.9),t,g_)
 for h,g_ in((81.30,1.0),(82.92,.6),(89.86,.3),(93.26,1.0),(94.36,.9),(94.58,1.0),(96.78,.6),(97.13,.7),(101.30,1.1),(126.78,1.2)):put(fx,smp('bolt',1.6,rng.uniform(.9,1.15),fo=.7),h,g_*.85)
