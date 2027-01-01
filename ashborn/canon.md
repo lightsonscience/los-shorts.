@@ -5,3 +5,6 @@
 - The world needs heavy foliage.
 - Made in Three.js, at the highest graphics possible. One episode at a time.
 - Dragons are pitch black.
+- Dragons: scarier, and black and white only. No orange or gold on them.
+- Color grading: darker (faces stay readable).
+- Fights: more dynamic, more impact frames, more effects, every action has meaning. Ezra blocks a blast with his sword (episode 1).
