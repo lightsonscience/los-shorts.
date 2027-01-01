@@ -56,12 +56,7 @@ export function gfx(W,H,samples=4){
     c=mix(c,texture2D(t1,q).rgb,bl);c*=ex;c=agx(c);c=pow(c,vec3(1./2.2));c=(c-.5)*con+.5;c=mix(lift,gain,max(c,0.));float l=dot(c,vec3(.25,.63,.12));c=mix(vec3(l),c,sat);
     vec2 v=(u-.5)*vec2(.95,1.05);c*=1.-vig*smoothstep(.12,.75,dot(v,v)*1.9);
     if(li>0.){vec2 e=(u-lc)*vec2(px.y/px.x,1.);float a=atan(e.y,e.x)*26.,r=length(e);float id=floor(a),s=h1(vec2(id,floor(uT*24.)));float m=step(.62,s)*smoothstep(.5,.15,abs(fract(a)-.5))*smoothstep(.22+.25*s,.75,r);c=mix(c,vec3(.92),m*li);}
-    if(hk.x>0.){vec2 e=(u-lc)*vec2(px.y/px.x,1.);float r=length(e),k=hk.x,sd=floor(uT*12.)+1.,gw=.16+.24*min(k,1.);
-     float near=exp(-r*r/(gw*gw));vec3 dk=c*mix(vec3(.30,.20,.25),vec3(1.),near);c=mix(c,dk,min(1.,k*1.05)); // the air goes dark round the blow
-     c+=c*near*k*vec3(.70,.34,.38)+vec3(.95,.10,.17)*exp(-r/(gw*1.25))*.26*k; // and the blow lights whatever is near it
-     vec2 b=vec2(0.);for(int i=0;i<11;i++){float fi=float(i),s=sd*3.7+fi*17.3;if(fi>3.+9.*min(1.,k))break;float an=(fi+.75*h1(vec2(s,1.)))*.5712;b=max(b,bolt(e,an,s,(.40+.75*h1(vec2(s,2.)))*(.45+.75*hk.y),.007+.014*k*h1(vec2(s,4.))));}
-     c+=(vec3(1.35,.07,.17)*b.y*.85+vec3(1.,.72,.78)*pow(b.y,5.)*.75)*min(1.,k*1.4);c=mix(c,vec3(.012,.0,.006),b.x*min(1.,k*1.6));
-     float co=exp(-pow(r/(.035+.060*k),2.));c=mix(c,vec3(1.,.97,.95),co*min(1.,k*1.3));}
+    if(hk.x>0.){vec2 e=(u-lc)*vec2(px.y/px.x,1.);float r=length(e),k=min(hk.x,1.);c*=mix(1.,mix(.50,1.,exp(-r*r/.16)),k);c+=c*exp(-r*r/.05)*k*vec3(.30,.10,.12);}
     c=mix(c,flc,fl);c*=1.-bk;c+=(h1(gl_FragCoord.xy+fract(uT)*517.)-.5)*gr;gl_FragColor=vec4(c,1.);}`,{t0:tx(),t1:tx(),bl:{value:0},ex:{value:1},sat:{value:1},con:{value:1},vig:{value:0},gr:{value:0},fl:{value:0},li:{value:0},inv:{value:0},hk:{value:new T.Vector2()},bk:{value:0},ht:{value:0},lift:{value:P.grade.lift},gain:{value:P.grade.gain},flc:{value:P.flashC},lc:{value:P.lc},sk:{value:new T.Vector4()}});
  const ld=new T.WebGLRenderTarget(W,H,{depthBuffer:false,minFilter:T.LinearFilter,magFilter:T.LinearFilter});
  const mX=mk(`uniform sampler2D t0;float lu(vec2 q){return dot(texture2D(t0,q).rgb,vec3(.3,.6,.1));}void main(){vec3 c=texture2D(t0,u).rgb;float m=dot(c,vec3(.3,.6,.1)),a=lu(u+px*vec2(-1.,-1.)),b=lu(u+px*vec2(1.,-1.)),d=lu(u+px*vec2(-1.,1.)),e=lu(u+px);float lo=min(m,min(min(a,b),min(d,e))),hi=max(m,max(max(a,b),max(d,e)));if(hi-lo>max(.045,hi*.10)){vec2 v=vec2(-((a+b)-(d+e)),(a+d)-(b+e));float r=max((a+b+d+e)*.03125,.0078);v=clamp(v/(min(abs(v.x),abs(v.y))+r),-8.,8.)*px;vec3 A=.5*(texture2D(t0,u+v*(-1./6.)).rgb+texture2D(t0,u+v/6.).rgb),B=A*.5+.25*(texture2D(t0,u-v*.5).rgb+texture2D(t0,u+v*.5).rgb);float q=dot(B,vec3(.3,.6,.1));c=(q<lo||q>hi)?A:B;}gl_FragColor=vec4(c,1.);}`,{t0:tx()});

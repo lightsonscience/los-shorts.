@@ -97,6 +97,14 @@ def music():
     for i,c in enumerate([(0,7,15),(-4,8,15),(-7,5,12),(-5,7,11)]):put(mus,strings(m(*[x+(12 if k else 0) for k,x in enumerate(c)]),4.3,1,1.3,1300),127.9+i*3.6,.95)
     put(mus,strings(m(0,1,6),7,2.5,.5,1000),143.6,1.2);put(mus,choir(m(0,1,6),6.0,2,.6,'u'),144.6,1.3);put(mus,strings(m(-12,0),5.2,.6,.4,500),150.4,1.2)
     put(mus,choir(m(0,7,12,13,19,24),4.3,2.6,.06,'a'),155.2,3.0);put(mus,brass(m(-12,0,7),4.3,2.5,.06),155.2,1.5);put(mus,strings(m(-12,0,12,13),4.3,2.5,.06,2600),155.2,1.5)
+def crackle(d=.7,seed=0):
+    r=np.random.default_rng(seed);n=int(d*SR);x=r.standard_normal(n);g=np.zeros(n);p=0
+    while p<n:
+        l=int(SR*r.uniform(.002,.014));g[p:p+l]=r.uniform(.3,1);p+=l+int(SR*r.exponential(.012+.05*p/n))
+    t=np.arange(n)/SR;return (hp(x,1800)*.8+bp(x,300,900)*.7)*lp(g,1400)*np.exp(-t*4/d)
+def caw(seed=0):
+    r=np.random.default_rng(seed);d=r.uniform(.2,.32);t=np.arange(int(d*SR))/SR;f=r.uniform(560,720)*(1-.35*t/d);p=2*np.pi*np.cumsum(f)/SR
+    return bp(np.tanh(3*np.sin(p+2*np.sin(p*.5)))+.5*r.standard_normal(len(t)),700,2600,1)*np.sin(np.pi*t/d)**.6
 def effects():
     put(fx,bp(no(DUR),120,700,1)*(.5+.5*np.interp(T(DUR),np.linspace(0,DUR,70),rng.random(70)))*np.interp(T(DUR),[0,54,60,74,76,106,107,113,116,160],[1,1,.12,.05,1,1,.3,.3,.6,.8]),0,.016)
     def steps(a,b,p,g):
@@ -142,6 +150,14 @@ def verb(x,d,wet,cut):
     n=int(d*SR);t=np.arange(n)/SR;o=x.copy()
     for c in(0,1):
         ir=lp(rng.standard_normal(n),cut,1)*np.exp(-t*6.5/d)*np.clip(t/.012,0,1);ir/=np.sqrt((ir**2).sum());o[:,c]+=wet*sg.fftconvolve(x[:,c],ir)[:len(x)]
+    for j,(h,g) in enumerate([(81.30,1.1),(82.92,.8),(84.46,.5),(85.03,.5),(85.45,.6),(86.22,.7),(87.9,.3),(89.86,.35),(93.26,1.1),(94.36,1),(94.58,1.1),(95.38,.7),(96.78,.75),(97.13,.9),(101.30,1.2),(126.78,1.3)]):
+        put(fx,crackle(.5+.5*g,j),h,.55*g,(-1)**j*.25);put(fx,boom(1.6,29),h,.45*g)
+    rr=np.random.default_rng(5)
+    for a,b in ((3.5,7),(24.6,58.5),(74.4,78)):
+        u=a
+        while u<b:
+            for q in range(rr.integers(1,4)):put(fx,caw(rr.integers(1e6)),u+q*.38,rr.uniform(.015,.04),rr.uniform(-.8,.8))
+            u+=rr.uniform(2.2,5)
     return o
 mus=verb(mus,3.4,.75,5200);fx=verb(fx,2.0,.28,3800)
 g=lambda p:np.interp(np.arange(N)/SR,*zip(*p)).astype(np.float32)[:,None]
