@@ -3,7 +3,9 @@ import sys,json,os,subprocess,numpy as np,cv2
 from PIL import Image,ImageDraw,ImageFont
 S=os.path.dirname(os.path.abspath(__file__));src,out=sys.argv[1:3];step=int(sys.argv[3]) if len(sys.argv)>3 else 1
 W,H,FPS,NF,END=1080,1920,24,3840,46
-tl=json.load(open(S+'/eng/tl.json'))['lines'];cap=[]
+CUT,XN,XF=695,396,4800 # the story insert: after frame 695, 396 frames, rendered as 4800 on
+NF+=XN;SH=XN/FPS
+tl=[dict(o,t=o['t']+(SH if o['t']>CUT/FPS else 0),e=o['e']+(SH if o['t']>CUT/FPS else 0)) for o in json.load(open(S+'/eng/tl.json'))['lines']];tl+=[dict(o,t=o['t']+CUT/FPS,e=o['e']+CUT/FPS) for o in json.load(open(S+'/eng/tlx.json'))];tl.sort(key=lambda o:o['t']);cap=[]
 CF=ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf',74)
 for l in tl:
     if not l.get('w'):continue
@@ -48,14 +50,14 @@ last=np.zeros((H,W,3),np.uint8);miss=0
 for f in range(0,NF+END,step):
     t=f/FPS
     if f<NF:
-        m=cv2.imread(f'{src}/{f:05d}.jpg')
+        n=f if f<CUT else f-CUT+XF if f<CUT+XN else f-XN;m=cv2.imread(f'{src}/{n:05d}.jpg')
         if m is None:miss+=1;m=last
         elif m.shape[1]!=W:m=cv2.resize(m,(W,H),interpolation=cv2.INTER_LANCZOS4)
         last=m;fr=m.astype(np.float32)
         for a,b,x in cap:
-            if a-.03<=t<b-.03 and not 76.3<t<78.4:
+            if a-.03<=t<b-.03 and not 76.3<t-SH<78.4:
                 im=CC.setdefault(x,mk(x));u=(t-a+.03)/.10;lay(fr,im,1330,1,.55,1+.10*max(0,1-u))
-        if 76.35<t<78.33:lay(fr,boss,1400,min(1,(t-76.35)/.35,(78.33-t)/.25),.9)
+        if 76.35<t-SH<78.33:lay(fr,boss,1400,min(1,(t-SH-76.35)/.35,(78.33-t+SH)/.25),.9)
     else:
         fr=np.zeros((H,W,3),np.float32);u=(f-NF)/FPS;lay(fr,title,930,min(1,u/.25,max(0,(END/FPS-u)/.35)),0,1+.02*u)
     ff.stdin.write(np.clip(fr,0,255).astype(np.uint8).tobytes())

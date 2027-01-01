@@ -11,3 +11,4 @@
 - Impact frames: no black-and-white inversion. Full colour, like One Piece Conqueror's Haki clashes: dark air, white-hot core, black and crimson lightning. Every character and the background always moving; fights fluid.
 - Impact lightning lives inside the scene (real bolts, behind and in front of bodies, crawling the ground, casting light), never a flat screen flash. Fights use flips, leaps, twists and big reactions.
 - The world must feel lived in: ruins, broken buildings, dead dragon corpses, far more foliage and background life.
+- Destruction happens on screen, in real time: a dragon hits a building and we watch it break, topple and fall stone by stone.

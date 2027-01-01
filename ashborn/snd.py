@@ -145,7 +145,42 @@ def effects():
     for k in range(40):put(fx,bp(no(.05),500,2600,1)*np.exp(-T(.05)*90),145.1+2.1*rng.random()**1.2,.40,rng.uniform(-.9,.9))
     for t in(148,149.2,150.4,151.6,152.7,153.7,154.6):put(fx,heart(),t,.6)
     put(fx,growl(4.4,26),155.3,.7);put(fx,whoosh(1.9,50,600),156.0,1.1);put(fx,crash(2.6,40,1200,1.2),156.2,.5);put(fx,bell(38,3,1.2),155.3)
+# ---- recorded sounds laid over the made ones: the recording gives the texture, the made one the weight
+import subprocess
+SM={}
+def smp(n,d=None,rate=1.,g=1,off=0,fo=.25):
+    if n not in SM:
+        x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{S}/sfx/{n}.mp3','-f','f32le','-ac','1','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).copy()
+        if n not in('wind','village','fire','run'):
+            p=np.abs(x);i=int(np.argmax(p>.12*p.max()));x=x[max(0,i-200):]
+        SM[n]=x/np.sqrt(np.percentile(np.convolve(x**2,np.ones(2400)/2400,'same')[::200],97))*.3
+    x=SM[n][int(off*SR):]
+    if rate!=1:x=np.interp(np.arange(0,len(x)-1,rate),np.arange(len(x)),x)
+    if d:x=x[:int(d*SR)]
+    x=x.copy();k=min(len(x),int(fo*SR));x[-k:]*=np.linspace(1,0,k)**1.5;return x*g
+def over(a,b,w):
+    n=max(len(a),len(b));o=np.zeros(n);o[:len(a)]+=a*w;q=np.abs(a).max()+1e-6;o[:len(b)]+=b*(.95*q/(np.abs(b).max()+1e-6));return o
+_ro,_gr,_bo,_cr,_me=roar,growl,boom,crash,metal
+def roar(d=3,f=46,g=1,up=.25):return over(_ro(d,f,g,up),smp('roar' if d>1.7 else 'shriek',d+1.0,np.clip(f/46,.72,1.25),fo=.9),.30)
+def growl(d,f=30,g=1):return over(_gr(d,f,g),smp('growl',d+.6,f/28,fo=.8),.35)
+def boom(d=4,f=34,g=1):return over(_bo(d,f,g),smp('thud',min(d,3.4),np.clip(f/36,.7,1.3),fo=.8),.75)
+def crash(d=3,lo=60,hi=3000,q=3):return over(_cr(d,lo,hi,q),smp('house',d+.8,1,fo=.9),.35)
+def metal(g=1,base=2100,d=1.1):return over(_me(g,base,d),smp('clash',d,np.clip(base/1700,.55,1.5),fo=.2),.42)
 music();effects()
+W_=smp('wind');w_=np.concatenate([W_[:-SR*2]]*8)[:N];wl=np.interp(np.arange(N)/SR,[0,54,60,72,76,100,106.5,113,118,160],[1,1,.35,.25,.8,.8,.15,.3,.9,1]);put(fx,w_*wl,0,.13)
+# feet in the grass whenever they run
+for a,b,g_ in((.1,7,.5),(89,95.9,.6),(96,97.1,.7),(126.0,126.3,.5)):put(fx,smp('run',b-a,1.05,1,.6),a,g_*.8)
+# wings, blades, lightning, fire
+for a,d,g_ in((75.6,3.0,1.1),(97.2,2.2,.6)):put(fx,smp('wings',d,.8,1,2.3),a,g_)
+for i in range(11):put(fx,smp('slash',.55,rng.uniform(.95,1.35)),83.98+i*.1409-.14,.55,(-.5,.5)[i%2])
+for t,g_ in((96.66,.9),(126.10,.5)):put(fx,smp('slash',.9,.9),t,g_)
+for h,g_ in((81.30,1.0),(82.92,.6),(89.86,.3),(93.26,1.0),(94.36,.9),(94.58,1.0),(96.78,.6),(97.13,.7),(101.30,1.1),(126.78,1.2)):put(fx,smp('bolt',1.6,rng.uniform(.9,1.15),fo=.7),h,g_*.85)
+put(fx,smp('stab',1.6,.8),126.76,1.5);put(fx,smp('shriek',2.4,.72,fo=1),126.95,.7)
+put(fx,smp('fire',1.16,1.1,1,.5,fo=.08),93.26,1.0);put(fx,smp('fire',5.6,.85,1,.4,fo=1.2),101.3,1.25);put(fx,lp(smp('fire',6.5,.7,1,.6,fo=.5),420),106.6,.45)
+# the buildings coming down
+for t,n_,r_,g_,d in((75.05,'tower',.85,1.3,5),(94.72,'tower',.9,1.2,4),(95.38,'house',.85,1.1,2.6),(101.60,'tower',.8,1.2,6),(101.62,'house',.8,1.0,4)):put(fx,smp(n_,d,r_,fo=1.4),t,g_)
+for t,d,g_ in((79.46,.5,.7),(86.22,.4,.9),(90.86,.55,.9),(95.08,.5,1),(96.42,.45,.9),(97.15,1.0,.7),(126.24,.45,.9),(127.14,.55,1)):put(fx,whoosh(d,220,3200),t,g_)
+for t,g_ in((80.18,1),(86.60,.8),(91.44,.9),(95.58,.8),(127.71,1.1)):put(fx,step(1.6),t,g_);put(fx,taiko(.8,60),t,.6*g_)
 def verb(x,d,wet,cut):
     n=int(d*SR);t=np.arange(n)/SR;o=x.copy()
     for c in(0,1):
@@ -163,16 +198,55 @@ mus=verb(mus,3.4,.75,5200);fx=verb(fx,2.0,.28,3800)
 g=lambda p:np.interp(np.arange(N)/SR,*zip(*p)).astype(np.float32)[:,None]
 # silence before the blows, and after the last frame
 mus*=g([(0,1),(10.55,1),(10.72,.0),(11.4,.0),(12,1),(59,1),(60.6,.15),(72.6,.3),(74.1,.9),(80.95,1),(81.1,.05),(81.3,1),(93.12,1),(93.2,.1),(93.26,1),(101.05,1),(101.15,0),(101.3,0),(106.6,1),(112.9,1),(113.6,0),(115.5,1),(125.2,1),(125.7,0),(126.8,0),(127.8,1),(159.45,1),(159.56,0)])
-fx*=g([(0,1),(81.05,1),(81.15,.15),(81.28,.15),(81.3,1),(101.18,1),(101.24,0),(101.295,0),(101.3,1),(125.3,1),(125.7,.06),(126.55,.06),(126.64,1),(159.5,1),(159.6,0)])
+fx*=g([(0,1),(81.05,1),(81.15,.15),(81.28,.15),(81.3,1),(101.18,1),(101.24,0),(101.295,0),(101.3,1),(125.3,1),(125.7,.06),(126.2,.06),(126.26,.5),(126.64,1),(159.5,1),(159.6,0)])
 vo=np.fromfile(S+'/vo/vo.f32',np.float32);vo=np.pad(vo,(0,max(0,N-len(vo))))[:N]
 e=np.sqrt(np.maximum(sg.sosfiltfilt(sg.butter(1,3.5,'low',fs=SR,output='sos'),vo**2),0));k=np.clip(e/(np.percentile(e[e>1e-3],60)),0,1)[:,None]
 vr=np.sqrt((vo[np.abs(vo)>.02]**2).mean());vo=vo*(.17/vr)
 def rms(x,a,b):return np.sqrt((x[int(a*SR):int(b*SR)]**2).mean())
 mus*=.125/rms(mus,74.3,79);fx*=.17/rms(fx,74.3,79)
-mix=vo[:,None]+mus*(1-.58*k)+fx*(1-.5*k)
+# ---- the story cut in after "There used to be three hundred": sixteen and a half seconds on its own clock
+import subprocess
+ED=16.5;I0=int(round(695/24*SR));XL=[(0.,3.40,.25,"The dragons burned the world down before I could hold a sword."),(3.94,6.12,3.30,"So the kingdom built the Order to kill them."),(6.62,8.58,5.43,"The Order made a deal instead."),(9.02,13.56,7.48,"Now they come to your village, and they take the children, and they walk them up the mountain."),(14.06,15.46,11.63,"Nobody comes back down."),(15.96,17.52,13.30,"We were the ones who said no."),(18.04,19.70,14.91,"That's why there's five of us.")]
+M0,F0,N0=mus,fx,N;N=int(ED*SR);sv=np.zeros(N,np.float32);tl=[]
+for a_,b_,at_,w_ in XL:
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-ss',str(a_),'-to',str(b_),'-i',S+'/vo/ez5.mp3','-af','atempo=1.2','-f','f32le','-ac','1','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).copy();n=600;x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n)
+    x*=.17/np.sqrt((x[np.abs(x)>.02]**2).mean());i=int(at_*SR);sv[i:i+len(x)]+=x[:N-i];tl.append(dict(t=at_,e=round(at_+len(x)/SR,3),w=w_))
+json.dump(tl,open(S+'/eng/tlx.json','w'))
+mus=np.zeros((N,2),np.float32);fx=np.zeros((N,2),np.float32);D_=D;m=lambda *a:[D_+x for x in a]
+put(mus,choir(m(0,1,7,12,15),3.6,.5,.6,'a'),0,2.0);put(mus,strings(m(-12,0,12,13),3.3,.3,.3,2200),0,1.3);put(mus,brass(m(-12,0,3),2.4),.1,1.0)
+for i in range(8):put(mus,taiko(.9 if i%4==0 else .5,52),3.15+i*.27,1.0)
+put(mus,brass(m(0,7,12),2.0),3.15,1.3);put(mus,strings(m(-4,8,12),2.6,.3,.5,1500),3.15,1.1)
+put(mus,choir(m(1,8,13),2.4,.5,.6,'u'),5.2,1.7);put(mus,bell(50,5,1),5.25);put(mus,strings(m(-11,1),2.3,.4,.5,600),5.2,1.3)
+put(mus,choir(m(12,15,19),4.6,1.2,1,'o'),7.2,1.5);put(mus,strings(m(0,7,15),4.4,1,.8,1200),7.2,1.0);put(mus,strings(m(-2,10,13),2.2,.5,.8,1000),11.4,1.0);put(mus,bell(50,4,.7),11.45)
+put(mus,strings(m(0,7,12,15),3.6,.5,.8,1800),13.1,1.2);put(mus,choir(m(0,12,15,19),3.6,.6,1,'a'),13.1,1.3)
+for i in range(6):put(mus,taiko(.34 if i%4 else .6,54),13.1+i*.65,.8)
+put(fx,roar(2.6,38,1.1,.2),.15,.9);put(fx,lp(no(3.3),900)*env(3.3,.2,.4),0,.5);put(fx,bp(no(2.3),150,1800,1)*env(2.3,.12,.5),.9,.55);put(fx,crash(2.4,60,2200,2),1.3,.8);put(fx,whoosh(1.1,60,700),.2,1.0);put(fx,whoosh(1.1,60,700),1.9,.9)
+for i in range(6):put(fx,step(1.2),3.2+i*.36,.9,(-.3,.3)[i%2]);put(fx,metal(.4,900,.3),3.24+i*.36,.12,(.3,-.3)[i%2])
+put(fx,growl(2,26),5.25,.7);put(fx,breath(1.6,1,300),5.5,.5);put(fx,step(1.6),6.2,1)
+for i in range(13):put(fx,step(.5),7.3+i*.32,.5,(-.3,.3)[i%2])
+put(fx,bp(no(9),300,900,1)*env(9,1.5,1),7.2,.07)
+for i in range(7):put(fx,step(.8),13.2+i*.48,.7,(-.2,.2)[i%2])
+put(fx,smp('village',4.0,1,1,20,fo=.8),0,.55);put(fx,smp('fire',2.3,.9,1,.5,fo=.6),.75,.8);put(fx,smp('tower',3.4,.9,fo=1.2),1.15,1.2);put(fx,smp('wings',2.6,.8,1,2.3),.1,.8)
+put(fx,smp('march',2.4,1,1,9.5),3.15,1.0);put(fx,smp('march',4.4,.95,1,6.5,fo=1),7.2,.6);put(fx,smp('wind',ED,1),0,.07)
+mus=verb(mus,3.4,.75,5200);
+_v=verb;fx=fx+.0
+mus*=.060/rms(mus,0,ED);fx*=.060/rms(fx,0,ED)
+q=int(1.4*SR);fo=np.linspace(1,0,q)[:,None]**2
+for X,Y in((mus,M0),(fx,F0)):X[:q]+=Y[I0:I0+q]*fo;X[-q:]+=Y[I0-q:I0]*fo[::-1]
+mus=np.concatenate([M0[:I0],mus,M0[I0:]]);fx=np.concatenate([F0[:I0],fx,F0[I0:]]);vo=np.concatenate([vo[:I0],sv,vo[I0:]]);N=len(vo)
+j=int(.02*SR)
+e=np.sqrt(np.maximum(sg.sosfiltfilt(sg.butter(1,3.5,'low',fs=SR,output='sos'),vo**2),0));k=np.clip(e/(np.percentile(e[e>1e-3],60)),0,1)[:,None]
+mix=vo[:,None]+mus*(1-.70*k)+fx*(1-.68*k)
 np.save(S+'/vo/stems.npy',np.stack([rms(mus,i,i+2) for i in range(0,158,2)]))
 # even loudness, soft ceiling
 pk=np.abs(mix).max(1);w=int(.004*SR);import scipy.ndimage as nd
 lim=.86/np.maximum(nd.maximum_filter1d(pk*1.15,w*2+1),.86);lim=nd.uniform_filter1d(nd.minimum_filter1d(lim,int(.05*SR)),int(.05*SR));mix=np.tanh(mix*1.15*lim[:,None]*1.0)/np.tanh(1)*.86
 from scipy.io import wavfile;wavfile.write(S+'/vo/mix.wav',SR,(np.clip(mix,-1,1)*32767).astype(np.int16))
-for i in range(0,160,8):print(i,'vo %.3f mus %.3f fx %.3f mix %.3f'%tuple(rms(x,i,i+8) for x in(vo,mus,fx,mix)))
+for i in range(0,176,8):print(i,'vo %.3f mus %.3f fx %.3f mix %.3f'%tuple(rms(x,i,i+8) for x in(vo,mus,fx,mix)))
+
+b=lambda x:bp(x,300,4000)
+V_,R_=b(vo),b((mus*(1-.70*k)+fx*(1-.68*k)).mean(1));o=json.load(open(S+'/eng/tl.json'))['lines'];bad=[]
+for l in o:
+    a=l['t']+(16.5 if l['t']>695/24 else 0);e_=a+l['e']-l['t'];q=20*np.log10(rms(V_,a,e_)/(rms(R_,a,e_)+1e-9))
+    if q<5:bad.append((round(a,1),round(q,1),l['w'][:30]))
+print('voice under 5 dB over the rest:',bad)
