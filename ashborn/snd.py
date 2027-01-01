@@ -237,7 +237,23 @@ for X,Y in((mus,M0),(fx,F0)):X[:q]+=Y[I0:I0+q]*fo;X[-q:]+=Y[I0-q:I0]*fo[::-1]
 mus=np.concatenate([M0[:I0],mus,M0[I0:]]);fx=np.concatenate([F0[:I0],fx,F0[I0:]]);vo=np.concatenate([vo[:I0],sv,vo[I0:]]);N=len(vo)
 j=int(.02*SR)
 e=np.sqrt(np.maximum(sg.sosfiltfilt(sg.butter(1,3.5,'low',fs=SR,output='sos'),vo**2),0));k=np.clip(e/(np.percentile(e[e>1e-3],60)),0,1)[:,None]
-mix=vo[:,None]+mus*(1-.70*k)+fx*(1-.68*k)
+# ---- the score: one recorded piece for each feeling in the story, all in D minor, placed on the finished timeline
+def trk(n,t0,lv,pts,off=0.):
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-ss',str(off),'-i',f'{S}/mus/{n}.mp3','-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).copy()
+    r=np.sqrt(np.convolve((x**2).mean(1)[::48],np.ones(1000)/1000,'same'));x*=lv/np.percentile(r,85)
+    # lift the quiet bars a little so the tune survives under a voice
+    e=np.repeat(r,48)[:len(x)]*lv/np.percentile(r,85);e=np.pad(e,(0,len(x)-len(e)),'edge');x*=(np.clip(lv*.9/np.maximum(e,lv*.14),.8,2.2)**.55)[:,None]
+    x*=np.interp(t0+np.arange(len(x))/SR,*zip(*pts))[:,None];i=int(t0*SR);n_=min(len(x),N-i);score[i:i+n_]+=x[:n_]
+score=np.zeros((N,2),np.float32)
+trk('lament',0,.085,[(0,1),(10.55,1),(10.72,0),(11.6,0),(13,1),(28.3,1),(29.6,0)],.45)
+trk('elegy',28.95,.11,[(28.9,0),(29.3,1),(46,1),(50.5,0)])
+trk('dread',50.0,.075,[(50,0),(52,1),(76,1),(78,.55),(88.9,.75),(89.3,0)])
+trk('battle',90.62,.175,[(90,1),(97.45,1),(97.6,.25),(97.8,1),(109.6,1),(109.7,.25),(109.78,1),(112.3,1),(112.5,.6),(113.5,.6),(113.8,1),(117.5,1),(117.66,0)])
+trk('awe',120.2,.11,[(120.2,0),(122.5,1),(129.4,1),(130.2,.45),(132.2,1),(141.7,1),(142.2,0)])
+trk('after',144.2,.095,[(144.2,0),(144.9,1),(160,1),(173.5,1),(175.9,1),(176.0,0)])
+j0=int(171.7*SR);q=M0[int(155.2*SR):];q=q*(.09/(np.sqrt((q**2).mean())+1e-9))*np.linspace(.3,1,len(q))[:,None];n_=min(len(q),N-j0);score[j0:j0+n_]+=q[:n_]
+mus=score
+mix=vo[:,None]+mus*(1-.60*k)+fx*(1-.68*k)
 np.save(S+'/vo/stems.npy',np.stack([rms(mus,i,i+2) for i in range(0,158,2)]))
 # even loudness, soft ceiling
 pk=np.abs(mix).max(1);w=int(.004*SR);import scipy.ndimage as nd
@@ -246,7 +262,7 @@ from scipy.io import wavfile;wavfile.write(S+'/vo/mix.wav',SR,(np.clip(mix,-1,1)
 for i in range(0,176,8):print(i,'vo %.3f mus %.3f fx %.3f mix %.3f'%tuple(rms(x,i,i+8) for x in(vo,mus,fx,mix)))
 
 b=lambda x:bp(x,300,4000)
-V_,R_=b(vo),b((mus*(1-.70*k)+fx*(1-.68*k)).mean(1));o=json.load(open(S+'/eng/tl.json'))['lines'];bad=[]
+V_,R_=b(vo),b((mus*(1-.60*k)+fx*(1-.68*k)).mean(1));o=json.load(open(S+'/eng/tl.json'))['lines'];bad=[]
 for l in o:
     a=l['t']+(16.5 if l['t']>695/24 else 0);e_=a+l['e']-l['t'];q=20*np.log10(rms(V_,a,e_)/(rms(R_,a,e_)+1e-9))
     if q<5:bad.append((round(a,1),round(q,1),l['w'][:30]))

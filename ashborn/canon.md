@@ -12,3 +12,4 @@
 - Impact lightning lives inside the scene (real bolts, behind and in front of bodies, crawling the ground, casting light), never a flat screen flash. Fights use flips, leaps, twists and big reactions.
 - The world must feel lived in: ruins, broken buildings, dead dragon corpses, far more foliage and background life.
 - Destruction happens on screen, in real time: a dragon hits a building and we watch it break, topple and fall stone by stone.
+- Music follows the feeling of each scene: epic anime/JRPG battle theme in fights; somber, tender, emotional pieces for loss.
