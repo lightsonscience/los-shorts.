@@ -1,0 +1,25 @@
+WORLD AND CAMERA — NEEDS MORE WORK, GREAT DETAIL:
+
+WORLD:
+- The world still reads too small and too clean. It must feel insanely large, ancient, and hostile: floating island continents chained above glowing abysses, mountain ranges, black forests like oceans, castles the size of cities, cathedrals piercing storm clouds, dragon skeletons with villages in their ribs
+- No corridors, no edges, no void, no grey background, no flat backdrop. Horizon in every shot, world continuing in every direction, 360-degree completeness. Sky wraps fully — gradient, stars, aurora, twin moons visible whichever way the camera turns, no seams, no cutoffs
+- Layered depth always: foreground props blurred at frame edges, detailed midground, background layers fading into fog. Islands, towers, and forests recede in stages so distance is felt
+- Vertical expanse: cliffs dropping into fog, waterfalls falling from islands into darkness, bridges over chasms, caverns below, towers above. Looking down is as detailed as looking across — cloud seas, glowing abysses, or vast landscapes beneath
+- Regions with identity, all dark medieval: capital city of towers and banners, plague villages with corpse-lights, frozen wastes under auroras, volcanic lands of ember rivers, swamp kingdoms on stilts, coastal towns with harbors, desert ruins, sky islands above clouds. Consistent geography between videos so viewers recognize and dread places
+- Settlements lived-in and grim: crooked timber houses, smoking chimneys, cobblestone with puddles, markets with crowds, taverns, forges, walls, gates, banners, wells, carts, laundry, gardens. Interiors as detailed as exteriors: tavern halls, libraries, cathedral naves, crypts, cottages
+- Procedural instancing at massive scale: hundreds of thousands of trees, houses, gravestones, torches, fences, rocks, grass — all varied, no repetition, filling to the horizon
+- PBR textures everywhere: cracked mossy stone, rotting wood, rusted iron, thatch, slate, mud with footprints, wet cobblestone, stained glass, dragon bone, worn leather, frayed cloth — roughness, metalness, normal, and displacement maps correct
+- Planar reflections: moats, puddles, wet streets, black lakes mirroring castles and moons, marble halls, armor catching firelight
+- Emissive bloom only on true glows: torches, lanterns, forges, stained glass, runes, corpse-lights, ember cracks, auroras. Glow pools on surfaces and bleeds into fog
+- Volumetric light: god rays through cathedral windows and canopy, shafts in ruins and caverns, fog glowing around lanterns, dust and ash in beams, clouds wrapping towers
+- Dark serious shading, no cell shading: soft realistic shadows, ambient occlusion in every crevice, rim light from moon and fire, deep layered darkness pooling in alleys and doorways, cinematic grading crushing blacks and draining saturation as dread builds
+- Weather and life: rain rippling puddles, snow on tombstones, fog swallowing streets, wind bending trees and banners, crows, wolves, dragons crossing storms, bells, crowds, guards, ships
+
+CAMERA:
+- Every video opens with an extreme wide establishing shot: character a speck in the vast world, camera drifting or craning to prove scale before any story beat
+- Shot variety constantly: extreme wide, wide, medium, close-up, extreme close-up, insert shots of objects that matter, over-the-shoulder with threat behind, two-shots with negative space where something will appear, character POV, monster POV too high and tilting wrong
+- Angles with intent: low angle making monsters tower, high angle making characters small and watched, bird's-eye revealing patterns or things surrounding them, Dutch tilt as reality breaks, ground level for feet and crawling things, through-object framing — branches, fences, crystals, door cracks — foreground layers in every composition
+- Movement with purpose: slow push-ins as dread builds, pull-backs revealing the bigger horror, tracking alongside walking characters with foreground sweeping past for parallax, dolly zoom warping reality, crane rises revealing the world, aerial sweeps diving toward locations, orbits tightening around characters, whip pans for shock, handheld panic, steadicam glides for dreamlike dread, camera flinching, hesitating at corners, peeking around doorframes, backing away from approaching monsters
+- Lens and focus storytelling: wide lens for vast landscapes and distorted monsters, long lens compressing layers so distant threats feel close, rack focus shifting from character to background threat, shallow depth of field isolating faces, deep focus when the whole world must be read, focus breathing during panic
+- Editing rhythm matches heartbeat: long slow takes for dread and wonder, shortening cuts as danger approaches, rapid cuts in chaos, sudden long hold after the scare, cuts on movement and voiceover beats, match cuts, smash cuts to black or to the monster
+- Never the same angle, size, or movement twice in a row. Never random still frames. The camera is always alive, always proving scale, always telling the story
