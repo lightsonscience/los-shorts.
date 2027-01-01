@@ -45,7 +45,7 @@ def lay(fr,im,y,al,sh=0,s=1):
     if s!=1:
         M=cv2.getRotationMatrix2D((W/2,h/2),0,s);a=cv2.warpAffine(a,M,(W,h),flags=cv2.INTER_LINEAR)
     k=(a[:,:,3:]/255)*al;r[:]=r*(1-k)+a[:,:,2::-1]*k
-ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS/step),'-i','-','-i',S+'/vo/mix.wav','-filter_complex',f'[1:a]apad=whole_dur={(NF+END)/FPS}[a]','-map','0:v','-map','[a]','-c:v','libx264','-preset','medium','-crf','16','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','256k','-ar','48000','-t',str((NF+END)/FPS),'-movflags','+faststart',out],stdin=subprocess.PIPE)
+ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS/step),'-i','-','-i',S+'/vo/mix.wav','-filter_complex',f'[1:a]apad=whole_dur={(NF+END)/FPS}[a]','-map','0:v','-map','[a]','-c:v','libx264','-preset','medium','-crf','20','-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','256k','-ar','48000','-t',str((NF+END)/FPS),'-movflags','+faststart',out],stdin=subprocess.PIPE)
 last=np.zeros((H,W,3),np.uint8);miss=0
 for f in range(0,NF+END,step):
     t=f/FPS
@@ -54,7 +54,7 @@ for f in range(0,NF+END,step):
         if m is None:miss+=1;m=last
         elif m.shape[1]!=W:m=cv2.resize(m,(W,H),interpolation=cv2.INTER_LANCZOS4)
         last=m;fr=m.astype(np.float32)
-        for a,b,x in cap:
+        for a,b,x in (cap if os.environ.get('CAPS') else []): # the owner wants no captions; CAPS=1 brings them back
             if a-.03<=t<b-.03 and not 76.3<t-SH<78.4:
                 im=CC.setdefault(x,mk(x));u=(t-a+.03)/.10;lay(fr,im,1330,1,.55,1+.10*max(0,1-u))
         if 76.35<t-SH<78.33:lay(fr,boss,1400,min(1,(t-SH-76.35)/.35,(78.33-t+SH)/.25),.9)
