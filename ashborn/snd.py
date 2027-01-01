@@ -121,7 +121,7 @@ def effects():
     put(fx,growl(1.9,24),71.4,.35);put(fx,boom(4,30),72.95,1.15);put(fx,crash(2,80,1800,3),72.95,.5);put(fx,whoosh(.35,200,1500),72.7,.5)
     put(fx,lp(no(4.6),110)*env(4.6,.3,1.6),74.1,1.6);put(fx,crash(3.6,50,2400,1.2),74.35,1.0);put(fx,crash(3,40,1600,1.5),75.1,.8);put(fx,roar(3.4,40,1.15),74.9,1);put(fx,roar(1.6,52,.7),78.3,.8);put(fx,whoosh(1.3,60,700),75.7,1.2);put(fx,whoosh(1.1,60,800),77.1,.9)
     put(fx,whoosh(.7,80,1200),80.7,1.1);put(fx,boom(4,32),81.30,1.5);put(fx,crash(3),81.30,1.15);put(fx,metal(1,420,2.2),81.30,.9);put(fx,metal(1,1300),81.31,.5)
-    for i in range(11):t=83.98+i*.1409;put(fx,whoosh(.16,900,7000),t-.07,.35,(-.5,.5)[i%2]);put(fx,metal(1,rng.uniform(1700,2900),.7),t,.42,(-.4,.4)[i%2]);put(fx,taiko(.5,90),t,.5)
+    for i in range(7):t=83.98+i*.2214;put(fx,whoosh(.16,900,7000),t-.07,.35,(-.5,.5)[i%2]);put(fx,metal(1,rng.uniform(1700,2900),.7),t,.42,(-.4,.4)[i%2]);put(fx,taiko(.5,90),t,.5)
     put(fx,growl(1.6,27),85.3,.8);put(fx,roar(1.3,50,.5),88.7,.7)
     
     put(fx,boom(2.5,40),82.92,1.0);put(fx,crash(1.6),82.92,.6);put(fx,metal(1,520,1.6),82.92,.8)
@@ -172,7 +172,7 @@ W_=smp('wind');w_=np.concatenate([W_[:-SR*2]]*8)[:N];wl=np.interp(np.arange(N)/S
 for a,b,g_ in((.1,7,.5),(89,95.9,.6),(96,97.1,.7),(126.0,126.3,.5)):put(fx,smp('run',b-a,1.05,1,.6),a,g_*.8)
 # wings, blades, lightning, fire
 for a,d,g_ in((75.6,3.0,1.1),(97.2,2.2,.6)):put(fx,smp('wings',d,.8,1,2.3),a,g_)
-for i in range(11):put(fx,smp('slash',.55,rng.uniform(.95,1.35)),83.98+i*.1409-.14,.55,(-.5,.5)[i%2])
+for i in range(7):put(fx,smp('slash',.55,rng.uniform(.95,1.35)),83.98+i*.2214-.14,.55,(-.5,.5)[i%2])
 for t,g_ in((96.66,.9),(126.10,.5)):put(fx,smp('slash',.9,.9),t,g_)
 for h,g_ in((81.30,1.0),(82.92,.6),(89.86,.3),(93.26,1.0),(94.36,.9),(94.58,1.0),(96.78,.6),(97.13,.7),(101.30,1.1),(126.78,1.2)):put(fx,smp('bolt',1.6,rng.uniform(.9,1.15),fo=.7),h,g_*.85)
 put(fx,smp('stab',1.6,.8),126.76,1.5);put(fx,smp('shriek',2.4,.72,fo=1),126.95,.7)
@@ -185,7 +185,7 @@ def verb(x,d,wet,cut):
     n=int(d*SR);t=np.arange(n)/SR;o=x.copy()
     for c in(0,1):
         ir=lp(rng.standard_normal(n),cut,1)*np.exp(-t*6.5/d)*np.clip(t/.012,0,1);ir/=np.sqrt((ir**2).sum());o[:,c]+=wet*sg.fftconvolve(x[:,c],ir)[:len(x)]
-    for j,(h,g) in enumerate([(81.30,1.1),(82.92,.8),(84.46,.5),(85.03,.5),(85.45,.6),(86.22,.7),(87.9,.3),(89.86,.35),(93.26,1.1),(94.36,1),(94.58,1.1),(95.38,.7),(96.78,.75),(97.13,.9),(101.30,1.2),(126.78,1.3)]):
+    for j,(h,g) in enumerate([(81.30,1.1),(82.92,.8),(84.42,.5),(84.87,.5),(85.31,.6),(86.22,.7),(87.9,.3),(89.86,.35),(93.26,1.1),(94.36,1),(94.58,1.1),(95.38,.7),(96.78,.75),(97.13,.9),(101.30,1.2),(126.78,1.3)]):
         put(fx,crackle(.5+.5*g,j),h,.55*g,(-1)**j*.25);put(fx,boom(1.6,29),h,.45*g)
     rr=np.random.default_rng(5)
     for a,b in ((3.5,7),(24.6,58.5),(74.4,78)):
