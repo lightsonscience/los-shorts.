@@ -8,3 +8,4 @@
 - Dragons: scarier, and black and white only. No orange or gold on them.
 - Color grading: darker (faces stay readable).
 - Fights: more dynamic, more impact frames, more effects, every action has meaning. Ezra blocks a blast with his sword (episode 1).
+- Impact frames: no black-and-white inversion. Full colour, like One Piece Conqueror's Haki clashes: dark air, white-hot core, black and crimson lightning. Every character and the background always moving; fights fluid.
