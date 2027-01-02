@@ -29,3 +29,4 @@
 - Assets (owner, during Ep 2): style is right, but leaves, plants, stone and wood must not look choppy or low poly. Higher quality meshes and edges.
 - Characters (owner, during Ep 2): they must not only walk in a line. They use the world: climb, lift, touch, pick up, look, help each other.
 - People (owner, during Ep 2): the world must feel lived in. Townspeople and travellers in every town and on the road, and the Order and the dragons kill some of them on screen. Not only the cast.
+- Dragons (owner): each one must be more terrifying than the last, as well as bigger and different. Before an episode is rendered, put its dragon's stills next to the previous dragon's and do not go on unless the new one is clearly scarier.
