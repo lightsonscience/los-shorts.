@@ -201,7 +201,7 @@ g=lambda p:np.interp(np.arange(N)/SR,*zip(*p)).astype(np.float32)[:,None]
 mus*=g([(0,1),(10.55,1),(10.72,.0),(11.4,.0),(12,1),(59,1),(60.6,.15),(72.6,.3),(74.1,.9),(80.95,1),(81.1,.05),(81.3,1),(93.12,1),(93.2,.1),(93.26,1),(101.05,1),(101.15,0),(101.3,0),(106.6,1),(112.9,1),(113.6,0),(115.5,1),(125.2,1),(125.7,0),(126.8,0),(127.8,1),(159.45,1),(159.56,0)])
 fx*=g([(0,1),(81.05,1),(81.15,.15),(81.28,.15),(81.3,1),(101.18,1),(101.24,0),(101.295,0),(101.3,1),(125.3,1),(125.7,.06),(126.2,.06),(126.26,.5),(126.64,1),(159.5,1),(159.6,0)])
 d_=g([(0,1),(90.3,1),(90.4,.8),(95.7,.8),(96.05,.55),(96.95,.55),(97.05,1),(101.4,1),(101.6,.5),(102.5,.5),(102.8,1)]);fx*=d_;mus*=np.sqrt(d_)
-vo=np.fromfile(S+'/vo/vo.f32',np.float32);vo=np.pad(vo,(0,max(0,N-len(vo))))[:N]
+vo=np.fromfile(S+'/vo/vo1e.f32',np.float32);vo=np.pad(vo,(0,max(0,N-len(vo))))[:N]
 e=np.sqrt(np.maximum(sg.sosfiltfilt(sg.butter(1,3.5,'low',fs=SR,output='sos'),vo**2),0));k=np.clip(e/(np.percentile(e[e>1e-3],60)),0,1)[:,None]
 vr=np.sqrt((vo[np.abs(vo)>.02]**2).mean());vo=vo*(.17/vr)
 def rms(x,a,b):return np.sqrt((x[int(a*SR):int(b*SR)]**2).mean())
@@ -213,7 +213,7 @@ M0,F0,N0=mus,fx,N;N=int(ED*SR);sv=np.zeros(N,np.float32);tl=[]
 for a_,b_,at_,w_ in XL:
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-ss',str(a_),'-to',str(b_),'-i',S+'/vo/ez5.mp3','-af','atempo=1.2','-f','f32le','-ac','1','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.float32).copy();n=600;x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n)
     x*=.17/np.sqrt((x[np.abs(x)>.02]**2).mean());i=int(at_*SR);sv[i:i+len(x)]+=x[:N-i];tl.append(dict(t=at_,e=round(at_+len(x)/SR,3),w=w_))
-json.dump(tl,open(S+'/eng/tlx.json','w'))
+sv[:]=np.fromfile(S+'/vo/vo1x.f32',np.float32)[:N] # the more emotional takes, already fitted
 mus=np.zeros((N,2),np.float32);fx=np.zeros((N,2),np.float32);D_=D;m=lambda *a:[D_+x for x in a]
 put(mus,choir(m(0,1,7,12,15),3.6,.5,.6,'a'),0,2.0);put(mus,strings(m(-12,0,12,13),3.3,.3,.3,2200),0,1.3);put(mus,brass(m(-12,0,3),2.4),.1,1.0)
 for i in range(8):put(mus,taiko(.9 if i%4==0 else .5,52),3.15+i*.27,1.0)
@@ -264,7 +264,7 @@ from scipy.io import wavfile;wavfile.write(S+'/vo/mix.wav',SR,(np.clip(mix,-1,1)
 for i in range(0,176,8):print(i,'vo %.3f mus %.3f fx %.3f mix %.3f'%tuple(rms(x,i,i+8) for x in(vo,mus,fx,mix)))
 
 b=lambda x:bp(x,300,4000)
-V_,R_=b(vo),b((mus*(1-.60*k)+fx*(1-.68*k)).mean(1));o=json.load(open(S+'/eng/tl.json'))['lines'];bad=[]
+V_,R_=b(vo),b((mus*(1-.60*k)+fx*(1-.68*k)).mean(1));o=json.load(open(S+'/eng/tl1e.json'))['lines'];bad=[]
 for l in o:
     a=l['t']+(16.5 if l['t']>695/24 else 0);e_=a+l['e']-l['t'];q=20*np.log10(rms(V_,a,e_)/(rms(R_,a,e_)+1e-9))
     if q<5:bad.append((round(a,1),round(q,1),l['w'][:30]))
