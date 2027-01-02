@@ -13,7 +13,7 @@ if EP==1:
     C=dict(g['C']);X=json.load(open(S+'eng/tlx.json'));I=695/24
     for k,c in enumerate(g['c']):C['x%d'%k]=('e1x2.mp3',)+tuple(c)
     old=json.load(open(S+'eng/tl.json'))['lines'];L=[dict(l,o=l['t'],t=l['t']+(16.5 if l['t']>I else 0)) for l in old]+[dict(id='x%d'%k,t=x['t']+I,e=0,w=x['w']) for k,x in enumerate(X)]
-    DROP='a4 a5 a10 b1 b5 b12 b18 x6 c6 c10 d4 d14 d18'.split();DUR=178.41;base=g['y'];free={'sera3','mal1'}
+    DROP='b9 c8 a4 a5 a10 b1 b5 b12 b18 x6 c6 c10 d4 d14 d18'.split();DUR=178.41;base=g['y'];free={'sera3','mal1'}
 else:
     from edl import *
     C={c[0]:tuple(c[1:4]) for c in json.load(open(S+'vo/cuts2e.json'))};L=[dict(l,o=l['t'],t=F(l['t']),) for l in json.load(open(S+'eng2/tl2.json'))['lines'] if inn(l['t'])]
@@ -24,7 +24,7 @@ def plan(rate):
         l['d']=(C[l['id']][2]-C[l['id']][1])/rate[l['id']] if l['id'] in C else old[l['id']]['e']-old[l['id']]['t']
     nx=DUR
     for l in A[::-1]:
-        l['s']=min(l['t'],nx-GAP-l['d']) if l['id'] in C else l['t'];nx=l['s']
+        l['s']=min(l['t']+(.1 if l['id']=='c12' else 0),nx-GAP-l['d']) if l['id'] in C else l['t'];nx=l['s']
     p=-GAP;miss=[]
     for l in A:
         if l['s']<p+GAP-.001:
@@ -32,12 +32,13 @@ def plan(rate):
             else:miss.append((l['id'],round(p+GAP-l['s'],2)))
         p=l['s']+l['d']
     return miss
-rate={i:.94 for i in C};m=plan(rate)
-for _ in range(7): # only where there is no room: back toward the speed it was spoken at, never past it
+W={l['id']:len(re.sub(r"[^aeiouy]+"," ",re.sub(r"(?<=[^aeiouy])e(s|d)?\b","",l['w'].lower())).split()) for l in A if l['id'] in C} # roughly the syllables
+rate={i:float(np.clip(4.35*(C[i][2]-C[i][1]-.1)/W[i],.76,.94)) if i in W else .94 for i in C};r0=dict(rate);m=plan(rate)
+for _ in range(30): # only where there is no room: back toward the speed it was spoken at, never past it
     if not m:break
     for id,_x in m:
         k=[l['id'] for l in A].index(id)-1
-        while k>=0 and A[k]['id'] in C:rate[A[k]['id']]=min(1.,rate[A[k]['id']]+.01);k-=1
+        while k>=0 and A[k]['id'] in C:rate[A[k]['id']]=min(.97,rate[A[k]['id']]+.01);k-=1
     m=plan(rate)
 y=np.zeros(int(DUR*SR)+SR,np.float32);out=[]
 for l in L:
@@ -47,4 +48,4 @@ for l in L:
         if l['id'] not in free:q*=.165/np.sqrt((q[np.abs(q)>.02]**2).mean())
     i=int(s*SR);y[i:i+len(q)]+=q[:len(y)-i];out.append(dict(id=l['id'],t=round(s,3),e=round(s+len(q)/SR,3),w=l['w']))
 y.tofile(S+f'vo/slow{EP}.f32');json.dump(out,open(S+f'eng/slow{EP}.json','w'))
-print('no room',m);print('moved',[(l['id'],round(l['s']-l['t'],2)) for l in A if abs(l['s']-l['t'])>.3]);print('over .94',{i:round(r,2) for i,r in rate.items() if r>.945 and i not in DROP})
+print('no room',m);print('moved',[(l['id'],round(l['s']-l['t'],2)) for l in A if abs(l['s']-l['t'])>.3]);print('sped back',{i:(round(r0[i],2),round(rate[i],2)) for i in rate if i in W and rate[i]>r0[i]+.03});print('syll/s',sorted([(round(W[l['id']]/(l['d']-.1),1),l['id']) for l in A if l['id'] in W],reverse=True)[:8]);print('over .94',{i:round(r,2) for i,r in rate.items() if r>.945 and i not in DROP})
