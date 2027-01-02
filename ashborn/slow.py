@@ -51,7 +51,7 @@ for _ in range(30): # only where there is no room: back toward the speed it was 
     m=plan(rate)
 y=np.zeros(int(DUR*SR)+SR,np.float32);out=[]
 for l in L:
-    if l['id'] in C:q=dec(*C[l['id']],rate[l['id']])*.165*(1.45 if (EP,l['id'])==(1,'d8') else 1);s=l['s']
+    if l['id'] in C:q=dec(*C[l['id']],rate[l['id']])*.165*(1.45 if (EP,l['id'])==(1,'d9') else 1);s=l['s']
     else:
         o=old[l['id']];q=base[int((o['t']-.005)*SR) if o['t']>.01 else 0:int((o['e']+.01)*SR)].copy();s=l['t']
         if l['id'] not in free:q*=.165/np.sqrt((q[np.abs(q)>.02]**2).mean())
