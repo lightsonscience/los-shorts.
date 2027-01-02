@@ -60,6 +60,27 @@ They weren’t evil and they weren’t stupid. They were losing, they were asked
 
 In episode 10 he’s about to say yes. Malachi says it first.
 
+## How Ezra and Malachi are tied to Oriel
+
+They’re her blood. She calls them “my boys.”
+
+**Their father is a piece of her.** When Oriel fell, one feather came from over her heart, and it took the part of her that was sorry. That’s why she never has been. It got up as a dragon like the rest, but it didn’t need a child inside it, because it already had somebody in there. That’s Cinder. Naomi was sent to kill him, and he asked her to. She couldn’t do it. They had two sons.
+
+**Ezra is her way out.** He was dying at seven because he had too much of her in him and not enough body to hold it. When Malachi said yes, she didn’t cure him. She put her arms round him and never let go. That’s why he’s never cold. In episode 1, when the fire felt like somebody putting a coat round his shoulders, that was her. Every dragon that bows to him is bowing to her, looking out.
+
+**Malachi is her hand.** His yes is what opened the door, and the lit crack in his chest is where she reaches through. He paid with something, and he didn’t know what until later. It was his mother’s voice. He can’t remember it because Oriel has it. In episode 10 she speaks to them both in it.
+
+**What each of them has.** She needs Ezra’s body and Malachi’s permission, and she can’t climb out with only one. Malachi has spent eleven years standing in front of her so she’d forget there was another brother. It’s also why he’s the only person who can take the pacts out of other people. They were hers, so they’ll come to him.
+
+**How viewers find out**
+
+- **Episode 3:** Malachi doesn’t feel the cold either.
+- **Episode 5:** he tells Ezra their father was a dragon. Ezra asks which one. Malachi won’t say.
+- **Episode 7:** Cinder dies under the salt, keeping the Drowned Bell off them. Sera hears the last thing he thinks, and she won’t look at Ezra.
+- **Episode 8:** she tells him. It was “my son.”
+- **Episode 9:** Naomi came that night to cut Oriel out of him, and the only way she knew was to kill him. Then he looked up at her, and she let go of the sword.
+- **Episode 10:** Oriel takes his face in her hands and says, “You’ve got my eyes.” It’s his mother’s voice.
+
 ## New faces
 
 - **Wren, 16.** Already at the keep, and nobody remembers Wren joining. Never gets hurt and never eats. Wren is the first child, four hundred years old, and everything Wren looks at, Oriel sees. Wren doesn’t know until episode 9.
