@@ -33,3 +33,4 @@
 - Story (owner): episodes 3 to 10 are darker. Full plan in ashborn/STORY-3-TO-10.md.
 - Final boss (owner): the dragon god is a fallen angel, JRPG style woman, part angel, part demon, part dragon. Name: Oriel. Adult, fully clothed in black armour and feather robe, black and bone white, red eyes like Ezra's. Three forms.
 - Upcoming episodes (owner): more lore, more characters, darker, higher stakes, high retention: strangest thing first, no recap, a change about every 15 seconds, one mid-episode turn, cut on the last line. Heart beats faster each episode.
+- Why the Order made the deal (owner wants it in detail): the winter at Cairn, one child so two thousand could go home. Revealed a piece per episode, flashback in episode 5. See STORY-3-TO-10.md.

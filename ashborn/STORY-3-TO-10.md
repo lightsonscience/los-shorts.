@@ -16,7 +16,7 @@ She’s the last boss, and the whole series is her fault. Nobody says her name b
 
 **What she did next.** Her feathers burned off on the way down, and every feather got up as a dragon. They were empty. She worked out that a child inside a dragon can’t get sick and can’t die, so she started putting them in. She isn’t feeding on them. She thinks she’s saving them, and she’s never once been sorry.
 
-**The deal.** Wren’s father became the first king. She keeps his land warm, and he sends her children. Every king since has signed it.
+**The deal.** Wren’s father became the first king. She keeps his land warm, and he sends her children. Every king since has signed it, except one.
 
 **What she wants with Ezra.** She’s too broken to climb out. She needs a body that’s half hers and half human, and there are two. She’s the one who answered when Malachi begged for his brother’s life. Each time Ezra changes, she moves in a little further, and the people he forgets are her making room. If she gets all of him, she goes up and collects every child alive.
 
@@ -28,6 +28,37 @@ She’s the last boss, and the whole series is her fault. Nobody says her name b
 - **Halo:** a snapped ring of eyes behind her head. They look at whoever’s about to die.
 - **Weapon:** a sword taller than she is, cut from the bone of her own torn wing.
 - **Voice:** low, warm and patient. She talks to everybody like they’re seven.
+
+## Why the Order made the deal
+
+They weren’t evil and they weren’t stupid. They were losing, they were asked a fair question, and almost anybody would’ve said yes. That’s what makes it frightening.
+
+1. **The missed payment.** Thirty years ago a king read the tax book, was sick on the floor, and refused to sign. No children went down that year. So the dragons came up and burned the world looking for them. He was dead by spring. His son signed the next page and never told anyone why it had happened.
+2. **The Order.** The new king needed people to think somebody was fighting back, so he built an army to kill dragons. He sent them out knowing they couldn’t win. Nine thousand went in the first ten years. Every one of them thought it was a real war.
+3. **The winter at Cairn.** Marshal Rook led them. He ended up in a mountain fort with six hundred soldiers left and two thousand people from the villages behind them, with no food and a dragon lying across the gate. It didn’t attack. On the ninth night it talked. It said, “One. And the rest of you can go home.”
+4. **The first yes.** They argued till morning. Rook wouldn’t pick anybody else’s child, so he said no. Then his own daughter, Elin, who was ten, got up while he was asleep and walked out on her own. The dragon moved. Two thousand people went home. Rook couldn’t call it wrong without saying she’d done it for nothing, so he called it a deal.
+5. **It worked.** That’s the worst part. One child from each village, once a year, and nothing burned for ten years. People had babies again. They put up statues of the Order. Villages that used to hide from them started ringing bells when they came.
+6. **The armour.** The dragons gave them scale to wear, so they’d never lose anybody again. It grows. First it stops the pain, then it stops the nightmares, and then you stop minding. By the time a knight would want to say no, the armour is doing the answering.
+7. **The ones who wouldn’t.** Naomi was Rook’s best captain. She’d been at Cairn, and she’d been asleep ten feet from Elin. She took everyone who still had skin under their gloves and walked out. Those are the Holy Knights. That’s why there were only ever three hundred.
+
+**Why Malachi runs it now.** Rook asked him to. He was twenty, and the scale can’t think for him, because he’s already half dragon. He’s the only one in the Order who still feels all of it. He learned what the children are really for: while they keep coming, Oriel stays asleep. He’s not serving her. He’s keeping her from waking up, one child at a time, and he’s learned every name.
+
+**The lie holding it up.** Malachi told her Ezra died at seven. For eleven years she believed him. Then Ezra put his sword in a dragon on a hill, and she felt whose hand it was. The deal was only ever to pass the time until she had him. She doesn’t need it any more. That’s why Harrow said yes and the fire came anyway.
+
+**The question for the audience.** Would you have said no? Every episode asks somebody, and nearly all of them say yes.
+
+| Episode | The piece we get | Who says it |
+| --- | --- | --- |
+| 3 | The knights’ own people are offered the same deal. It takes them one night to say yes. | The vote |
+| 4 | The sums: one child, or the whole village. She’s seen both. | The Tithe, kindly, to a mother |
+| 5 | Cairn, and a little girl walking out into the snow. We see it. | Malachi, in the middle of the fight |
+| 6 | The dragons burned the world because a king stopped paying. | Queen Maren |
+| 7 | What the armour does to you, and which day you stop minding. | Edric, while it’s happening to him |
+| 8 | The children were keeping her asleep. Harrow burned because of what Ezra did on the hill. | Malachi’s letter, in Amara’s pocket since episode 3 |
+| 9 | Tariq said yes too. Anybody would, for the right child. | Tariq, to Jin |
+| 10 | Oriel asks Ezra the same question: one, and the rest can go home. This time the one is him. | Oriel |
+
+In episode 10 he’s about to say yes. Malachi says it first.
 
 ## New faces
 
