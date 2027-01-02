@@ -1,0 +1,10 @@
+export default async function({S,C,U,place,cam,cam_,V,L,E,cl,folk,hero4,line,mob,T}){
+// 1. up the street, over the roofs, and there it is
+S(5.5,[],(t,u)=>{hero4.forEach((k,i)=>{const z=74-t*2.6+[0,-3.4,-4.4,-7.4][i],x=U.sx(z)+[0,-2.8,2.9,.3][i];place(C[k],x,z,Math.PI);C[k].walk(t*2.6+i);C[k].wind=.9});folk(16,(p,i)=>{const s=i%2?1:-1,z=70-i*8.2;place(p,U.sx(z)+s*5.2,z,i%3?(s>0?-1.4:1.4):Math.PI*(i%2));if(i%3==0){p.root.position.z+=(i%2?-1:1)*t*1.4;p.walk(t*1.4+i)}});U.emb.set(U.sx(40),0,46-t*3);U.lamp(70-t*3);U.rav.set(0,70,-120);const a=E(t,0,2.6),b=E(t,2.0,5.5);cam_(V(U.sx(80)+L(4.4,-1,b),L(1.3,4.6,a)+46*b,L(90,86,a)-t*2.3+b*10),V(L(0,0,b),L(4.6,46,b),L(40,-420,b)),L(56,48,b));cam.roll=.05*(1-a);return{fd:L(12,150,b),ap:L(.35,.02,b)}});
+// 2. the bridge: they are specks
+S(5,[],(t,u)=>{line.forEach((k,i)=>{const z=-150-t*3-i*4.6;place(C[k],(i%2?2.4:-2.4),z,Math.PI);C[k].root.position.y=46*E(-(z),100,408)*.87;C[k].walk(t*3+i);C[k].wind=1.2});folk(16,p=>p.root.position.y=-900);U.rav.set(60,90,-420);U.emb.set(0,0,-160);const k=E(t,-.4,5.4);cam_(V(L(-15,-235,k),L(9.5,96,k),L(-150,-120,k)),V(L(4,30,k),L(6,52,k),L(-182,-430,k)),L(56,60,k));cam.roll=-.05+.07*k;return{fd:60,ap:.02}});
+// 3. people live in it
+S(5,[],(t,u)=>{const[x,z]=U.dragon;hero4.forEach((k,i)=>{place(C[k],x+[-1,2,-3,1][i],z-64+t*3+i*3.2,0);C[k].walk(t*3+i);C[k].wind=1});folk(16,(p,i)=>{place(p,x+(i%2?5.5:-5.5),z-90+i*11,i);});U.rav.set(x,86,z);U.emb.set(x,0,z-30);const k=E(t,-.4,5.4);cam_(V(x+L(2,-205,k),L(5.5,58,k),z-L(92,120,k)),V(x+L(0,-10,k),L(20,18,k),z+L(0,16,k)),L(68,56,k));cam.roll=.06-.09*k;return{fd:80,ap:.03}});
+// 4. the man who watches it all
+S(6,[],(t,u)=>{const Y=U.city[1]+98+120,X=0,Z=U.city[2]+6.3;place(C.caller,X,Z,.0);C.caller.root.position.y=Y+2.5;C.caller.idle(t*.5);C.caller.wind=1.5;C.caller.set(t>2?'evil2':'evil');folk(16,p=>p.root.position.y=-900);const P=C.caller.root.position,k=E(t,.5,6),a=L(-.55,.35,k),d=L(8.5,260,Math.pow(k,1.9));cam_(V(P.x+Math.sin(a)*d,P.y+L(4.2,150,Math.pow(k,1.25)),P.z+Math.cos(a)*d),V(P.x,P.y+L(6.6,-30,k),P.z),L(44,60,k));cam.roll=-.06+.06*k;U.rav.set(P.x,P.y-6,P.z);return{fd:d,ap:L(.8,.03,E(t,.5,3))}});
+}

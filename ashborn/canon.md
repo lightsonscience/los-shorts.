@@ -40,3 +40,55 @@
 - Ezra's voice must not be fast (owner): natural or slower speed, real pauses between lines, never sped up. Write fewer lines.
 - Ezra's voice (owner, overrides the earlier notes): brooding, mysterious, edgy, cold. Emotional, but NEVER scared, shaky or tearful. Normal speaking pace on every line in every episode: about 4 syllables a second, never sped up to fit a shot. If a line does not fit, cut words or make the shot longer.
 - Ep 2 current version: out/ASHBORN_Ep2_Ashfall_v2.mp4. Ep 3 script: ashborn/EPISODE-3.md. Count the end title inside the 2:58 limit.
+- Lore (owner): it must be as strong as the fights. Every episode carries lore on the Order, lore on the dragons and lore on Ezra, told as scenes we see, not just lines.
+- Connection (owner): every episode opens on the moment the last one ended and answers its cliffhanger in detail, then ends on a question the next one opens with.
+- The two brothers talk while they fight. No silent fight between people who know each other.
+- Lighting (owner): lighter than episodes 1 and 2 were. Night still reads as night, but faces, clothes and ground are clear.
+- Fights (owner): camera further back, whole bodies in frame, more exchanges.
+- Episode 2 order: the dead dragon speaks, who Malachi is, the night Ezra was cured, what the dragons are, the fort and the deal, the Order's scale armor, the brothers' fight with words.
+- Episode 2 structure (owner): right after the dragon falls Malachi himself walks in, taunts Ezra, wounds him, tells him he isn't strong enough, and leaves. Then the king sends the squad to the town of 400 statues. On the road they ask who he was and why he said "little brother", and Ezra tells them some of it. That is the first half. The second half is the main fight, an Order knight and a dragon together.
+- World lore: there were seven kingdoms. Six fought the dragons and are ash. This one said yes.
+- Explosions (owner): realistic fire and flames in the fights.
+- Length (owner, replaces the earlier 2:58 limit): every video runs 3 minutes, end title included, never over 3:00.
+- Third acts (owner): the last third of every episode has to be its best part. Part 2: Ezra stops holding back to save Sera and Amara, loses himself and nearly strikes Sera, she calls him back with "Ezra! The bell!", he kills the dragon with it, and the four hundred dead turn, bow, and speak with Malachi's voice: "Stay dead this time. I already told her you were."
+- Every dragon is its own creature (owner): different body, different power, different way of fighting. Never reuse the last one's model. Ep 1: the Harrow Seraph, six wings, fire. Ep 2: the bell serpent, no wings and no legs, coiled through the church with the bell in its ribs; it rings three times (you can't move, you kneel, you're ash) and the bell is its heart.
+- Say why (owner): every power, goal and turn in a fight has a reason the viewer has been told before it matters.
+- No drawing on Tariq's shield.
+- Episode 2, second half (owner): a transformation needs a build-up. Somebody on the squad dies, everyone is shocked, and only then does Ezra change. He uses it on the Order knight, never on Malachi. The one who dies is Tariq: on the second bell, with everyone on their knees, he gets up and takes the blow Aldous meant for Sera, and turns to ash. Ezra then drives Aldous through the bell, which kills the dragon. Tariq leaves a daughter, and Ezra has to tell her. Tariq is dead from here on.
+- Episode 2 ending (owner): Ezra does not choose the hybrid form. It takes over by itself when Tariq dies. He destroys Aldous and the bell with it, then can't stop, and turns on his own squad. That is the cliffhanger. This replaces the earlier ending where the four hundred dead bow to him.
+- Episode 3 opens on that cliffhanger: the squad has to calm Ezra down. Episode 3 is on hold; its script gets rewritten with the owner after episode 2 is delivered.
+- Reactions (owner): when something big happens, everyone present reacts to it on screen, with their own faces and bodies, before the story moves on.
+- The watchers (owner): during Ezra's rampage, cut to a cliff above Harrow. Malachi, Marshal Rook and a few hooded Order figures watch. They want Ezra's dragon form corrupted so they can use it. Aldous was sent there to die. "Everything's going according to plan." They turn and walk away. Malachi plays along with the Order's plan; what he really wants stays hidden until later.
+- Every dragon is a different colour (owner; replaces the black and white only rule from episode 2 on). Ep 1: black and white. Ep 2: the green of a corroded church bell, old bronze underneath, ivory mask. Later dragons each get their own.
+- Travel (owner): show the squad travelling together for about ten seconds, through different parts of the world, with water that flows.
+- World quality target (owner): a PS4 game, not a PS3 one. Dense foliage everywhere, real scanned assets.
+- Fights (owner): room around the fighters, full bodies and the surroundings in frame like an anime episode, never tight on faces during blows. Explosions in different colours, coloured light, much more going on.
+- Ezra is wounded in episode 2 (owner): from Malachi's blow on, his shoulder is bandaged and a piece of his armour is missing. He is not at full strength. Before the big fight a teammate tells him he is wounded and not to do it. He charges in anyway.
+- Ezra's voice (owner): more emotion, like an anime lead. Rage, grief, bitterness, warmth. Never scared, never sped up.
+- Delivery (owner): 4K, the highest resolution possible. Say plainly if any of it is upscaled.
+- No grey in nature (owner): trees, ground, gravel and rocks all have real colour and texture. Distant trees are green. Only the ash people stay ash.
+- Music (owner): more of it and clearly heard all the way through, especially in episode 2, but never louder than the people speaking. Story, effects, choreography, camera angles, fluid movement and no clipping are the main priorities.
+- Length (owner, replaces the 3 minute rule): every episode is now about 6 minutes, made as one render and delivered as two clips of about 3 minutes. Each clip has its own end title: ASHBORN PART TWO, ACT ONE, then ASHBORN PART TWO, ACT TWO. The extra time goes to lore, the king and character scenes.
+- The king (episode 2): his father refused the dragons and hid the children, and they burned six kingdoms looking. He took the crown at nineteen while it was still hot, and signed the deal. The first child given was his own son, aged six. The queen remembers every name; he cannot remember one. Eleven years ago Malachi asked him to write down that Ezra was dead.
+- Naomi: when the Order put on dragon armour she took hers off and walked out, and three hundred knights walked out behind her. Amara served under her.
+- Tariq: his daughter is five and thinks he fights dragons with a big spoon. Harrow was to be his last fight; he promised her.
+- The Harrow dragon: the people rang the church bell and begged for somebody to save them. It came. That is why it is grown round the bell.
+- Episode 2 ending (owner, replaces the earlier one): more of the form taking Ezra over, then it ends with Ezra inside a nightmare of what happened to him as a child. Episode 3 opens with the squad trying to calm him down.
+- Episode 2 (owner): more of the squad in the town, more of the fight.
+- Saved for episode 3 (owner): the king, who is also under the dragon god's control, asks the Order about Ezra: "Is it complete?"
+- Harrow: toys and small shoes everywhere, and no children. Ser Aldous says the children are safe, because she keeps them safe. He does not say who she is.
+- The nightmare (owner): it must be amazing. Everything is burning. It is Ezra's memory, so in it Malachi is the villain: standing in the fire with their mother's sword. The last image hints at what Ezra does not know: the child sees dragon eyes looking back at him from the blade. Nobody says it aloud.
+- Episode 2 ending, final version (owner, replaces the two above): Ezra loses control, and then gets it back. The episode winds down: night in a desert, the group together round the fire and talking, without Tariq. They sleep. Ezra tosses in his sleep, and we go into the nightmare. That is where it ends.
+- Tariq's farewell (owner): the squad acknowledges his death and pays its respects. At sunset in the dunes his weapon stands as his marker, each of them leaves something, and Jin leaves a big wooden spoon. The second three minutes must be as good as the first three, or better.
+- Lighting (owner): cinematic throughout, with lots of golden hour. Night must look good too: readable faces, moonlight, firelight.
+- Everything ties together (owner): nothing is added for its own sake. Each scene must be caused by an earlier one and change a later one. Episode 2 chain: Malachi's wound and taunt, the king's mission and his confession that the Order paid for Harrow, Tariq's promise to his daughter, Harrow's bell, Tariq's death, Ezra losing control, the farewell that pays off the spoon and the promise, the nightmare that pays off the sword lesson and the taunt.
+- Why dragons kneel (owner): the hill dragon knelt because it sensed Ezra was stronger than it. The Harrow dragon is one they really struggle against, and it refuses: it says the king may be back, but he is not worthy. Show it, do not explain it. Ezra does not know about his pact with the dragon god, and her name is not spoken before about episode 5.
+- How it plays in Harrow: at the second toll everybody is forced to their knees except Ezra, and the dragon tells him he is not worthy to be king. When the other form takes him over, it stops, and it bows. It dies calling him king. He does not understand it, and nobody explains it to him.
+- NEWEST, replaces every earlier note that puts the king in episode 2 (owner): the king is not in this episode. What sends them to Harrow is Malachi himself, on the hill, telling Ezra not to go there. The king's recorded lines are kept for a later episode.
+- The centre of episode 2 (owner) is Ezra and the dragons. The last dragon knelt, so he orders this one to kneel. It laughs: he is weak, he is not the king.
+- Malachi in episode 2 (owner): he is waiting on the hill, attacks Ezra, wounds him, tells him he is still too weak, and disappears. He does not stand on a hill watching later. This replaces the cliff watchers.
+- The death in episode 2 (owner): it is a major part of the episode and never brushed over. It is Tariq. Time slows for it, he gets his last words, the others mourn him there in the street and again at sunset, and losing him is what sends Ezra into the rage.
+- Water, trees and grass have real physics and are always moving. People who step into water push it, splash it and leave waves (owner).
+- A death in the squad is a major part of the episode: they mourn, and it is what sends Ezra into a rage (owner).
+- Nights look like night: dark blue sky, faces lit by fire or moon.
+- While working: no screenshots and no progress messages to the owner (owner).

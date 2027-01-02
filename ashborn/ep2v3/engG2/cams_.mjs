@@ -1,0 +1,6 @@
+// every frame of every shot, no picture: does everybody on screen move, and does anything jump
+import {chromium} from 'playwright-core';import http from 'http';import fs from 'fs';import path from 'path';const D=path.dirname(new URL(import.meta.url).pathname),[,,A,B]=process.argv;
+const srv=http.createServer((q,r)=>{const f=path.join(D,path.normalize(decodeURIComponent(q.url.split('?')[0])));fs.readFile(f,(e,b)=>{r.writeHead(e?404:200,{'content-type':{'.js':'text/javascript','.html':'text/html'}[path.extname(f)]||'application/octet-stream'});r.end(b)})}).listen(0,'127.0.0.1');await new Promise(r=>srv.on('listening',r));
+const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium',args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox']});const p=await b.newPage();p.setDefaultTimeout(0);p.on('pageerror',e=>console.log('ERR',e.stack));
+await p.goto(`http://127.0.0.1:${srv.address().port}/ep1.html?w=90`,{waitUntil:'commit'});await p.waitForFunction('window.done',null,{timeout:100000});const SH=await p.evaluate(()=>shots);
+const R=await p.evaluate(()=>shots.map(s=>camsOf(s[0])));fs.writeFileSync(path.join(D,'cams.json'),JSON.stringify(R));console.log(R.length);await b.close();process.exit(0)

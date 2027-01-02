@@ -1,0 +1,1 @@
+import fs from 'fs';let s=fs.readFileSync('t1.mjs','utf8');s=s.replace(/for\(const i of ids[\s\S]*$/,"for(let k=0;k<4;k++){const a=Date.now();const[u,q]=await p.evaluate(k=>view(1,2+k/24),k);console.log('frame',k,Date.now()-a,'ms',q.slice(0,12))}await b.close();process.exit(0)");fs.writeFileSync('tm2.mjs',s)

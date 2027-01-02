@@ -1,0 +1,10 @@
+// every frame of every shot, no picture: does everybody on screen move, and does anything jump
+import {chromium} from 'playwright-core';import http from 'http';import fs from 'fs';import path from 'path';const D=path.dirname(new URL(import.meta.url).pathname),[,,A,B]=process.argv;
+const srv=http.createServer((q,r)=>{const f=path.join(D,path.normalize(decodeURIComponent(q.url.split('?')[0])));fs.readFile(f,(e,b)=>{r.writeHead(e?404:200,{'content-type':{'.js':'text/javascript','.html':'text/html'}[path.extname(f)]||'application/octet-stream'});r.end(b)})}).listen(0,'127.0.0.1');await new Promise(r=>srv.on('listening',r));
+const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium',args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox']});const p=await b.newPage();p.setDefaultTimeout(0);p.on('pageerror',e=>console.log('ERR',e.stack));
+await p.goto(`http://127.0.0.1:${srv.address().port}/ep1.html?w=90`,{waitUntil:'commit'});await p.waitForFunction('window.done',null,{timeout:100000});const SH=await p.evaluate(()=>shots);
+for(const[i,a,c]of SH){if(i<+A||i>=+B)continue;const r=await p.evaluate(([i,f0,f1])=>{open_(i);const R=[];for(let f=f0;f<f1;f++){cur_skip(f);R.push(probe())}return R},[i,Math.ceil(a*24-1e-6),Math.ceil(c*24-1e-6)]);
+ const out=[],d=(u,v)=>Math.hypot(u[0]-v[0],u[1]-v[1],u[2]-v[2]);let cm=0;for(let f=1;f<r.length;f++)cm+=d(r[f].c,r[f-1].c);
+ for(const k in r[0].o){let hd=0,ha=0,ac=0,acf=0,turn=0,seen=0;for(let f=1;f<r.length;f++){const x=r[f].o[k],y=r[f-1].o[k];if(!x||!y)continue;if(x.s)seen++;hd+=d(x.q[0],y.q[0]);ha+=Math.max(d(x.q[1],y.q[1]),d(x.q[2],y.q[2]));turn+=Math.abs(x.a[1]-y.a[1])+Math.abs(x.a[0]-y.a[0]);if(f>1&&r[f-2].o[k]){const z=r[f-2].o[k];for(let j=0;j<5;j++){const g=Math.hypot(...[0,1,2].map(n=>x.q[j][n]-2*y.q[j][n]+z.q[j][n]));if(g>ac){ac=g;acf=f}}}}const s=r.length/24;if(seen>2)out.push(`${k}:head ${(hd/s).toFixed(2)} hand ${(ha/s).toFixed(2)} turn ${(turn/s).toFixed(2)} jerk ${ac.toFixed(2)}@${(a+acf/24).toFixed(2)}`)}
+ console.log(i,a,'cam/s',(cm/(r.length/24)).toFixed(2),'|',out.join(' | '))}
+await b.close();process.exit(0)
