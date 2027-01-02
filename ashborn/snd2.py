@@ -63,6 +63,12 @@ p(bp(no(3.4),300,2600,1)*env(3.4,.4,.6),137.6,.16);p(whoosh(1.7,90,2600),141.1,1
 IP=142.92;p(toll(1.9),IP,1.5);p(boom(5,26),IP,1.7);p(crash(3,40,3000,1.6),IP,1.2);p(smp('bolt',2,.8,fo=1),IP,1.1);p(smp('stab',1.6,.7),IP+.02,1.1);p(roar(2.6,48,1.1),IP+.3,1);p(smp('tower',8,.8,fo=2.4),143.55,1.4);p(smp('house',5,.85,fo=1.6),144.15,1.1);p(boom(4,28),145.0,1.1);p(toll(.6,38,6),145.3,.7)
 p(sand(3.2),147.0,.28);p(sand(2.2),150.6,.25);p(sand(7.5),153.6,.62);p(crash(4,500,4200,.8),154.2,.22)
 for t in(156.2,157.4,158.6,159.8,161,162.1,163.1,164.0,164.9):p(heart(),t,.5)
+# the road, the tree, the people on it, and the ones who do not get away
+p(crash(1.6,60,1400,2.2),6.97,.55);p(growl(.9,44),7.0,.25);p(crash(.5,300,2600,7),8.75,.3);p(step(1.5),9.6,.7);p(sand(.9),9.6,.25)
+for i in range(12):p(step(.5),10.7+i*.26,.16,(-.6,.6)[i%2])
+p(smp('run',2.4,1,1,.6),54.6,.22);p(whoosh(.34,300,5200),64.62,1.0);p(smp('slash',.8,.9),64.74,1.1);p(smp('stab',1.1,.8),64.76,.7);p(taiko(1.0,48),64.76,.7);p(step(2),65.35,.9);p(sand(.8),65.35,.4)
+p(smp('run',2.6,1.05,1,.6),66.6,.45);p(smp('run',2.2,1.1,1,.6),73.8,.45);p(smp('run',3.1,1.05,1,.6),108.1,.55);p(smp('run',3.2,1.1,1,.6),119.5,.5)
+for i in range(7):p(sand(.5),120.5+i*.24,.3,(-.6,.6)[i%2])
 p(sand(2.4),166.05,.6);p(boom(4,26),166.9,1.0);p(toll(.8),167.6,.8)
 # ---- score, one feeling at a time
 score=np.zeros((N,2),np.float32);tk=src[src.index('def trk('):src.index("score=np.zeros((N,2),np.float32)\ntrk(")];exec(tk)

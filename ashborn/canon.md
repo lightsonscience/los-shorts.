@@ -24,3 +24,8 @@
 - Every episode is in a different biome and environment. Show the characters travelling there.
 - Ep 2 has a hybrid dragon fight between Ezra and Malachi.
 - No video over 2:58 (178 s).
+- Foliage and ground (owner, during Ep 2): far denser and fuller, real ground with real texture, trees with real thickness, volume and texture. Nothing bare or barren.
+- Lighting (owner, during Ep 2): real sunlight. Some golden hour, some real darkness, not one flat grey light throughout.
+- Assets (owner, during Ep 2): style is right, but leaves, plants, stone and wood must not look choppy or low poly. Higher quality meshes and edges.
+- Characters (owner, during Ep 2): they must not only walk in a line. They use the world: climb, lift, touch, pick up, look, help each other.
+- People (owner, during Ep 2): the world must feel lived in. Townspeople and travellers in every town and on the road, and the Order and the dragons kill some of them on screen. Not only the cast.
