@@ -13,11 +13,20 @@ if EP==1:
     C=dict(g['C']);X=json.load(open(S+'eng/tlx.json'));I=695/24
     for k,c in enumerate(g['c']):C['x%d'%k]=('e1x2.mp3',)+tuple(c)
     old=json.load(open(S+'eng/tl.json'))['lines'];L=[dict(l,o=l['t'],t=l['t']+(16.5 if l['t']>I else 0)) for l in old]+[dict(id='x%d'%k,t=x['t']+I,e=0,w=x['w']) for k,x in enumerate(X)]
-    DROP='b9 c8 a4 a5 a10 b1 b5 b12 b18 x6 c6 c10 d4 d14 d18'.split();DUR=178.41;base=g['y'];free={'sera3','mal1'}
+    DROP='b7 b9 c8 a4 a5 a10 b1 b5 b12 b18 x6 c6 c10 d4 d14 d18'.split();DUR=178.41;base=g['y'];free={'sera3','mal1'}
 else:
     from edl import *
     C={c[0]:tuple(c[1:4]) for c in json.load(open(S+'vo/cuts2e.json'))};L=[dict(l,o=l['t'],t=F(l['t']),) for l in json.load(open(S+'eng2/tl2.json'))['lines'] if inn(l['t'])]
     DROP='a5 a7 b2 b10 b11 b18 c13'.split();base=np.fromfile(S+'vo/vo2.f32',np.float32);old=json.load(open(S+'eng2/tl2.json'))['lines'];free=set()
+from vo1e_cuts import cuts
+B={1:[('e1p.mp3','a1 a2 a3 a6 a7 a8 a9 a11 a13 b2 b3 x0 x1 x2 x3 x4 x5 b4 b6 b7 b8 b10 b11 b13 b14 b15 b16 b17 b19'),('e1q.mp3','c1 c2 c3 c4 c5 c7 c9 c11 c12 c13 d1 d2 d3 d5 d6 d7 d8 d9 d10 d11 d12 d13 d15 d16 d17 d19 d20 d21')],
+   2:[('e2p.mp3','a1 a2 a3 a4 a6 a9 a10 a11 a12 a13 a14 b1 b3 b5 b6 b7 b8 b12 b13 b14'),('e2q.mp3','b15 b16 b17 b19 b20 b23 c1 c2 c3 c4 c5 c6 c7 c8 c9 c10 c11 c12 c17 c18 c20 c21')]}[EP]
+CO=C;C={}
+for f,ids in B:
+    ids=ids.split()
+    for i,c in zip(ids,cuts(f,[CO[i][2]-CO[i][1] for i in ids])):C[i]=(f,)+tuple(c)
+assert not [l['id'] for l in L if l['id'] in CO and l['id'] not in C and l['id'] not in DROP],[l['id'] for l in L if l['id'] in CO and l['id'] not in C and l['id'] not in DROP]
+print('cuts',{i:(round(c[1],2),round(c[2],2)) for i,c in C.items()})
 old={l['id']:l for l in old};L=sorted([l for l in L if l['id'] not in DROP],key=lambda l:l['t']);A=[l for l in L if l['id'] not in free];bad=[]
 def plan(rate):
     for l in A:
@@ -42,7 +51,7 @@ for _ in range(30): # only where there is no room: back toward the speed it was 
     m=plan(rate)
 y=np.zeros(int(DUR*SR)+SR,np.float32);out=[]
 for l in L:
-    if l['id'] in C:q=dec(*C[l['id']],rate[l['id']])*.165;s=l['s']
+    if l['id'] in C:q=dec(*C[l['id']],rate[l['id']])*.165*(1.45 if (EP,l['id'])==(1,'d8') else 1);s=l['s']
     else:
         o=old[l['id']];q=base[int((o['t']-.005)*SR) if o['t']>.01 else 0:int((o['e']+.01)*SR)].copy();s=l['t']
         if l['id'] not in free:q*=.165/np.sqrt((q[np.abs(q)>.02]**2).mean())
