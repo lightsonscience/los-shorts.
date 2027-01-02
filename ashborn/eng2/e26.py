@@ -1,0 +1,6 @@
+from e1 import ed
+ed('vesper.js',[("roughness:.40,metalness:.05,envMapIntensity:.45","roughness:.56,metalness:0,envMapIntensity:.30"),("vec3(.085,.085,.086)","vec3(.045,.045,.047)"),("vec3(.007,.007,.008),vec3(.026,.026,.029)","vec3(.004,.004,.005),vec3(.017,.017,.019)"),("vec3(.33,.325,.31)*(.5+n),step(.965,iD)","vec3(.20,.20,.195)*(.5+n),step(.982,iD)"),("smoothstep(.22,.80,g+(n-.5)*.35)","smoothstep(.42,.95,g+(n-.5)*.35)")])
+ed('hill.js',[("vertexColors:true,roughness:.42,side","vertexColors:true,roughness:.74,side"),("color:'#0c0c0f',roughness:.42","color:'#09090b',roughness:.60")])
+ed('ep2_shots.js',[("S(215.3,218.0,{sun:'back',sh:90,ppl:{zmin:-10,skip:(x,z)=>Math.hypot(x+5,z-57)<13}},t0=>{X0_();","S(215.3,218.0,{sun:'back',sh:90,ppl:{zmin:-10,skip:(x,z)=>Math.hypot(x+5,z-57)<13}},t0=>{X0_();drag(t0,{x:-4,z:-135,y:44,wing:1,low:.8,gaze:V(0,3,56),nar:.95,wheel:0,head:HD(8,44,-58,{pitch:.5})});"),
+("hit(t0,h1,.85,V(1,3,56))","hit(t0,h1,.55,V(4,3,58))"),("L(16,36,bt)","L(16,36,bt)")][:2])
+t=open('ep2_shots.js').read();a="L(12,29,bt)+1*sq";print(t.count(a));t=t.replace(a,"L(8,25.5,bt)+1*sq").replace("12.2+26*r1-8*r2,30-3*r1-5*r2","12.2+26*r1-8*r2,26.5-3*r1-5*r2");open('ep2_shots.js','w').write(t)

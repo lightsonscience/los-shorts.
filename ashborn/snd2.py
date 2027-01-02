@@ -1,15 +1,13 @@
-# episode 2: score and effects under the voice. story clock with two fight inserts cut in (5.6 s at 80.00, 12.9 s at 132.10)
-import os,json,subprocess
+# episode 2: score and effects under the voice, laid out on the finished cut in edl.py
+import os,json,subprocess,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 S=os.path.dirname(os.path.abspath(__file__));src=open(S+'/snd.py').read()
-head=src[:src.index('D=38 # D2')].replace('DUR=159.98','DUR=188.93');exec(head)
+head=src[:src.index('D=38 # D2')].replace('DUR=159.98','DUR=%.3f'%__import__('edl').DUR);exec(head)
 k0=src.index('def crackle(');exec(src[k0:src.index('def caw(')])
 a=src.index('import subprocess\nSM={}');exec(src[a:src.index('music();effects()')])
-INS=[(80.0,200.0,5.6),(132.1,210.0,12.9)]
-def F(t): # story time or insert time -> film time
-    if t>=210:return 132.1+5.6+(t-210)
-    if t>=200:return 80.0+(t-200)
-    return t+(5.6 if t>=80 else 0)+(12.9 if t>=132.1 else 0)
-def p(x,t,g=1,pan=0):put(fx,x,F(t),g,pan)
+import sys;sys.path.insert(0,S);from edl import F,inn,DUR as DUR_
+def p(x,t,g=1,pan=0):
+    if inn(t):put(fx,x,F(t),g,pan)
 def sizz(d):
     t=T(d);return (hp(no(d),3200)*.5+bp(no(d),900,2600,1)*.5)*(.6+.4*lp(no(d),9)*14)*env(d,.3,.8)
 def sand(d):return bp(no(d),700,5200,1)*(.7+.3*np.sin(2*np.pi*.7*T(d)))*env(d,.5,.9)
@@ -51,6 +49,14 @@ p(whoosh(.5,80,900),215.6,.9);p(boom(3,30),215.95,1.0);p(crackle(.9,77),215.95,.
 big(217.0,1.5);p(roar(2.0,58,1.2),217.03,1.2);p(smp('shriek',2.2,.62,fo=1),217.05,1.0);p(smp('wings',2.2,.85,1,2.3),217.0,1.3);p(toll(.7,50,5),217.0,.7);p(smp('bolt',2.4,.7,fo=1),217.02,1.1)
 p(smp('wings',.8,1.2,1,2.3),218.0,1.1);p(whoosh(.5,120,3200),218.1,1.5);big(218.52,1.25);p(metal(.9,620,1.5),218.52,.7);p(roar(1.0,70,.7),218.6,.8);p(whoosh(.4,300,6000),218.95,1.1);p(smp('slash',.9,.7),219.16,1.3);p(smp('slash',.9,1.0),219.20,.9);big(219.22,1.4);p(smp('shriek',2,.7,fo=1),219.3,1);p(smp('house',3,.8,fo=1.3),219.6,.7);p(step(2),219.98,1);p(boom(1.5,44),219.98,.6)
 p(smp('wings',2.4,.7,1,2.3),220.4,1.2);p(whoosh(1.3,50,700),220.65,1.5);p(boom(3,30),220.88,1.2);d=1.9;p(smp('wind',d,1.5,1,3),220.9,1.0);p(sand(1.6),220.9,.6);p(sand(1.3),221.9,.5);p(breath(1.4,1,420),222.1,.5)
+# the other one: he lands, the dragon puts its head down, three blows, two in the air, and a house
+p(whoosh(.65,60,1500),222.95,1.3);p(smp('wings',1.2,.7,1,2.3),222.92,1.2);big(223.55,1.1);p(growl(1.8,24),224.1,.7);p(metal(.5,700,.8),224.7,.3)
+p(heart(),225.6,.9);p(heart(),226.3,.9);p(toll(.5,45,4),225.6,.35);p(whoosh(.35,200,5000),227.02,1.2)
+for t,g,b in((227.72,.95,1500),(228.32,1.05,900),(229.02,1.5,520),(230.42,1.1,1250),(231.28,1.4,640)):clash(t,g,b)
+big(229.02,.9);p(growl(.8,46),228.5,.6);p(roar(.9,72,.6),229.05,.6)
+p(smp('wings',1.0,1.1,1,2.3),229.72,1.1);p(smp('wings',1.0,.95,1,2.3),230.75,1.0);p(whoosh(.5,150,3000),230.9,1.1);p(roar(1.0,62,.8),231.3,.7)
+p(whoosh(.95,70,3400),232.1,1.6);big(233.02,1.5);p(smp('house',5,.75,fo=1.6),233.02,1.6);p(smp('tower',3.5,.95,fo=1.3),233.1,1.0);p(boom(2.4,36),233.75,1.1);p(step(2),233.76,1)
+p(sand(1.4),234.5,.5);p(breath(1.2,1,420),234.9,.6);p(heart(),235.1,.8);p(smp('wings',1.4,.75,1,2.3),235.62,1.4);p(whoosh(.7,60,1600),235.62,1.2);p(boom(2.4,34),235.66,.9)
 # rope, throw, bell
 p(whoosh(.3,700,7000),134.6,.9);p(smp('slash',.7,1.1),134.72,.9);p(crash(1.2,300,3000,5),134.75,.6);p(whoosh(1.1,120,2600),136.5,1.2);p(boom(2,46),136.55,.8)
 p(bp(no(3.4),300,2600,1)*env(3.4,.4,.6),137.6,.16);p(whoosh(1.7,90,2600),141.1,1.0);p(growl(1.4,30),141.3,.5)
@@ -69,7 +75,7 @@ tr('dread',69.2,.08,[(69.2,0),(70.5,1),(75.8,1),(76.5,0)],14.)
 trk('battle',76.3,.175,[(76.2,0),(76.5,1),(F(90.3),1),(F(90.6),.3),(F(90.7),1),(F(91.4),.45),(F(91.9),0)])
 tr('dread',91.3,.085,[(91.3,0),(92.3,1),(94.5,1),(94.85,0),(95.1,0),(97,1),(106,1),(108.0,0)],8.)
 tr('awe',108.3,.13,[(108.3,0),(108.6,1),(122,1),(128,1),(131.5,.0)])
-trk('battle',F(210)-.3,.175,[(F(210)-.3,0),(F(210),1),(F(133.9),1),(F(141.0),1),(F(141.15),0)],0.)
+trk('battle',F(213.7)-.3,.175,[(F(213.7)-.3,0),(F(213.7),1),(F(224.0),1),(F(224.6),.35),(F(227.0),.35),(F(227.3),1),(F(234.3),1),(F(234.7),.3),(F(132.1),.5),(F(133.9),1),(F(141.0),1),(F(141.15),0)],0.)
 tr('after',146.2,.095,[(146.2,0),(147.4,1),(153.5,1),(156,0)])
 tr('dread',154.5,.085,[(154.5,0),(157,1),(163,1),(165.6,.6),(165.95,0)],20.)
 tr('awe',166.0,.12,[(165.9,0),(166.3,1),(169.9,1),(170.4,0)],6.)
@@ -82,11 +88,13 @@ fx=vb(fx,2.0,.28,3800)
 g=lambda q:np.interp(np.arange(N)/SR,*zip(*[(F(a) if f else a,b) for a,b,f in q])).astype(np.float32)[:,None]
 # the world goes quiet before the three blows that matter
 q=[(0,1)]
-for h,w in((94.95,.28),(142.84,.9),(216.96,.24)):q+=[(F(h)-w-.25,1),(F(h)-w,.06),(F(h)+.03,.06),(F(h)+.05,1)]
+for h,w in((94.95,.28),(142.84,.9),(216.96,.24),(228.98,.16),(232.98,.12)):q+=[(F(h)-w-.25,1),(F(h)-w,.06),(F(h)+.03,.06),(F(h)+.05,1)]
 q=sorted(q)+[(F(170.1),1),(F(170.42),0)];gq=np.interp(np.arange(N)/SR,*zip(*q)).astype(np.float32)[:,None];fx*=gq;score*=gq
 def rms(x,a,b):return np.sqrt((x[int(a*SR):int(b*SR)]**2).mean())
-v0=np.fromfile(S+'/vo/vo2.f32',np.float32);c1,c2=int(80*SR),int(132.1*SR);vo=np.concatenate([v0[:c1],np.zeros(int(5.6*SR),np.float32),v0[c1:c2],np.zeros(int(12.9*SR),np.float32),v0[c2:]]);vo=np.pad(vo,(0,max(0,N-len(vo))))[:N]
-TLN=[dict(l,t=F(l['t']),e=F(l['t'])+l['e']-l['t']) for l in json.load(open(S+'/eng2/tl2.json'))['lines']]
+v0=np.fromfile(S+'/vo/vo2.f32',np.float32);vo=np.zeros(N,np.float32)
+for l in json.load(open(S+'/eng2/tl2.json'))['lines']:
+    if inn(l['t']):x=v0[int((l['t']-.005)*SR) if l['t']>.01 else 0:int((l['e']+.01)*SR)];i=int(F(l['t'])*SR);vo[i:i+len(x)]+=x[:N-i]
+TLN=[dict(l,t=F(l['t']),e=F(l['t'])+l['e']-l['t']) for l in json.load(open(S+'/eng2/tl2.json'))['lines'] if inn(l['t'])]
 for l in TLN: # every line at the same loudness, so none of them sinks
     i,j=int(l['t']*SR),int(l['e']*SR);s_=vo[i:j];r=np.sqrt((s_[np.abs(s_)>.02]**2).mean());vo[i:j]*=np.clip(.165/r,.5,3)
 fx*=.17/rms(fx,F(108.3),F(113));fx*=.5
@@ -108,4 +116,4 @@ pk=np.abs(mix).max(1);w=int(.004*SR);lim=.86/np.maximum(nd.maximum_filter1d(pk*1
 wavfile.write(S+'/vo/mix2.wav',SR,(np.clip(mix,-1,1)*32767).astype(np.int16))
 R_=b(bd.mean(1));m_=b(mus.mean(1)*(1-.60*k[:,0]));res=[(round(20*np.log10(rms(V_,l['t'],l['e'])/(rms(R_,l['t'],l['e'])+1e-9)),1),round(20*np.log10(rms(V_,l['t'],l['e'])/(rms(m_,l['t'],l['e'])+1e-9)),1),l['id']) for l in TLN]
 print('lowest voice over everything',sorted(res)[:6]);print('lowest voice over music',sorted(res,key=lambda r:r[1])[:4])
-for i in range(0,188,8):print(i,'vo %.3f mus %.3f fx %.3f mix %.3f'%tuple(rms(x,i,min(i+8,N/SR)) for x in(vo,mus,fx,mix)))
+for i in range(0,int(DUR_),8):print(i,'vo %.3f mus %.3f fx %.3f mix %.3f'%tuple(rms(x,i,min(i+8,N/SR)) for x in(vo,mus,fx,mix)))

@@ -18,3 +18,9 @@
 - Ep 2: no clipping (characters through people), no weird shaking on characters. Ep 1 effects lowered 6 dB; keep effects lower in Ep 2 too.
 - Ep 2 fights: crazy impact frames and crazy clashes on every character-on-character hit (black/crimson lightning, blended, no screen flash).
 - Ezra's dragon hybrid form (owner's rule): it comes out only when one of his people is dying or about to die, and he uses it to save them.
+- Improve the dragon render further (owner, during Ep 2).
+- Dragon render (owner, during Ep 2): better detail, lighting and movement. The wings looked underdeveloped.
+- Every episode has a different dragon, and each normal dragon is bigger than the one before.
+- Every episode is in a different biome and environment. Show the characters travelling there.
+- Ep 2 has a hybrid dragon fight between Ezra and Malachi.
+- No video over 2:58 (178 s).
