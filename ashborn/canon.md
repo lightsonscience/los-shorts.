@@ -30,3 +30,4 @@
 - Characters (owner, during Ep 2): they must not only walk in a line. They use the world: climb, lift, touch, pick up, look, help each other.
 - People (owner, during Ep 2): the world must feel lived in. Townspeople and travellers in every town and on the road, and the Order and the dragons kill some of them on screen. Not only the cast.
 - Dragons (owner): each one must be more terrifying than the last, as well as bigger and different. Before an episode is rendered, put its dragon's stills next to the previous dragon's and do not go on unless the new one is clearly scarier.
+- Story (owner): episodes 3 to 10 are darker. Full plan in ashborn/STORY-3-TO-10.md.
