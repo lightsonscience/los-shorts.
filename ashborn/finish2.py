@@ -9,7 +9,7 @@ def r(x,y):
 r('NF,END=1080,1920,24,3840,46','NF,END=1080,1920,24,4258,54')
 r("CUT,XN,XF=695,396,4800 # the story insert: after frame 695, 396 frames, rendered as 4800 on\nNF+=XN;SH=XN/FPS\n","""import sys as _y;_y.path.insert(0,S);from edl import ORD
 ORD=[n for n in ORD if os.path.exists(f'{src}/{n:05d}.jpg')] if os.environ.get('PART') else ORD
-NF=len(ORD)
+NF=len(ORD)-52 # the end title takes the last two seconds, so the whole film stays under 2:58
 """)
 r("n=f if f<CUT else f-CUT+XF if f<CUT+XN else f-XN;m=","n=ORD[f];m=")
 r("card('THE HARROW SERAPH','The hill that breathed',66,38,5,4)","card('THE VESPER OF HARROW','It answers prayers',60,38,4,4)")

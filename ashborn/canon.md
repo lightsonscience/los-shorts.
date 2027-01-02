@@ -39,3 +39,4 @@
 - Episode 1 current version: out/ASHBORN_Ep1_fixed_laugh.mp4 (Ezra re-recorded: brooding, normal pace).
 - Ezra's voice must not be fast (owner): natural or slower speed, real pauses between lines, never sped up. Write fewer lines.
 - Ezra's voice (owner, overrides the earlier notes): brooding, mysterious, edgy, cold. Emotional, but NEVER scared, shaky or tearful. Normal speaking pace on every line in every episode: about 4 syllables a second, never sped up to fit a shot. If a line does not fit, cut words or make the shot longer.
+- Ep 2 current version: out/ASHBORN_Ep2_Ashfall_v2.mp4. Ep 3 script: ashborn/EPISODE-3.md. Count the end title inside the 2:58 limit.
