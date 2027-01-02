@@ -8,6 +8,68 @@ These replace entries 3 to 10 in the story bible doc. The questions answered in 
 - **The dead stay dead.** Nobody important comes back. Of the five knights who started the hunt, three are alive at the end: Ezra, Sera and Jin.
 - **Sera knows something.** She hears the dragons, and from episode 3 on she cries every time they kill one. Nobody asks her why until episode 8.
 
+## Oriel, the dragon god
+
+She’s the last boss, and the whole series is her fault. Nobody says her name before episode 8.
+
+**Who she was.** Oriel was the angel who came for children when they died and carried them up. Four hundred years ago a plague took a little one called Wren, and the father begged her to leave his child alone. She’d carried thousands by then. She said yes. Heaven threw her out for it, and the hole she made when she landed is what the kingdom is hanging over.
+
+**What she did next.** Her feathers burned off on the way down, and every feather got up as a dragon. They were empty. She worked out that a child inside a dragon can’t get sick and can’t die, so she started putting them in. She isn’t feeding on them. She thinks she’s saving them, and she’s never once been sorry.
+
+**The deal.** Wren’s father became the first king. She keeps his land warm, and he sends her children. Every king since has signed it.
+
+**What she wants with Ezra.** She’s too broken to climb out. She needs a body that’s half hers and half human, and there are two. She’s the one who answered when Malachi begged for his brother’s life. Each time Ezra changes, she moves in a little further, and the people he forgets are her making room. If she gets all of him, she goes up and collects every child alive.
+
+**How she looks.** A grown woman, forty metres tall, built blocky like the cast so she belongs in their world. Everything on her is black or bone white, except her eyes. They’re red, the same red as Ezra’s.
+
+- **Angel side:** a calm, perfect white face, long white hair that floats like it’s underwater, and three huge feathered wings.
+- **Demon side:** the face is cracked open to black scale, with one long curved horn and three bare dragon wings, all bone and torn skin.
+- **Clothes:** high-collared black armour over a long robe made of feathers. Broken chains hang off both wrists from when they threw her down.
+- **Halo:** a snapped ring of eyes behind her head. They look at whoever’s about to die.
+- **Weapon:** a sword taller than she is, cut from the bone of her own torn wing.
+- **Voice:** low, warm and patient. She talks to everybody like they’re seven.
+
+## New faces
+
+- **Wren, 16.** Already at the keep, and nobody remembers Wren joining. Never gets hurt and never eats. Wren is the first child, four hundred years old, and everything Wren looks at, Oriel sees. Wren doesn’t know until episode 9.
+- **Toa, 9.** Bram’s little brother. Asks Ezra a hundred questions and gets about four answers. He’s the one who gets Ezra to smile, once.
+- **Edric, 22.** An Order knight who ran. He wants the armour off, and it’s grown into him. Maeve cuts away a bit each night. He joins in episode 4.
+- **Mother Calder, 60s.** Head of the church. She taught Naomi the oath. She believes every word of it, and she’s kind to the children right up to the door.
+- **Queen Maren, 30s.** The king’s wife. Her own son was the first name on his list. She sets a place for him every night.
+- **Hollow Anne, 70s.** The only person who ever came back up out of the Throat. She was eight. She lives in the Saltgrave and keeps the lighthouse lit, so the others can find their way.
+
+## The heartbeat
+
+Oriel’s heart is the clock for the whole series. When it beats, everything loose jumps: cups, snow, teeth. In episode 3 it beats once an hour and nobody talks about it. It gets faster every episode, and the episode shows it. When it’s as fast as a person’s, she’s awake.
+
+| Episode | It beats | What’s at stake |
+| --- | --- | --- |
+| 3 | Once an hour | The last forty people who’d hide him |
+| 4 | Every half hour | One village, and every child in it |
+| 5 | Every ten minutes | The eleven they saved |
+| 6 | Every five minutes | The kingdom finding out, and not caring |
+| 7 | Every minute | The squad itself. They don’t all get out |
+| 8 | Every ten seconds | Every child inside every dragon |
+| 9 | Every second | Everyone left who can hold a weapon |
+| 10 | Then it stops | Every child alive |
+
+## How each episode holds people
+
+Every episode opens on the strangest thing in it, with no recap. Something changes about every fifteen seconds. There’s one turn in the middle nobody sees coming, one answer, and one worse question. It cuts on the last line, with no fade.
+
+| Episode | First line | The turn | What we learn |
+| --- | --- | --- | --- |
+| 3 | “In this world, if somebody you’ve lost calls you from the snow, you don’t answer.” | The people Ezra protects vote to give him away. | The dragons know everybody who’s ever died. |
+| 4 | “In this world, you know the Order’s coming because the mums start washing the kids’ hair.” | The Tithe shows her own wrist. She was collected too, and she’s grateful. | The Order’s armour is grown. Edric’s is growing while he talks. |
+| 5 | “In this world, you don’t hide children in a church. We didn’t have anywhere else.” | Mother Calder gives them soup and blankets. She’s the one who opens the back door. | The Choir is three stolen children who grew up. They never got their own voices back. |
+| 6 | “In this world, a bell rings in the capital and everybody starts dancing. I asked what it was for. Nobody knew.” | Queen Maren hands Nadia the tax books herself. She’s waited nine years for somebody to ask. | The deal is four hundred years old, and the first name in the book is Wren. Nadia tells nobody. |
+| 7 | “In this world, you can buy a ticket to watch me die. They’d sold all of them.” | Edric’s armour closes over his face while he’s holding the door for Toa’s little friend. He holds it anyway. | One child came back up, once. Hollow Anne knows the way down. |
+| 8 | “In this world, I’d killed every dragon I ever met. I was proud of that.” | One of the voices inside the dragon is Toa. He asks Ezra if he’s doing it right. | Who Oriel is, and what’s inside the dragons. |
+| 9 | “In this world, everybody in that field had lost a kid. I knew where the kids were. I didn’t tell them.” | Nadia works it out and looks at Wren. Wren has led her to every one of them. | Naomi let go of the sword. |
+| 10 | “In this world, there’s only one god. She’s got my eyes.” | Oriel doesn’t want to fight. She fixes his collar. | Why she fell, and that she’d do it again. |
+
+## The episodes
+
 ### 3. Mercy
 
 **Where:** the frozen waste. Five days' walk through snow to the keep, the last home the knights have. Forty people live there, and most of them are wounded or children.
@@ -92,9 +154,12 @@ The dragons come. Sera stands in front of the army and calls them by their names
 
 **Where:** the Heart, which is hell, and it was heaven once. The sky is down there. It's full of wings, and none of them are moving.
 
-The god is the size of a city, with a child's voice, and it isn't cruel. It's lonely. It offers Ezra everyone he's forgotten. All he has to do is stay. Amara answers for him. She was sworn to kill any child with a pact, and she's had eleven years to do it. She goes first instead, and she buys him about a minute.
+Oriel is waiting for them, and she’s pleased. She knows all their names. She offers Ezra everyone he’s forgotten, and for a second he can hear his mother’s voice. All he has to do is stay. Amara answers for him. She was sworn to kill any child with a pact, and she’s had eleven years to do it. She goes for Oriel instead, and she buys him about a minute. It’s the first time anybody has ever made Oriel bleed.
 
-- **Dragon:** the God Beneath. Ezra takes his true dragon form, once, and it costs him everything he has left.
-- **Cost:** killing it will kill every child with a mark. Malachi pulls the pacts out of them, one after another, and puts them all in himself. He takes Ezra's last. “I get to do it right this time.” There were too many. He couldn't hold them all.
-- **After:** Ezra's eyes turn brown. He's cold, for the first time in eleven years. He's holding a stranger's hand, and he's crying, and he asks Sera who the man was. She tells him, “Nobody you need to be angry at.” There's a toy horse in his pocket. He doesn't know whose it is.
-- **Last thing:** a little girl in the ruins catches a white feather. She closes her hand, and it's glowing between her fingers. Somewhere under her, something takes a breath.
+- **First form, the angel:** she won’t hit him. She catches his sword between two fingers and tells him he’s tired. Every wing beat puts somebody on their knees.
+- **Second form, the demon:** the white half of her face breaks. Now she’s fast, and she uses the wing-bone sword. She fights with his mother’s moves, because she was watching through Wren the whole time. She cuts Ezra’s sword in half.
+- **Third form, the dragon:** the sky moves, and it was her wings all along. Her body is the size of a city and the woman is standing in its forehead. Ezra takes his true dragon form, once. It costs him everyone he has left, so he’s fighting for people he doesn’t know.
+- **The kill:** he can’t cut her. He starts opening the dragons instead and letting the children out, and she gets smaller with every one. At the end she’s just a woman on the ground, asking who’s going to look after them. Wren sits down and holds her hand. No music. Ezra does it while Wren’s still holding on, and then Wren isn’t there either.
+- **Cost:** her dying will kill every child with a mark. Malachi pulls the pacts out of them, one after another, and puts them all in himself. He takes Ezra’s last. “I get to do it right this time.” There were too many. He couldn’t hold them all.
+- **After:** Ezra’s eyes turn brown. He’s cold, for the first time in eleven years. He’s holding a stranger’s hand, and he’s crying, and he asks Sera who the man was. She tells him, “Nobody you need to be angry at.” There’s a toy horse in his pocket. He doesn’t know whose it is.
+- **Last thing:** a little girl in the ruins catches a white feather. She closes her hand, and it’s glowing between her fingers. Somewhere under her, something takes a breath.

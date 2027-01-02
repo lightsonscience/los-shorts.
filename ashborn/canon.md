@@ -31,3 +31,5 @@
 - People (owner, during Ep 2): the world must feel lived in. Townspeople and travellers in every town and on the road, and the Order and the dragons kill some of them on screen. Not only the cast.
 - Dragons (owner): each one must be more terrifying than the last, as well as bigger and different. Before an episode is rendered, put its dragon's stills next to the previous dragon's and do not go on unless the new one is clearly scarier.
 - Story (owner): episodes 3 to 10 are darker. Full plan in ashborn/STORY-3-TO-10.md.
+- Final boss (owner): the dragon god is a fallen angel, JRPG style woman, part angel, part demon, part dragon. Name: Oriel. Adult, fully clothed in black armour and feather robe, black and bone white, red eyes like Ezra's. Three forms.
+- Upcoming episodes (owner): more lore, more characters, darker, higher stakes, high retention: strangest thing first, no recap, a change about every 15 seconds, one mid-episode turn, cut on the last line. Heart beats faster each episode.
