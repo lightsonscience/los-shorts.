@@ -5,8 +5,8 @@ These replace entries 3 to 10 in the story bible doc. The questions answered in 
 **Three things run through all eight.**
 
 - **The change costs him.** Ezra's dragon form only comes when one of his people is about to die. Each time, he saves them and loses somebody from his memory. He notices before anyone else does, and he hides it.
-- **The dead stay dead.** Nobody important comes back. By the end, four people who started the story are standing.
-- **Sera knows something.** She hears the dragons, and she always cries after they kill one. Nobody asks her why until episode 8.
+- **The dead stay dead.** Nobody important comes back. Of the five knights who started the hunt, three are alive at the end: Ezra, Sera and Jin.
+- **Sera knows something.** She hears the dragons, and from episode 3 on she cries every time they kill one. Nobody asks her why until episode 8.
 
 ### 3. Mercy
 
