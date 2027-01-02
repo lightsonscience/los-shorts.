@@ -14,3 +14,7 @@
 - Destruction happens on screen, in real time: a dragon hits a building and we watch it break, topple and fall stone by stone.
 - Music follows the feeling of each scene: epic anime/JRPG battle theme in fights; somber, tender, emotional pieces for loss.
 - No captions on the videos. Music well under the voice.
+- Episode 2 notes: better destruction, better effects, more dynamic movement and fight choreography, music never louder than the voices.
+- Ep 2: no clipping (characters through people), no weird shaking on characters. Ep 1 effects lowered 6 dB; keep effects lower in Ep 2 too.
+- Ep 2 fights: crazy impact frames and crazy clashes on every character-on-character hit (black/crimson lightning, blended, no screen flash).
+- Ezra's dragon hybrid form (owner's rule): it comes out only when one of his people is dying or about to die, and he uses it to save them.

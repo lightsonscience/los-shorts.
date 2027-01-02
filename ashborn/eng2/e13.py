@@ -1,0 +1,4 @@
+from e1 import ed
+ed('ep2_shots.js',[("at(ji,x+.5,z-3.3,-.1,{h:-.95,T:[.30,0,0]","at(ji,x+.6,z-5.2,-.1,{h:-.9,T:[.16,0,0]"),("[x+.3,L(2.7,3.1,k),z-1.9],L(44,37,k)","[x+.3,L(2.9,3.2,k),z-2.9],L(46,39,k)"),("z-L(2.6,.9,k)],[x+.3","z-L(4.6,3.2,k)],[x+.3"),
+("V(0,1,12),V(0,1,.2),ph()*1.3)","V(0,1,6),V(0,1,-.2),ph()*.55)"),
+("if(g>.12){const z=k+'/'+n(A[b]);O[z]=Math.max(O[z]||0,+g.toFixed(2))}","if(g>.12){const z=k+'/'+n(A[b]);O[z]=Math.max(O[z]||0,+g.toFixed(2))}{const bl=p=>[[p.neck,1.05,.95],[p.torso,1.0,1.0]].map(([o,y,r])=>[o.localToWorld(V(0,y,0)),r*p.root.scale.y]);let m=0;A[b].root.updateMatrixWorld(true);for(const[c,r]of bl(p))for(const[e,w]of bl(A[b]))m=Math.max(m,r+w-c.distanceTo(e));if(m>.2){const z='body '+k+'/'+n(A[b]);const o=O[z]||[0,0,0];O[z]=[Math.max(o[0],+m.toFixed(2)),o[1]+1,o[2]||+(f/24).toFixed(2)]}}")])

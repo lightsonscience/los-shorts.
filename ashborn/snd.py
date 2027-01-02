@@ -254,6 +254,7 @@ trk('awe',120.2,.11,[(120.2,0),(122.5,1),(129.4,1),(130.2,.45),(132.2,1),(141.7,
 trk('after',144.2,.095,[(144.2,0),(144.9,1),(160,1),(173.5,1),(175.9,1),(176.0,0)])
 j0=int(171.7*SR);q=M0[int(155.2*SR):];q=q*(.09/(np.sqrt((q**2).mean())+1e-9))*np.linspace(.3,1,len(q))[:,None];n_=min(len(q),N-j0);score[j0:j0+n_]+=q[:n_]
 mus=score*.42 # the owner asked for quieter music: 7.5 dB down everywhere
+fx=fx*.5 # the owner asked for quieter effects: 6 dB down everywhere
 mix=vo[:,None]+mus*(1-.60*k)+fx*(1-.68*k)
 np.save(S+'/vo/stems.npy',np.stack([rms(mus,i,i+2) for i in range(0,158,2)]))
 # even loudness, soft ceiling
