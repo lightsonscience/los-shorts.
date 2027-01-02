@@ -100,7 +100,7 @@ def rms(x,a,b):return np.sqrt((x[int(a*SR):int(b*SR)]**2).mean())
 v0=np.fromfile(S+'/vo/vo2e.f32',np.float32);vo=np.zeros(N,np.float32)
 for l in json.load(open(S+'/eng2/tl2e.json'))['lines']:
     if inn(l['t']):x=v0[int((l['t']-.005)*SR) if l['t']>.01 else 0:int((l['e']+.01)*SR)];i=int(F(l['t'])*SR);vo[i:i+len(x)]+=x[:N-i]
-TLN=[dict(l,t=F(l['t']),e=F(l['t'])+l['e']-l['t']) for l in json.load(open(S+'/eng2/tl2e.json'))['lines'] if inn(l['t'])]
+vo=np.pad(np.fromfile(S+'/vo/slow2.f32',np.float32),(0,N))[:N];TLN=json.load(open(S+'/eng/slow2.json')) # the unhurried Ezra
 for l in TLN: # every line at the same loudness, so none of them sinks
     i,j=int(l['t']*SR),int(l['e']*SR);s_=vo[i:j];r=np.sqrt((s_[np.abs(s_)>.02]**2).mean());vo[i:j]*=np.clip(.165/r,.5,3)
 fx*=.17/rms(fx,F(108.3),F(113));fx*=.5

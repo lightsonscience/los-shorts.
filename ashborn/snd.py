@@ -235,7 +235,7 @@ _v=verb;fx=fx+.0
 mus*=.060/rms(mus,0,ED);fx*=.060/rms(fx,0,ED)
 q=int(1.4*SR);fo=np.linspace(1,0,q)[:,None]**2
 for X,Y in((mus,M0),(fx,F0)):X[:q]+=Y[I0:I0+q]*fo;X[-q:]+=Y[I0-q:I0]*fo[::-1]
-mus=np.concatenate([M0[:I0],mus,M0[I0:]]);fx=np.concatenate([F0[:I0],fx,F0[I0:]]);vo=np.concatenate([vo[:I0],sv,vo[I0:]]);N=len(vo)
+mus=np.concatenate([M0[:I0],mus,M0[I0:]]);fx=np.concatenate([F0[:I0],fx,F0[I0:]]);vo=np.concatenate([vo[:I0],sv,vo[I0:]]);N=len(vo);vo=np.pad(np.fromfile(S+'/vo/slow1.f32',np.float32),(0,N))[:N] # the unhurried Ezra
 j=int(.02*SR)
 e=np.sqrt(np.maximum(sg.sosfiltfilt(sg.butter(1,3.5,'low',fs=SR,output='sos'),vo**2),0));k=np.clip(e/(np.percentile(e[e>1e-3],60)),0,1)[:,None]
 # ---- the score: one recorded piece for each feeling in the story, all in D minor, placed on the finished timeline
@@ -264,8 +264,8 @@ from scipy.io import wavfile;wavfile.write(S+'/vo/mix.wav',SR,(np.clip(mix,-1,1)
 for i in range(0,176,8):print(i,'vo %.3f mus %.3f fx %.3f mix %.3f'%tuple(rms(x,i,i+8) for x in(vo,mus,fx,mix)))
 
 b=lambda x:bp(x,300,4000)
-V_,R_=b(vo),b((mus*(1-.60*k)+fx*(1-.68*k)).mean(1));o=json.load(open(S+'/eng/tl1e.json'))['lines'];bad=[]
+V_,R_=b(vo),b((mus*(1-.60*k)+fx*(1-.68*k)).mean(1));o=json.load(open(S+'/eng/slow1.json'));bad=[]
 for l in o:
-    a=l['t']+(16.5 if l['t']>695/24 else 0);e_=a+l['e']-l['t'];q=20*np.log10(rms(V_,a,e_)/(rms(R_,a,e_)+1e-9))
+    a=l['t'];e_=a+l['e']-l['t'];q=20*np.log10(rms(V_,a,e_)/(rms(R_,a,e_)+1e-9))
     if q<5:bad.append((round(a,1),round(q,1),l['w'][:30]))
 print('voice under 5 dB over the rest:',bad)
