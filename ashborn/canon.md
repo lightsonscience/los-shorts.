@@ -36,6 +36,6 @@
 - Why the Order made the deal (owner wants it in detail): the winter at Cairn, one child so two thousand could go home. Revealed a piece per episode, flashback in episode 5. See STORY-3-TO-10.md.
 - Ezra's voice: more emotional (owner), from episode 2 on.
 - Ezra and Malachi are tied to Oriel by blood: their father Cinder is the feather from over her heart (the part of her that was sorry). Ezra is her way out, Malachi is her hand. See STORY-3-TO-10.md.
-- Episode 1 current version: out/ASHBORN_Ep1_brooding_voice.mp4 (Ezra re-recorded: brooding, normal pace).
+- Episode 1 current version: out/ASHBORN_Ep1_fixed_laugh.mp4 (Ezra re-recorded: brooding, normal pace).
 - Ezra's voice must not be fast (owner): natural or slower speed, real pauses between lines, never sped up. Write fewer lines.
 - Ezra's voice (owner, overrides the earlier notes): brooding, mysterious, edgy, cold. Emotional, but NEVER scared, shaky or tearful. Normal speaking pace on every line in every episode: about 4 syllables a second, never sped up to fit a shot. If a line does not fit, cut words or make the shot longer.

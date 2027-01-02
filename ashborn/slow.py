@@ -53,8 +53,13 @@ y=np.zeros(int(DUR*SR)+SR,np.float32);out=[]
 for l in L:
     if l['id'] in C:q=dec(*C[l['id']],rate[l['id']])*.165*(1.45 if (EP,l['id'])==(1,'d9') else 1);s=l['s']
     else:
-        o=old[l['id']];q=base[int((o['t']-.005)*SR) if o['t']>.01 else 0:int((o['e']+.01)*SR)].copy();s=l['t']
+        o=old[l['id']];s=l['t']
+        if EP==1: # from the actor's own file: the old mix has Ezra's earlier take under the laugh and under Sera's scream
+            n=next(x for x in g['LN'] if x[0]==l['id']);q=g['rd'](n[1],n[2],n[3],1.08 if n[1]=='ep1_jin.mp3' else 1)*1.;q*=(.11 if l['id']=='mal1' else .15)/np.sqrt((q[np.abs(q)>.02]**2).mean())
+        else:q=base[int((o['t']-.005)*SR) if o['t']>.01 else 0:int((o['e']+.01)*SR)].copy()
         if l['id'] not in free:q*=.165/np.sqrt((q[np.abs(q)>.02]**2).mean())
+    if l['id']=='mal1': # the laugh starts alone, then drops back when Ezra speaks over it
+        u=next(x for x in L if x['id']=='d17')['s']-s;q*=np.interp(np.arange(len(q))/SR,[u-.15,u+.1],[1,.4]).astype(np.float32)
     i=int(s*SR);y[i:i+len(q)]+=q[:len(y)-i];out.append(dict(id=l['id'],t=round(s,3),e=round(s+len(q)/SR,3),w=l['w']))
 y.tofile(S+f'vo/slow{EP}.f32');json.dump(out,open(S+f'eng/slow{EP}.json','w'))
 print('no room',m);print('moved',[(l['id'],round(l['s']-l['t'],2)) for l in A if abs(l['s']-l['t'])>.3]);print('sped back',{i:(round(r0[i],2),round(rate[i],2)) for i in rate if i in W and rate[i]>r0[i]+.03});print('syll/s',sorted([(round(W[l['id']]/(l['d']-.1),1),l['id']) for l in A if l['id'] in W],reverse=True)[:8]);print('over .94',{i:round(r,2) for i,r in rate.items() if r>.945 and i not in DROP})
